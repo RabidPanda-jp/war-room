@@ -1,1089 +1,1136 @@
 {
-  "updatedAt": "2026-11-30T06:16:07-08:00",
-  "week": 12,
-  "yahoo": {
-    "updatedAt": "2026-09-13",
-    "week": 12,
-    "opponent": "The White Man's Run Game",
-    "oppManager": "unknown \u2014 not shown in any screenshot",
-    "record": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 77 days)",
-    "oppRecord": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 77 days)",
-    "myProj": 70.73,
-    "oppProj": 87.64,
-    "myPts": null,
-    "oppPts": null,
-    "winProb": "unverified \u2014 still no new screenshots, now 78 days stale (last one 2026-09-13). Roster below is last confirmed from Week 1 and almost certainly wrong by now. One hard fact did surface via web search this run: Garrett Wilson is on IR (knee), out through at least Week 14 \u2014 if he's still your starter, bench/drop him regardless of what this stale screenshot shows. Please drop fresh screenshots in the War room Drive folder.",
-    "starters": [
-      {
-        "slot": "QB",
-        "name": "Matthew Stafford",
-        "team": "LAR",
-        "pos": "QB",
-        "game": "BYE",
-        "status": "BYE",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "RB",
-        "name": "Blake Corum",
-        "team": "LAR",
-        "pos": "RB",
-        "game": "BYE",
-        "status": "BYE",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "RB",
-        "name": "Quinshon Judkins",
-        "team": "CLE",
-        "pos": "RB",
-        "game": "BYE",
-        "status": "BYE",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "WR",
-        "name": "George Pickens",
-        "team": "DAL",
-        "pos": "WR",
-        "game": "Sun 1:00p vs TEN \u2014 played: 7/102/1TD",
-        "status": "",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "WR",
-        "name": "Garrett Wilson",
-        "team": "NYJ",
-        "pos": "WR",
-        "game": "On IR (knee) \u2014 out through at least Week 14, per Jets/CBS Sports reporting",
-        "status": "IR",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "W/R/T",
-        "name": "Makai Lemon",
-        "team": "PHI",
-        "pos": "WR",
-        "game": "Sun 1:00p vs PIT",
-        "status": "",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "TE",
-        "name": "Isaiah Likely",
-        "team": "NYG",
-        "pos": "TE",
-        "game": "Sun 4:25p vs JAX",
-        "status": "",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "W/R/T",
-        "name": "Michael Wilson",
-        "team": "ARI",
-        "pos": "WR",
-        "game": "OUT FOR SEASON \u2014 fractured neck vertebra, IR since 11/10",
-        "status": "IR",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "K",
-        "name": "Jason Myers",
-        "team": "SEA",
-        "pos": "K",
-        "game": "BYE",
-        "status": "BYE",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "DEF",
-        "name": "49ers",
-        "team": "SF",
-        "pos": "DEF",
-        "game": "Sun 5:20p vs MIN",
-        "status": "",
-        "proj": null,
-        "pts": null
-      }
-    ],
-    "bench": [
-      {
-        "slot": "BN",
-        "name": "Parker Washington",
-        "team": "JAX",
-        "pos": "WR",
-        "game": "Sun 4:25p @ NYG",
-        "status": "",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "BN",
-        "name": "Tank Bigsby",
-        "team": "PHI",
-        "pos": "RB",
-        "game": "Sun 1:00p vs PIT",
-        "status": "IR",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "IR",
-        "name": "Travis Etienne Jr.",
-        "team": "NO",
-        "pos": "RB",
-        "game": "Active since Wk10 \u2014 14 car/76 yds Wk11 vs CHI, role growing",
-        "status": "",
-        "proj": null,
-        "pts": null
-      },
-      {
-        "slot": "BN",
-        "name": "Chig Okonkwo",
-        "team": "WAS",
-        "pos": "TE",
-        "game": "Mon 5:15p vs CIN",
-        "status": "",
-        "proj": null,
-        "pts": null
-      }
-    ],
-    "opp": [],
-    "standings": [
-      {
-        "team": "Serving Punt",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "The White Man's Run Game",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "GIBBBBBYYYY",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "Bullseye simarpal",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "Mostaza Picante",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "FrostFosterHome",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "Kade",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "Tight End Danny",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "KING VERGA",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "First Down Syndrome",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "OJ Simpsons Glove Company",
-        "record": "0-0-0",
-        "pf": "0.00"
-      },
-      {
-        "team": "BigDoughSummers",
-        "record": "0-0-0",
-        "pf": "0.00"
-      }
-    ],
-    "schedule": [
-      {
-        "week": 1,
-        "oppName": "GIBBBBBYYYY",
-        "myPts": 103.75,
-        "oppPts": 115.43
-      },
-      {
-        "week": 2,
-        "oppName": "OJ Simpsons Glove Company",
-        "myPts": 104.73,
-        "oppPts": 110.58
-      },
-      {
-        "week": 3,
-        "oppName": "Serving Punt",
-        "myPts": 105.25,
-        "oppPts": 110.44
-      },
-      {
-        "week": 4,
-        "oppName": "BigDoughSummers",
-        "myPts": 103.84,
-        "oppPts": 108.14
-      },
-      {
-        "week": 5,
-        "oppName": "KING VERGA",
-        "myPts": 103.7,
-        "oppPts": 113.47
-      },
-      {
-        "week": 6,
-        "oppName": "Kade",
-        "myPts": 90.8,
-        "oppPts": 87.78
-      },
-      {
-        "week": 7,
-        "oppName": "Mostaza Picante",
-        "myPts": 92.95,
-        "oppPts": 110.56
-      },
-      {
-        "week": 8,
-        "oppName": "Tight End Danny",
-        "myPts": 81.64,
-        "oppPts": 101.05
-      },
-      {
-        "week": 9,
-        "oppName": "FrostFosterHome",
-        "myPts": 105.98,
-        "oppPts": 92.23
-      },
-      {
-        "week": 10,
-        "oppName": "First Down Syndrome",
-        "myPts": 105.1,
-        "oppPts": 96.78
-      },
-      {
-        "week": 11,
-        "oppName": "The White Man's Run Game",
-        "myPts": 70.73,
-        "oppPts": 87.64
-      },
-      {
-        "week": 12,
-        "oppName": "GIBBBBBYYYY",
-        "myPts": 105.64,
-        "oppPts": 112.69
-      },
-      {
-        "week": 13,
-        "oppName": "OJ Simpsons Glove Company",
-        "myPts": 94.07,
-        "oppPts": 107.0
-      },
-      {
-        "week": 14,
-        "oppName": "Serving Punt",
-        "myPts": 90.23,
-        "oppPts": 102.69
-      }
-    ]
-  },
-  "brief": {
-    "text": "GANGSTAS PARADISE (Sleeper) \u2014 Week 12 is final: lost 90.42\u2013103.34 to AdufortheWin84, and it broke your lineup for Week 13 too\nDo now: Three separate things, all doable right now in the Sleeper app, no waiver wait needed. (1) Brenton Strange (TE) left Sunday's win with a concussion and is in protocol \u2014 move Hunter Henry from FLEX into the TE slot, he's a real TE and has no injury tag. (2) Malik Washington (WR) was carted off Sunday with a knee injury Miami's own beat writers are already calling possibly season-ending \u2014 bench him. (3) Zay Flowers (WR) is on bye in Week 13 (Ravens' bye). That's three open spots (WR, WR, FLEX) and you have exactly three bench pieces to fill them: start Makai Lemon and Adonai Mitchell in the two WR spots, and Marvin Harrison Jr. in the now-open FLEX. Bonus: all three outscored what you actually started in Week 12 by 9\u201313 points each (Lemon 16.1, Harrison 16.3, Mitchell 15.5 vs. Washington's 3.3) \u2014 this isn't a downgrade, it's fixing a mistake that already cost you points once. That leaves zero bench behind Henry at TE and zero behind Sampson/Brown at RB \u2014 waiver priority Tuesday. Separately: your trade deadline is Week 12, i.e. now \u2014 if the Mike Gesicki-for-Watkins/Sampson offer to efrain115 from last Tuesday hasn't gone through, send it today before the window closes; check the app, Sleeper's deadline timing isn't always obvious from the API.\nLocks next 24h: none. Week 13's earliest game is Thursday 12/3 \u2014 Browns @ Bengals, which is both Dylan Sampson's and Chase Brown's game (early total 43.5, Bengals -4ish per Dimers, worth watching but not locked yet).\nLineup: see Do Now above \u2014 Henry to TE, Lemon+Mitchell to WR, Harrison to FLEX. No one is locking soon enough to need a same-day decision.\nWaivers / trades: not a waiver day \u2014 full plan Tuesday. Trade deadline urgency is above, act today regardless.\n\nGAME OF THROWS (Yahoo) \u2014 still blind at 78 days stale, but caught one real problem: Garrett Wilson is hurt, not starting\nDo now: send fresh screenshots \u2014 the Drive folder has nothing newer than 2026-09-13, and that's now 78 days old; everything below is reference only. One confirmed fact from live web search, independent of the stale roster: Garrett Wilson (NYJ) tore up his knee in Week 10, went on IR, and is out through at least Week 14. If he's anywhere in your Week 13 lineup, that's an auto-loss at that slot \u2014 start Isaiah Likely-adjacent bench depth or a waiver pickup instead. Michael Wilson (ARI) remains out for the season (fractured neck vertebra) \u2014 drop him if he's still on this roster.\nLocks next 24h: none confirmed from stale data.\nLineup: unverified past Garrett Wilson. Get me a screenshot and I'll give you a real Week 13 call instead of guesses from September.\nWaivers / trades: not a waiver day.\n\nFYI: Marvin Harrison Jr. (HOU) is still managing a hamstring and a capped Texans role, but broke out for 16.3 points on your Sleeper bench in Week 12 \u2014 he's now one of the three bench pieces getting started in Week 13 (see Do Now). Zay Flowers (BAL) had his best game of the season (22.0 pts) right before hitting his bye \u2014 enjoy it, then sit him Week 13.\nData: Sleeper live (Week 12 final) \u00b7 Yahoo screenshots still from 2026-09-13 (78 days stale \u2014 please send fresh ones)",
-    "at": "2026-11-30T06:16:07-08:00",
-    "mode": "daily"
-  },
-  "lineup": {
-    "sleeper": [
-      {
-        "slot": "QB",
-        "name": "Tyler Shough",
-        "team": "NO",
-        "status": "Questionable",
-        "call": "watch",
-        "note": "Hurt his throwing shoulder diving for a scramble Sunday, finished the loss to Cincinnati anyway (14.22 pts). Diagnosis wasn't final as of Sunday night \u2014 watch Wednesday's practice report before locking Week 13.",
-        "ifOut": "Fernando Mendoza (LV, bench) \u2014 your only backup QB, already rostered."
-      },
-      {
-        "slot": "RB",
-        "name": "Dylan Sampson",
-        "team": "CLE",
-        "status": "",
-        "call": "start",
-        "note": "Six touches, 31 total yards in a 50/50 timeshare with Quinshon Judkins \u2014 low ceiling but still the start, no bench RB behind him. Browns host Cincinnati Thursday 12/3.",
-        "ifOut": ""
-      },
-      {
-        "slot": "RB",
-        "name": "Chase Brown",
-        "team": "CIN",
-        "status": "",
-        "call": "start",
-        "note": "Healthy \u2014 this was a coaching decision, not an injury. Samaje Perine out-touched him 14-12 in Week 12 and beat writers now call the backfield a real timeshare. Still start him, just temper expectations into Cleveland Thursday.",
-        "ifOut": ""
-      },
-      {
-        "slot": "WR",
-        "name": "Zay Flowers",
-        "team": "BAL",
-        "status": "",
-        "call": "sit",
-        "note": "Torched Houston for 22.0 points Sunday, but the Ravens are on their bye in Week 13 \u2014 nothing to start.",
-        "ifOut": "Adonai Mitchell or Makai Lemon (see below) take the open WR spot."
-      },
-      {
-        "slot": "WR",
-        "name": "Malik Washington",
-        "team": "MIA",
-        "status": "Out",
-        "call": "sit",
-        "note": "Carted off Sunday with a knee injury after catching 2 of his first-quarter targets; Miami's own beat writers are already speculating season-ending, no official diagnosis yet.",
-        "ifOut": "Start Makai Lemon and Adonai Mitchell in his and Flowers' open WR spots \u2014 both outscored him by 12+ points in Week 12 anyway."
-      },
-      {
-        "slot": "TE",
-        "name": "Brenton Strange",
-        "team": "JAX",
-        "status": "Out",
-        "call": "sit",
-        "note": "Left Sunday's 37-20 win over Tennessee in the 4th quarter with a concussion (5 catches, 58 yards before exiting) \u2014 needs to clear protocol for Week 13 vs. Chicago.",
-        "ifOut": "Move Hunter Henry (currently your FLEX) into the TE slot \u2014 he has no tag and is a real TE. Priority waiver add Tuesday since that leaves zero TE depth behind him."
-      },
-      {
-        "slot": "FLEX",
-        "name": "Pat Bryant",
-        "team": "DEN",
-        "status": "",
-        "call": "start",
-        "note": "Already final from the Friday international game \u2014 8.2 points locked in.",
-        "ifOut": ""
-      },
-      {
-        "slot": "FLEX",
-        "name": "Hunter Henry",
-        "team": "NE",
-        "status": "",
-        "call": "start",
-        "note": "No tag, 8.8 points in Week 12. Recommend sliding him to the TE slot now that Strange is out, and using this FLEX spot for Marvin Harrison Jr. instead.",
-        "ifOut": ""
-      },
-      {
-        "slot": "K",
-        "name": "Brandon Aubrey",
-        "team": "DAL",
-        "status": "",
-        "call": "start",
-        "note": "9.0 points, no issues. Cowboys play Seattle on Monday Night Football in Week 13 (12/7).",
-        "ifOut": ""
-      },
-      {
-        "slot": "DEF",
-        "name": "Jacksonville Jaguars",
-        "team": "JAX",
-        "status": "",
-        "call": "start",
-        "note": "Blew out Tennessee 37-20. Tougher spot in Week 13 at Chicago (Bears -3, 47.5 total per DraftKings) \u2014 still start, just not the elite matchup this week was.",
-        "ifOut": ""
-      }
-    ],
-    "yahoo": [
-      {
-        "slot": "QB",
-        "name": "Matthew Stafford",
-        "team": "LAR",
-        "status": "",
-        "call": "watch",
-        "note": "Roster fully unverified \u2014 78 days stale. Send a fresh screenshot.",
-        "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
-      },
-      {
-        "slot": "RB",
-        "name": "Blake Corum",
-        "team": "LAR",
-        "status": "",
-        "call": "watch",
-        "note": "Same staleness problem as Stafford.",
-        "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
-      },
-      {
-        "slot": "RB",
-        "name": "Quinshon Judkins",
-        "team": "CLE",
-        "status": "",
-        "call": "watch",
-        "note": "No 2026 injury news found this run (searches surfaced only his 2025 broken-leg history, which is resolved/off-roster context) \u2014 treat as healthy lead back if still rostered, but roster spot itself is unverified.",
-        "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
-      },
-      {
-        "slot": "WR",
-        "name": "George Pickens",
-        "team": "DAL",
-        "status": "",
-        "call": "start",
-        "note": "Already played Thanksgiving Thursday \u2014 final if still your starter.",
-        "ifOut": ""
-      },
-      {
-        "slot": "W/R/T",
-        "name": "Michael Wilson",
-        "team": "ARI",
-        "status": "IR",
-        "call": "sit",
-        "note": "Still out for the season \u2014 fractured neck vertebra, unchanged since Nov 9.",
-        "ifOut": "Drop him \u2014 he will not return this season."
-      },
-      {
-        "slot": "W/R/T",
-        "name": "Makai Lemon",
-        "team": "PHI",
-        "status": "",
-        "call": "watch",
-        "note": "Already played Thursday \u2014 final. Also your Sleeper bench's best performer this week (16.1 pts there) if that's any signal on current role.",
-        "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
-      },
-      {
-        "slot": "WR",
-        "name": "Garrett Wilson",
-        "team": "NYJ",
-        "status": "IR",
-        "call": "sit",
-        "note": "Confirmed via live web search: tore his knee in Week 10, placed on IR, out through at least Week 14. Do NOT start him regardless of what the stale screenshot shows.",
-        "ifOut": "Bench him for any available Yahoo free agent \u2014 he is a guaranteed zero."
-      },
-      {
-        "slot": "TE",
-        "name": "Isaiah Likely",
-        "team": "NYG",
-        "status": "",
-        "call": "start",
-        "note": "Played Sunday vs. Indianapolis; early box-score fragments show him leading Giants receivers, but I couldn't confirm an exact fantasy line \u2014 treat as a starter if still rostered.",
-        "ifOut": ""
-      },
-      {
-        "slot": "K",
-        "name": "Jason Myers",
-        "team": "SEA",
-        "status": "",
-        "call": "watch",
-        "note": "Seahawks played at San Francisco Sunday; couldn't confirm a final score or his line this run.",
-        "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
-      },
-      {
-        "slot": "DEF",
-        "name": "49ers",
-        "team": "SF",
-        "status": "",
-        "call": "start",
-        "note": "Hosted Seattle Sunday \u2014 couldn't confirm final score this run.",
-        "ifOut": ""
-      }
-    ]
-  },
-  "analysis": {
-    "sleeper": [
-      {
-        "slot": "QB",
-        "name": "Tyler Shough",
-        "team": "NO",
-        "pos": "QB",
-        "opp": "TBD",
-        "defRank": null,
-        "defRankNote": "Week 13 opponent not yet locked for New Orleans in this search.",
-        "weather": {
-          "impact": "none",
-          "note": "n/a \u2014 opponent/site unconfirmed"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Playing through a throwing-shoulder injury suffered Sunday (diagnosis pending) \u2014 the real Week 13 question is health, not matchup. Watch the Wednesday injury report."
-      },
-      {
-        "slot": "RB",
-        "name": "Dylan Sampson",
-        "team": "CLE",
-        "pos": "RB",
-        "opp": "CIN",
-        "defRank": null,
-        "defRankNote": "No confirmed run-defense rank for Cincinnati found this search.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Huntington Bank Field, early Dec \u2014 no severe forecast at this range"
-        },
-        "vegas": {
-          "total": 43.5,
-          "spread": -4.0,
-          "impliedTeam": 19.8
-        },
-        "takeaway": "Road game at Cincinnati Thursday 12/3 (CIN -4, 43.5 total per Dimers, early/moving line) \u2014 still splitting touches 50/50 with Judkins, capped ceiling either way."
-      },
-      {
-        "slot": "RB",
-        "name": "Chase Brown",
-        "team": "CIN",
-        "pos": "RB",
-        "opp": "CLE",
-        "defRank": null,
-        "defRankNote": "No confirmed run-defense rank for Cleveland found this search.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Huntington Bank Field, early Dec"
-        },
-        "vegas": {
-          "total": 43.5,
-          "spread": 4.0,
-          "impliedTeam": 23.8
-        },
-        "takeaway": "Favored on the road at Cleveland (CIN -4, 43.5 total per Dimers), but Samaje Perine is now out-touching him \u2014 start with lowered expectations, not the auto-start he was a month ago."
-      },
-      {
-        "slot": "WR",
-        "name": "Zay Flowers",
-        "team": "BAL",
-        "pos": "WR",
-        "opp": "BYE",
-        "defRank": null,
-        "defRankNote": "N/A \u2014 bye week.",
-        "weather": {
-          "impact": "none",
-          "note": "n/a \u2014 bye"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Ravens are on their Week 13 bye. Nothing to analyze \u2014 sit him, enjoy the 22.0-point Week 12 send-off."
-      },
-      {
-        "slot": "WR",
-        "name": "Malik Washington",
-        "team": "MIA",
-        "pos": "WR",
-        "opp": "TBD",
-        "defRank": null,
-        "defRankNote": "N/A \u2014 injured.",
-        "weather": {
-          "impact": "none",
-          "note": "n/a"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Carted off with a knee injury Sunday; Miami beat writers are already floating season-ending. Bench, don't wait on a Wednesday report here."
-      },
-      {
-        "slot": "TE",
-        "name": "Brenton Strange",
-        "team": "JAX",
-        "pos": "TE",
-        "opp": "CHI",
-        "defRank": null,
-        "defRankNote": "No confirmed TE-defense rank for Chicago found this search.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Soldier Field, early Dec \u2014 no severe forecast at this range"
-        },
-        "vegas": {
-          "total": 47.5,
-          "spread": 3.0,
-          "impliedTeam": 22.25
-        },
-        "takeaway": "In the concussion protocol \u2014 needs to clear it to play at Chicago (CHI -3, 47.5 total per DraftKings). Even if cleared, don't assume full practice participation by Thursday; have Henry ready regardless."
-      },
-      {
-        "slot": "FLEX",
-        "name": "Pat Bryant",
-        "team": "DEN",
-        "pos": "WR",
-        "opp": "N/A",
-        "defRank": null,
-        "defRankNote": "N/A \u2014 Week 12 game already final.",
-        "weather": {
-          "impact": "none",
-          "note": "n/a \u2014 game complete"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Final: 8.2 points from Friday's international game. Nothing left to analyze for this slate."
-      },
-      {
-        "slot": "FLEX",
-        "name": "Hunter Henry",
-        "team": "NE",
-        "pos": "TE",
-        "opp": "BUF",
-        "defRank": null,
-        "defRankNote": "No confirmed TE-defense rank for Buffalo found this search.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Gillette Stadium, early Dec \u2014 no severe forecast at this range"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Patriots host Buffalo Sunday 12/6 \u2014 no clean 2026 line found yet this early in the week. Recommend moving him to the TE slot (his real position) now that Strange is down."
-      },
-      {
-        "slot": "K",
-        "name": "Brandon Aubrey",
-        "team": "DAL",
-        "pos": "K",
-        "opp": "SEA",
-        "defRank": null,
-        "defRankNote": "N/A for kickers.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Lumen Field, Seattle \u2014 no severe forecast at this range"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Cowboys play at Seattle on Monday Night Football 12/7 \u2014 line not posted yet this early in the week."
-      },
-      {
-        "slot": "DEF",
-        "name": "Jacksonville Jaguars",
-        "team": "JAX",
-        "pos": "DEF",
-        "opp": "CHI",
-        "defRank": null,
-        "defRankNote": "Reflects a 7-2-ish Bears offense that's a real step up from Tennessee.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Soldier Field, early Dec"
-        },
-        "vegas": {
-          "total": 47.5,
-          "spread": 3.0,
-          "impliedTeam": 22.25
-        },
-        "takeaway": "Road underdogs at Chicago (CHI -3, 47.5 total per DraftKings) \u2014 still start, but this is a real step down from the Titans blowout matchup."
-      }
-    ],
-    "yahoo": [
-      {
-        "slot": "QB",
-        "name": "Matthew Stafford",
-        "team": "LAR",
-        "pos": "QB",
-        "opp": "TBD",
-        "defRank": null,
-        "defRankNote": "Roster/schedule unverified.",
-        "weather": {
-          "impact": "none",
-          "note": "SoFi Stadium has a weather-protective canopy \u2014 dome-like"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
-      },
-      {
-        "slot": "RB",
-        "name": "Blake Corum",
-        "team": "LAR",
-        "pos": "RB",
-        "opp": "TBD",
-        "defRank": null,
-        "defRankNote": "Roster/schedule unverified.",
-        "weather": {
-          "impact": "none",
-          "note": "SoFi Stadium \u2014 dome-like"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
-      },
-      {
-        "slot": "RB",
-        "name": "Quinshon Judkins",
-        "team": "CLE",
-        "pos": "RB",
-        "opp": "CIN",
-        "defRank": null,
-        "defRankNote": "No confirmed run-D rank for Cincinnati found this search.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Huntington Bank Field, early Dec"
-        },
-        "vegas": {
-          "total": 43.5,
-          "spread": -4.0,
-          "impliedTeam": 19.8
-        },
-        "takeaway": "Same Thursday 12/3 game as your Sleeper RBs (CIN -4, 43.5 total per Dimers) \u2014 lead-back role if still rostered, but no 2026 injury confirmation found this run."
-      },
-      {
-        "slot": "WR",
-        "name": "George Pickens",
-        "team": "DAL",
-        "pos": "WR",
-        "opp": "N/A",
-        "defRank": null,
-        "defRankNote": "N/A \u2014 game final.",
-        "weather": {
-          "impact": "none",
-          "note": "dome, game complete"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Already played Thanksgiving \u2014 nothing left to analyze."
-      },
-      {
-        "slot": "W/R/T",
-        "name": "Makai Lemon",
-        "team": "PHI",
-        "pos": "WR",
-        "opp": "N/A",
-        "defRank": null,
-        "defRankNote": "N/A \u2014 game final.",
-        "weather": {
-          "impact": "none",
-          "note": "dome, game complete"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Already played Thanksgiving \u2014 nothing left to analyze. Note: he's your best Sleeper bench performer this week (16.1 pts), a good signal his role is trending up if still on this roster too."
-      },
-      {
-        "slot": "WR",
-        "name": "Garrett Wilson",
-        "team": "NYJ",
-        "pos": "WR",
-        "opp": "N/A",
-        "defRank": null,
-        "defRankNote": "N/A \u2014 on IR.",
-        "weather": {
-          "impact": "none",
-          "note": "n/a"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Confirmed out through at least Week 14 (IR, knee). Zero fantasy value right now regardless of matchup."
-      },
-      {
-        "slot": "TE",
-        "name": "Isaiah Likely",
-        "team": "NYG",
-        "pos": "TE",
-        "opp": "IND",
-        "defRank": null,
-        "defRankNote": "No confirmed TE-D rank for Indianapolis found this search.",
-        "weather": {
-          "impact": "none",
-          "note": "Lucas Oil Stadium \u2014 retractable roof, treat as dome-like"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Played Sunday vs. Indianapolis; early fragments suggest a lead-receiver day for the Giants, but no confirmed fantasy line this run."
-      },
-      {
-        "slot": "K",
-        "name": "Jason Myers",
-        "team": "SEA",
-        "pos": "K",
-        "opp": "SF",
-        "defRank": null,
-        "defRankNote": "N/A for kickers.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Levi's Stadium"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Played at San Francisco Sunday \u2014 couldn't confirm the final score or his line this run."
-      },
-      {
-        "slot": "DEF",
-        "name": "49ers",
-        "team": "SF",
-        "pos": "DEF",
-        "opp": "SEA",
-        "defRank": null,
-        "defRankNote": "Reflects the Seahawks offense; no numeric grade confirmed this search.",
-        "weather": {
-          "impact": "none",
-          "note": "outdoor Levi's Stadium"
-        },
-        "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
-        },
-        "takeaway": "Hosted Seattle Sunday \u2014 couldn't confirm the final score this run."
-      }
-    ]
-  },
-  "news": [
-    {
-      "player": "Brenton Strange",
-      "team": "JAX",
-      "headline": "Jaguars' Brenton Strange: Under evaluation for concussion",
-      "summary": "Strange left Jacksonville's Week 12 win over Tennessee in the fourth quarter with a concussion after catching 5 of 5 targets for 58 yards, and now needs to clear protocol before Week 13.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/jaguars-brenton-strange-under-evaluation-for-concussion/",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Malik Washington",
-      "team": "MIA",
-      "headline": "Malik Washington (knee) carted to locker room",
-      "summary": "Washington was carted off in the first quarter of Miami's Week 12 loss to the Jets with a knee injury, and Miami-based reporters are already speculating it could end his season.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/malik-washington-knee-carted-to-locker-room",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Bhayshul Tuten",
-      "team": "JAX",
-      "headline": "Jaguars rule out Bhayshul Tuten (foot/ankle)",
-      "summary": "Tuten was ruled out for Week 12 against Tennessee after reaggravating his ankle/foot injury and missing practice all week, clearing the way for Chris Rodriguez Jr. to take on a bigger role.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-27/jaguars-rule-out-bhayshul-tuten-foot-ankle",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Tee Higgins",
-      "team": "CIN",
-      "headline": "Tee Higgins inactive for Week 12 vs. Saints",
-      "summary": "Higgins was ruled out for Cincinnati's Week 12 win over New Orleans with a hamstring injury after a Friday setback, and his timeline beyond this week is still unclear.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/tee-higgins-inactive-for-week-12-vs-saints",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Tyler Shough",
-      "team": "NO",
-      "headline": "Shough (shoulder) returns vs. Bengals",
-      "summary": "Shough hurt his throwing shoulder diving forward on a third-quarter scramble against Cincinnati, briefly left for the medical tent, but returned and finished the loss without a clear official diagnosis yet.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/shough-shoulder-returns-vs-bengals",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Chase Brown",
-      "team": "CIN",
-      "headline": "Chase Brown totals 30 yards vs. Saints",
-      "summary": "Brown wasn't hurt, but Cincinnati leaned on Samaje Perine (14 carries to Brown's 12) in Week 12, and multiple outlets now describe the backfield as a genuine timeshare rather than Brown's workload alone.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/chase-brown-totals-30-yards-vs-saints",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Dylan Sampson",
-      "team": "CLE",
-      "headline": "Six touches for Dylan Sampson in Week 12",
-      "summary": "Sampson managed just six touches for 31 total yards in Cleveland's Week 12 loss, continuing a roughly even split with Quinshon Judkins in the backfield.",
-      "source": "NBC Sports",
-      "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/six-touches-for-dylan-sampson-in-week-12-loss",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Garrett Wilson",
-      "team": "NYJ",
-      "headline": "Garrett Wilson injury update: Jets WR knee",
-      "summary": "Wilson tore his knee in a Week 10 win over Cleveland, went on IR, and is expected to miss the Jets' games through at least Week 14.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/nfl/news/garrett-wilson-injury-update-jets-wr-knee/",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Michael Wilson",
-      "team": "ARI",
-      "headline": "Arizona Cardinals WR Michael Wilson out for rest of season with neck fracture",
-      "summary": "Wilson played most of a Week 9 game with a fractured neck vertebra before the Cardinals placed him on IR; he's done for 2026 and the team doesn't consider it career-threatening.",
-      "source": "KOLD News 13",
-      "url": "https://www.kold.com/2026/11/09/arizona-cardinals-wr-michael-wilson-out-rest-season-with-neck-fracture/",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Marvin Harrison Jr.",
-      "team": "HOU",
-      "headline": "Texans Have Immediate Plan For Marvin Harrison Jr. Against Jaguars",
-      "summary": "Harrison is still working through a hamstring issue and a capped role under HC DeMeco Ryans, but he broke out for 16.3 fantasy points on your Sleeper bench in Week 12.",
-      "source": "Newsweek",
-      "url": "https://www.newsweek.com/sports/nfl/texans-have-immediate-plan-for-marvin-harrison-jr-against-jaguars-12579890",
-      "at": "2026-11-30T06:16:07-08:00"
-    },
-    {
-      "player": "Zay Flowers",
-      "team": "BAL",
-      "headline": "Ravens' Zay Flowers: Leading receiver in Week 12 win",
-      "summary": "Flowers posted his best game of the season (22.0 fantasy points) in Baltimore's Week 12 win, right before the Ravens' Week 13 bye.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/ravens-zay-flowers-leading-receiver-in-week-12-win",
-      "at": "2026-11-30T06:16:07-08:00"
-    }
+ "updatedAt": "2026-12-01T06:25:02-08:00",
+ "week": 13,
+ "yahoo": {
+  "updatedAt": "2026-09-13",
+  "week": 13,
+  "opponent": "OJ Simpsons Glove Company (per original season-preview screenshot; NOT reconfirmed live \u2014 schedules/opponents can change)",
+  "oppManager": "unknown \u2014 not shown in any screenshot",
+  "record": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 79 days)",
+  "oppRecord": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 79 days)",
+  "myProj": 70.73,
+  "oppProj": 87.64,
+  "myPts": null,
+  "oppPts": null,
+  "winProb": "unverified \u2014 still no new screenshots, now 79 days stale (last one 2026-09-13). Roster below is last confirmed from Week 1 and almost certainly wrong by now. CONFIRMED via web search this run: Garrett Wilson's season is now OFFICIALLY OVER, not just day-to-day IR \u2014 Jets coach Aaron Glenn said he will not return this season. If he's still parked in your lineup, drop or stash on IR immediately. Please drop fresh screenshots in the War room Drive folder \u2014 this has now been stale for 79 days straight.",
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Matthew Stafford",
+    "team": "LAR",
+    "pos": "QB",
+    "game": "BYE",
+    "status": "BYE",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "RB",
+    "name": "Blake Corum",
+    "team": "LAR",
+    "pos": "RB",
+    "game": "BYE",
+    "status": "BYE",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "RB",
+    "name": "Quinshon Judkins",
+    "team": "CLE",
+    "pos": "RB",
+    "game": "BYE",
+    "status": "BYE",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "WR",
+    "name": "George Pickens",
+    "team": "DAL",
+    "pos": "WR",
+    "game": "Sun 1:00p vs TEN \u2014 played: 7/102/1TD",
+    "status": "",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "WR",
+    "name": "Garrett Wilson",
+    "team": "NYJ",
+    "pos": "WR",
+    "game": "Season-ending IR (knee) \u2014 Jets coach Aaron Glenn confirmed he will NOT return this season",
+    "status": "IR",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Makai Lemon",
+    "team": "PHI",
+    "pos": "WR",
+    "game": "Sun 1:00p vs PIT",
+    "status": "",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "TE",
+    "name": "Isaiah Likely",
+    "team": "NYG",
+    "pos": "TE",
+    "game": "Sun 4:25p vs JAX",
+    "status": "",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Michael Wilson",
+    "team": "ARI",
+    "pos": "WR",
+    "game": "OUT FOR SEASON \u2014 fractured neck vertebra, IR since 11/10",
+    "status": "IR",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "K",
+    "name": "Jason Myers",
+    "team": "SEA",
+    "pos": "K",
+    "game": "BYE",
+    "status": "BYE",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "DEF",
+    "name": "49ers",
+    "team": "SF",
+    "pos": "DEF",
+    "game": "Sun 5:20p vs MIN",
+    "status": "",
+    "proj": null,
+    "pts": null
+   }
   ],
-  "waivers": {
-    "text": "SLEEPER \u2014 $28 FAAB left, and the trade deadline is THIS WEEK (Week 12) so there's no reason to sit on cash. Top priority: Chris Rodriguez Jr. (RB, JAX) \u2014 Tuten's direct handcuff, newly relevant after Monday's \"reaggravated ankle\" report. FAAB $9, drop Audric Estime (RB, NO \u2014 \"Out,\" buried, your worst bench spot). Next: Evan Engram (TE, DEN) \u2014 a real answer to your thin-at-TE problem whether or not the Gesicki trade below lands. FAAB $4, drop Jordan Watkins (WR, SF \u2014 buried 4th, no path to touches) if the trade doesn't go through; otherwise just carry him as your 6th bench piece this week. Three honorable mentions, no FAAB recommended given how tight your remaining budget is: Mason Taylor (TE, NYJ rookie) as a second speculative TE stash if Engram gets snapped up first; Washington Commanders DEF and NYG DEF as one-week streams \u2014 skip both, your own Jaguars DEF has the best matchup on your entire roster this week (5.5-point home favorite over a bottom-tier Titans offense). Save the remaining ~$15 for a cleaner opportunity once Thursday/Friday injury reports settle \u2014 there's real churn at RB as the playoff race tightens.\n\nYAHOO \u2014 still no waiver-wire visibility (private league, no login, screenshots 72 days stale). Check the Yahoo app directly for your actual roster and free-agent pool before making any move \u2014 if Michael Wilson is still rostered, that's your most urgent drop regardless of what else you do.",
-    "at": "2026-11-24T06:20:00-08:00"
-  },
-  "trades": {
-    "text": "SLEEPER \u2014 New idea this week, and it's grounded in actual roster data: efrain115 (8-3, in the thick of the 1-seed race) is carrying THREE tight ends \u2014 starter Isaiah Likely, plus Mike Gesicki and T.J. Hockenson both stuck on the bench. Offer Jordan Watkins (WR, SF) + Dylan Sampson (RB, CLE) \u2014 two pure bench fliers you aren't starting and wouldn't miss \u2014 for Mike Gesicki. It fixes your single biggest roster weakness (TE) without touching a single one of your current starters, and hands them two depth pieces for a TE3 they have no use for. Checked against weeks 15-17 first: this makes you stronger, not weaker, since Gesicki unseats nothing you currently start \u2014 exactly the kind of move that's fine to make even while you're fighting for a playoff spot. Separate note, not pursued: JonnyClips (8-3, 1st place) is also sitting on a Brock Bowers/Mark Andrews TE surplus, but Bowers is currently tagged \"Out\" and the gap between what a 1st-place, fully-stacked roster would want back and what you can offer without touching a starter is too wide for a realistic one-sided ask this week \u2014 Gesicki is the more realistic shot.\n\nYAHOO \u2014 still no visibility into other Yahoo rosters (private league, no login) and no trade.txt in the War room Drive folder this run. No trade idea.",
-    "at": "2026-11-24T06:20:00-08:00"
-  },
-  "season": [
-    {
-      "week": 1,
-      "league": "Sleeper",
-      "me": 118.06,
-      "opp": 151.56,
-      "result": "L",
-      "record": "0-1",
-      "bench": "56.3",
-      "lesson": "Started Josh Downs (5.7) over Stefon Diggs sitting on the bench (15.5) in the flex \u2014 9.8 points left on the table. Separately, Zay Flowers' 26-point day ended in a hamstring re-injury that's now clouding Week 2; watch practice reports closely on players who leave games early even when the box score looks great."
-    },
-    {
-      "week": 2,
-      "league": "Sleeper",
-      "me": 115.48,
-      "opp": 136.1,
-      "result": "L",
-      "record": "0-2",
-      "bench": "56.48",
-      "lesson": "Tyler Shough (22.38, waiver QB stash) outscored started QB Justin Herbert (9.88) by 12.5 \u2014 not a real swap given Shough's a Saints starter you don't play, but the bigger miss was starting Michael Wilson (3.8) over bench WR Josh Downs (14.2), a 10.4-point gap; the Week 3 lineup already has that fixed. Also: Zay Flowers stayed rostered through a scoreless Week 2 (ruled Out, no IR move) \u2014 a wasted bench spot two weeks running."
-    },
-    {
-      "week": 3,
-      "league": "Sleeper",
-      "me": 127.54,
-      "opp": 120.08,
-      "result": "W",
-      "record": "1-2",
-      "bench": "73.5",
-      "lesson": "Michael Wilson (25.9) outscored started Josh Downs (12.7) by 13.2 on the bench \u2014 the second straight week a bench WR beat a starter by double digits. Backup QB Tyler Shough (24.8) also beat Herbert (13.74) again. Tempting as that pattern looks, don't chase last week's points by benching your clearly better asset \u2014 that exact overcorrection sat live in your Week 4 lineup for five straight days (Shough over Herbert) until this run flagged it again."
-    },
-    {
-      "week": 4,
-      "league": "Sleeper",
-      "me": 138.3,
-      "opp": 135.72,
-      "result": "W",
-      "record": "2-2",
-      "bench": "86.6",
-      "lesson": "Left the QB slot completely empty all week (Shough would've scored 15.94 sitting there unused) and started Josh Downs (4.6) over Omarion Hampton (13.3) in the flex \u2014 an 8.7-point unforced error stacked on a totally wasted roster slot. A win over a weak opponent papered over the worst bench-management week of the season so far; double-check every single slot is filled before Thursday lock, every week, no exceptions."
-    },
-    {
-      "week": 5,
-      "league": "Sleeper",
-      "me": 84.42,
-      "opp": 130.2,
-      "result": "L",
-      "record": "2-3",
-      "bench": "36.44",
-      "lesson": "Nothing was mismanaged this week (Herbert/Tuten/Brown/Higgins/Wilson/Strange/Downs/Flowers/Aubrey/Jaguars was the right call going in) \u2014 Weak Homie Quon just had a bigger week. First game with Mike Gesicki rostered: he scored 7.4 on the bench in his debut, real TE depth for the first time all season. Separately, Jaguars DEF cratered to 2.0 for the second time in three weeks despite a plus matchup grade \u2014 stop trusting the defRank alone for that unit, check the actual opposing offense's health too."
-    },
-    {
-      "week": 6,
-      "league": "Sleeper",
-      "me": 108.96,
-      "opp": 128.48,
-      "result": "L",
-      "record": "2-4",
-      "bench": "39.66",
-      "lesson": "Correctly sat Tee Higgins and Chase Brown through Cincinnati's bye (both would've scored 0 either way), but still left 10.9 points on the bench elsewhere: Dameon Pierce (15.0) outscored started RB Woody Marks (10.1) by 4.9, and bench K Jason Myers (7.0) beat started K Brandon Aubrey (1.0) by 6.0. Bigger trap now unfolding into Week 7: Bhayshul Tuten's huge Week 6 output (24.7) and a quiet Herbert bench week apparently prompted a swap into both of them as Week 7 starters \u2014 except Jacksonville AND the Chargers are both on bye Week 7. Don't chase last week's box score without checking the bye schedule first."
-    },
-    {
-      "week": 7,
-      "league": "Sleeper",
-      "me": 129.42,
-      "opp": 125.12,
-      "result": "W",
-      "record": "3-4",
-      "bench": "30.80",
-      "lesson": "Bench K Brandon Aubrey (14.0) outscored started Jason Myers (8.0) by 6.0 \u2014 the week's only avoidable miss; Tuten and Hampton both being on bye forced the rest of the lineup, no mistake there. The bigger story heading into Week 8: Tyler Shough is your ONLY rostered QB, and New Orleans' bye lands this week \u2014 a zero-QB-depth problem that's been sitting unnoticed on this roster all season and is now live. Fix it on waivers, and keep a real backup QB rostered going forward so a single bye week doesn't cost you a start."
-    },
-    {
-      "week": 8,
-      "league": "Sleeper",
-      "me": 160.26,
-      "opp": 124.58,
-      "result": "W",
-      "record": "4-4",
-      "bench": "28.00",
-      "lesson": "Zay Flowers' 0.0 is now explained and wasn't a bad call \u2014 Lamar Jackson left the Bills game on the first series with a thumb injury (surgery, IR-bound) and Baltimore's backup QB play sank the whole passing game; nothing to have flagged going in. Real lesson: Antonio Williams (10.4) was sitting in that exact same WR slot on your bench the entire game \u2014 a same-slot swap beats a blank week, FLEX-only bench adds (Sampson, MHJ, added the same week) couldn't have helped there since they can't fill a straight WR spot."
-    },
-    {
-      "week": 9,
-      "league": "Sleeper",
-      "me": 90.66,
-      "opp": 145.96,
-      "result": "L",
-      "record": "4-5",
-      "bench": "55.50",
-      "lesson": "Lost by 55.3, mostly because Im robin u son simply had a monster week (145.96) \u2014 but you still left 55.5 on your own bench. Michael Wilson's 12.0 sat behind Adonai Mitchell's 0.0 in the FLEX (12-point swing, the exact same trap flagged in Week 4), and Tyler Shough's 19.7 sat behind Joe Milton's 13.16 at QB in Milton's first career start. Three separate weeks now a bench piece has outscored the starter in its own slot by double digits \u2014 stop locking lineups Tuesday and run one more check Thursday/Friday once practice reports are out."
-    },
-    {
-      "week": 10,
-      "league": "Sleeper",
-      "me": 109.78,
-      "opp": 132.94,
-      "result": "L",
-      "record": "4-6",
-      "bench": "33.0",
-      "lesson": "Brenton Strange (8.9, bench) outscored started TE Hunter Henry (4.2) by 4.7, and Dylan Sampson (7.7, bench) beat started RB-flex Audric Estime (2.1) by 5.6 \u2014 two slot-for-slot misses stacked in the same week. Both are moot now since Strange starts and Henry's benched, but it's the same pattern as weeks 4/8/9: check every marginal bench piece against its starter before Thursday lock, not just the obvious ones."
-    },
-    {
-      "week": 11,
-      "league": "Sleeper",
-      "me": 90.68,
-      "opp": 152.06,
-      "result": "L",
-      "record": "4-7",
-      "bench": "33.88",
-      "lesson": "Lost by 61.4 mostly because Emeka Eggbucock simply had a monster week (152.06) \u2014 nothing meaningfully mismanaged: bench WR Malik Washington's 7.1 barely beat started flex Adonai Mitchell's 5.0, and backup QB Fernando Mendoza's huge 23.88 was stranded behind Shough with no second QB slot to use it. The real lesson is structural, not tactical: you're now 4-7 in 8th place, and the 6th playoff seed sits at 6-5 with three weeks (12-14) left before the Week 15 cutoff \u2014 treat every remaining week as a must-win, and revisit the Gesicki/TE trade idea if it doesn't land this week."
-    }
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Parker Washington",
+    "team": "JAX",
+    "pos": "WR",
+    "game": "Sun 4:25p @ NYG",
+    "status": "",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "BN",
+    "name": "Tank Bigsby",
+    "team": "PHI",
+    "pos": "RB",
+    "game": "Sun 1:00p vs PIT",
+    "status": "IR",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "IR",
+    "name": "Travis Etienne Jr.",
+    "team": "NO",
+    "pos": "RB",
+    "game": "Active since Wk10 \u2014 14 car/76 yds Wk11 vs CHI, role growing",
+    "status": "",
+    "proj": null,
+    "pts": null
+   },
+   {
+    "slot": "BN",
+    "name": "Chig Okonkwo",
+    "team": "WAS",
+    "pos": "TE",
+    "game": "Mon 5:15p vs CIN",
+    "status": "",
+    "proj": null,
+    "pts": null
+   }
+  ],
+  "opp": [],
+  "standings": [
+   {
+    "team": "Serving Punt",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "The White Man's Run Game",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "GIBBBBBYYYY",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "Bullseye simarpal",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "Mostaza Picante",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "FrostFosterHome",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "Kade",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "Tight End Danny",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "KING VERGA",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "First Down Syndrome",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "OJ Simpsons Glove Company",
+    "record": "0-0-0",
+    "pf": "0.00"
+   },
+   {
+    "team": "BigDoughSummers",
+    "record": "0-0-0",
+    "pf": "0.00"
+   }
+  ],
+  "schedule": [
+   {
+    "week": 1,
+    "oppName": "GIBBBBBYYYY",
+    "myPts": 103.75,
+    "oppPts": 115.43
+   },
+   {
+    "week": 2,
+    "oppName": "OJ Simpsons Glove Company",
+    "myPts": 104.73,
+    "oppPts": 110.58
+   },
+   {
+    "week": 3,
+    "oppName": "Serving Punt",
+    "myPts": 105.25,
+    "oppPts": 110.44
+   },
+   {
+    "week": 4,
+    "oppName": "BigDoughSummers",
+    "myPts": 103.84,
+    "oppPts": 108.14
+   },
+   {
+    "week": 5,
+    "oppName": "KING VERGA",
+    "myPts": 103.7,
+    "oppPts": 113.47
+   },
+   {
+    "week": 6,
+    "oppName": "Kade",
+    "myPts": 90.8,
+    "oppPts": 87.78
+   },
+   {
+    "week": 7,
+    "oppName": "Mostaza Picante",
+    "myPts": 92.95,
+    "oppPts": 110.56
+   },
+   {
+    "week": 8,
+    "oppName": "Tight End Danny",
+    "myPts": 81.64,
+    "oppPts": 101.05
+   },
+   {
+    "week": 9,
+    "oppName": "FrostFosterHome",
+    "myPts": 105.98,
+    "oppPts": 92.23
+   },
+   {
+    "week": 10,
+    "oppName": "First Down Syndrome",
+    "myPts": 105.1,
+    "oppPts": 96.78
+   },
+   {
+    "week": 11,
+    "oppName": "The White Man's Run Game",
+    "myPts": 70.73,
+    "oppPts": 87.64
+   },
+   {
+    "week": 12,
+    "oppName": "GIBBBBBYYYY",
+    "myPts": 105.64,
+    "oppPts": 112.69
+   },
+   {
+    "week": 13,
+    "oppName": "OJ Simpsons Glove Company",
+    "myPts": 94.07,
+    "oppPts": 107.0
+   },
+   {
+    "week": 14,
+    "oppName": "Serving Punt",
+    "myPts": 90.23,
+    "oppPts": 102.69
+   }
   ]
+ },
+ "brief": {
+  "text": "GANGSTAS PARADISE (Sleeper) \u2014 Week 12 recap: lost 90.42-103.34, now 4-8 in 8th place. Biggest miss: you started Malik Washington (3.3, now torn ACL/done for the year) over bench WRs Makai Lemon (16.1) and Adonai Mitchell (15.5) in the same WR slot \u2014 a 12.8-point gift that alone would've nearly erased the 12.9-point loss; stacking that with benching Marvin Harrison Jr. (16.3) behind a FLEX Pat Bryant start would have flipped it to a win.\n\nDo now: three starters need fixing before Sunday \u2014 Zay Flowers is on the Ravens' bye, Malik Washington tore his ACL and is done for the season, and Brenton Strange is in the concussion protocol with no clearance yet. Worse, your bench cupboard is nearly bare: Adonai Mitchell (your other bench WR) and Fernando Mendoza (your only backup QB) are BOTH also on bye this week, leaving just Pat Bryant as a clean healthy fill-in. You have one open WR/FLEX slot with no healthy body on the roster \u2014 go grab a waiver WR (Jerry Jeudy, if truly available) today, don't wait for Wednesday.\nLocks next 24h: none \u2014 earliest kickoff is Sunday 10:00am PT (Saints/Jaguars/Browns/Bengals games).\nLineup: start Sampson, Brown, Marvin Harrison Jr., Makai Lemon, Aubrey, Jacksonville DEF. Swap in Pat Bryant for Flowers (bye) and Hunter Henry for Strange (concussion protocol) unless Strange is a full practice participant Friday. Shough (shoulder) is a watch, not a bench \u2014 but you have zero backup QB if he's downgraded. If Strange is out, start Henry. If Shough is out, you have no rostered replacement \u2014 add a streaming QB.\nWaivers / trades: see the Waivers tab \u2014 emergency WR add is priority #1 this week; Sleeper trades are closed, deadline passed last week.\n\nGAME OF THROWS (Yahoo) \u2014 still flying blind: screenshots are now 79 days stale (last one 9/13), roster below is last confirmed from Week 1 and is almost certainly wrong.\nDo now: send fresh screenshots. One hard fact did surface this run \u2014 Garrett Wilson's season is now OFFICIALLY OVER (Jets coach confirmed he won't return), not just a weekly IR watch \u2014 drop or IR him in the Yahoo app directly if he's still rostered, regardless of what this stale data shows.\nLocks next 24h: unknown \u2014 can't verify without current data.\nLineup: can't be trusted \u2014 treat the lineup tab as a placeholder until you send new screenshots.\nWaivers / trades: no Yahoo waiver visibility this run (private league); no trade.txt found in the Drive folder.\n\nFYI: Dylan Sampson is out-snapping Judkins for Cleveland, Samaje Perine is out-touching your Chase Brown in Cincinnati's backfield (no demotion, just a trend to watch), and Marvin Harrison Jr. is fully healthy and trending up after his hamstring absence.\nData: Sleeper live \u00b7 Yahoo screenshots from 2026-09-13 (79 days stale \u2014 please send new ones)",
+  "at": "2026-12-01T06:25:02-08:00",
+  "mode": "tuesday"
+ },
+ "lineup": {
+  "sleeper": [
+   {
+    "slot": "QB",
+    "name": "Tyler Shough",
+    "team": "NO",
+    "status": "Questionable",
+    "call": "watch",
+    "note": "Shoulder injury sliding after a scramble in the Wk12 loss to Cincinnati; Kellen Moore said Monday he's still being evaluated. Locks early (10:00am PT Sun) vs a tough GB pass defense (~20.5 implied).",
+    "ifOut": "No rostered backup \u2014 Fernando Mendoza is on the Raiders' Week 13 bye. If Shough is downgraded by Friday, grab a streaming QB off waivers Wednesday."
+   },
+   {
+    "slot": "RB",
+    "name": "Dylan Sampson",
+    "team": "CLE",
+    "status": "",
+    "call": "start",
+    "note": "Out-snapped Judkins 39-28 for a second straight week; best game environment on your roster (Browns-Bengals, 43.5 total), implied 19.75.",
+    "ifOut": ""
+   },
+   {
+    "slot": "RB",
+    "name": "Chase Brown",
+    "team": "CIN",
+    "status": "",
+    "call": "start",
+    "note": "Samaje Perine has out-produced him two straight weeks (64 yds/14 car, ~49% snaps last week) but no injury/demotion \u2014 still the start, highest implied total on your roster (23.75) vs a plus Cleveland run D.",
+    "ifOut": ""
+   },
+   {
+    "slot": "WR",
+    "name": "Zay Flowers",
+    "team": "BAL",
+    "status": "BYE",
+    "call": "sit",
+    "note": "Ravens are on the Week 13 bye \u2014 guaranteed zero if left in.",
+    "ifOut": "Pat Bryant (DEN, bench) \u2014 your only clean, healthy bench WR; start him here."
+   },
+   {
+    "slot": "WR",
+    "name": "Malik Washington",
+    "team": "MIA",
+    "status": "IR",
+    "call": "sit",
+    "note": "Tore his ACL in Miami's Wk12 loss to the Jets \u2014 done for the season, Dolphins placing him on IR. This is a drop, not a bench call.",
+    "ifOut": "Move Marvin Harrison Jr. up from FLEX. That still leaves one open WR/FLEX-type slot \u2014 see Do Now: add a waiver WR (Jerry Jeudy) before Sunday."
+   },
+   {
+    "slot": "TE",
+    "name": "Brenton Strange",
+    "team": "JAX",
+    "status": "Questionable",
+    "call": "watch",
+    "note": "In concussion protocol after Wk12 vs Tennessee; availability unresolved as of Monday. Even healthy, Chicago is only a middling TE matchup.",
+    "ifOut": "Hunter Henry (NE, bench) \u2014 clean healthy swap. Default to Henry unless Strange is a full practice participant by Friday."
+   },
+   {
+    "slot": "FLEX",
+    "name": "Marvin Harrison Jr.",
+    "team": "HOU",
+    "status": "",
+    "call": "start",
+    "note": "Back from a hamstring absence, scored + 63 yards last week. Plus matchup at a leaky PIT secondary (~29-30 pts/g allowed to WRs), implied 21.5, and locks last among your starters (SNF) for max decision flexibility.",
+    "ifOut": ""
+   },
+   {
+    "slot": "FLEX",
+    "name": "Makai Lemon",
+    "team": "PHI",
+    "status": "",
+    "call": "start",
+    "note": "Eagles are heavy road favorites (-8.5, implied 26.0 \u2014 highest team total on your roster) even against a middling ARI defense; game script carries this start.",
+    "ifOut": ""
+   },
+   {
+    "slot": "K",
+    "name": "Brandon Aubrey",
+    "team": "DAL",
+    "status": "",
+    "call": "start",
+    "note": "Cowboys implied 22.0 in the week's 2nd-highest total (48.5). Monday night in Seattle \u2014 only routine PNW rain in the forecast, nothing extreme, but it's the latest lock on your roster so give it one more look Monday afternoon.",
+    "ifOut": ""
+   },
+   {
+    "slot": "DEF",
+    "name": "Jacksonville Jaguars",
+    "team": "JAX",
+    "status": "",
+    "call": "start",
+    "note": "Streaming-caliber matchup at Chicago, not a lock \u2014 grades range from 11th to 20th this week depending on source. Watch for an unconfirmed primetime flex report.",
+    "ifOut": ""
+   }
+  ],
+  "yahoo": [
+   {
+    "slot": "QB",
+    "name": "Matthew Stafford",
+    "team": "LAR",
+    "status": "BYE",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   },
+   {
+    "slot": "RB",
+    "name": "Blake Corum",
+    "team": "LAR",
+    "status": "BYE",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   },
+   {
+    "slot": "RB",
+    "name": "Quinshon Judkins",
+    "team": "CLE",
+    "status": "BYE",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   },
+   {
+    "slot": "WR",
+    "name": "George Pickens",
+    "team": "DAL",
+    "status": "",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   },
+   {
+    "slot": "WR",
+    "name": "Garrett Wilson",
+    "team": "NYJ",
+    "status": "IR",
+    "call": "sit",
+    "note": "CONFIRMED this run: season-ending IR (knee), Jets coach Aaron Glenn says he will not return. Drop/IR him regardless of what this stale screenshot shows.",
+    "ifOut": "Any healthy bench WR from your actual current Yahoo roster \u2014 can't name one without a fresh screenshot."
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Makai Lemon",
+    "team": "PHI",
+    "status": "",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   },
+   {
+    "slot": "TE",
+    "name": "Isaiah Likely",
+    "team": "NYG",
+    "status": "",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Michael Wilson",
+    "team": "ARI",
+    "status": "IR",
+    "call": "sit",
+    "note": "Confirmed out for the season (fractured neck vertebra) since Week 11 \u2014 still applies.",
+    "ifOut": "Any healthy bench WR from your actual current Yahoo roster."
+   },
+   {
+    "slot": "K",
+    "name": "Jason Myers",
+    "team": "SEA",
+    "status": "BYE",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   },
+   {
+    "slot": "DEF",
+    "name": "49ers",
+    "team": "SF",
+    "status": "",
+    "call": "watch",
+    "note": "Roster unverified \u2014 79 days stale, send a fresh screenshot.",
+    "ifOut": "Unknown \u2014 need a current Yahoo screenshot."
+   }
+  ]
+ },
+ "analysis": {
+  "sleeper": [
+   {
+    "slot": "QB",
+    "name": "Tyler Shough",
+    "team": "NO",
+    "pos": "QB",
+    "opp": "GB",
+    "defRank": null,
+    "defRankNote": "Among the stingiest QB matchups on the slate, ~12.6-13.6 pts/g allowed to QBs (exact 1-32 rank not published) \u2014 playbook.flurrysports.org / StatPro.io, through Wk11-12.",
+    "weather": {
+     "impact": "none",
+     "note": "Caesars Superdome \u2014 dome."
+    },
+    "vegas": {
+     "total": 45.5,
+     "spread": -4.5,
+     "impliedTeam": 20.5
+    },
+    "takeaway": "Tough D, sizable underdog, and a shoulder to monitor \u2014 one of his roughest start calls of the season even before the injury."
+   },
+   {
+    "slot": "RB",
+    "name": "Dylan Sampson",
+    "team": "CLE",
+    "pos": "RB",
+    "opp": "CIN",
+    "defRank": 14,
+    "defRankNote": "Cincinnati ranks 14th of 32 vs RBs (~20.6 PPR pts/g allowed) \u2014 sharpfootballanalysis.com (nflverse), through Wk10.",
+    "weather": {
+     "impact": "none",
+     "note": "Outdoor, Cleveland \u2014 no severe forecast yet 5+ days out; re-check Thu/Fri."
+    },
+    "vegas": {
+     "total": 43.5,
+     "spread": -4,
+     "impliedTeam": 19.75
+    },
+    "takeaway": "Game stays close enough to keep Cleveland competitive; his rising 2-week snap share over Judkins matters more than the matchup rank."
+   },
+   {
+    "slot": "RB",
+    "name": "Chase Brown",
+    "team": "CIN",
+    "pos": "RB",
+    "opp": "CLE",
+    "defRank": null,
+    "defRankNote": "Cleveland is in the bottom third of run defenses this season (~18.3 PPR pts/g allowed to RBs) \u2014 a plus matchup; fantasypros.com points-allowed tracker, Wks 1-12.",
+    "weather": {
+     "impact": "none",
+     "note": "Outdoor, Cleveland \u2014 same forecast caveat as Sampson."
+    },
+    "vegas": {
+     "total": 43.5,
+     "spread": -4,
+     "impliedTeam": 23.75
+    },
+    "takeaway": "Best overall environment of the week for a Bengal \u2014 plus matchup and your highest implied total \u2014 even with Perine cutting into the touch share."
+   },
+   {
+    "slot": "WR",
+    "name": "Zay Flowers",
+    "team": "BAL",
+    "pos": "WR",
+    "opp": "\u2014",
+    "defRank": null,
+    "defRankNote": "BYE week \u2014 no game, no matchup to grade.",
+    "weather": {
+     "impact": "none",
+     "note": "N/A \u2014 bye."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Guaranteed zero if started. Bench for Pat Bryant; this is a roster-management call, not a matchup one."
+   },
+   {
+    "slot": "WR",
+    "name": "Malik Washington",
+    "team": "MIA",
+    "pos": "WR",
+    "opp": "DEN",
+    "defRank": null,
+    "defRankNote": "Season-ending injury \u2014 matchup is moot.",
+    "weather": {
+     "impact": "none",
+     "note": "N/A \u2014 out for the year."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Torn ACL, done for 2026. Drop/IR, don't just bench."
+   },
+   {
+    "slot": "TE",
+    "name": "Brenton Strange",
+    "team": "JAX",
+    "pos": "TE",
+    "opp": "CHI",
+    "defRank": 13,
+    "defRankNote": "Chicago is middling-to-tough for TEs, ~11.3 pts/g allowed, 20th-most-generous of 32 \u2014 gridironai.com defense-vs-position tracker, through Wk11.",
+    "weather": {
+     "impact": "none",
+     "note": "Outdoor, Soldier Field \u2014 no severe forecast flagged yet."
+    },
+    "vegas": {
+     "total": 47.5,
+     "spread": -3,
+     "impliedTeam": 22.25
+    },
+    "takeaway": "Unresolved concussion protocol plus only an average matchup even if he plays \u2014 default to Henry unless he's a full practice participant Friday."
+   },
+   {
+    "slot": "WR",
+    "name": "Marvin Harrison Jr.",
+    "team": "HOU",
+    "pos": "WR",
+    "opp": "PIT",
+    "defRank": null,
+    "defRankNote": "Pittsburgh is one of the week's softer pass defenses, ~29-30 pts/g allowed to WRs, top-10-most-generous of 32 \u2014 playbook.flurrysports.org, through Wk11.",
+    "weather": {
+     "impact": "none",
+     "note": "Outdoor, Acrisure Stadium \u2014 no severe forecast flagged yet."
+    },
+    "vegas": {
+     "total": 41.5,
+     "spread": -1.5,
+     "impliedTeam": 21.5
+    },
+    "takeaway": "Plus matchup against a leaky secondary in a near-even game script; locks last (SNF) of anyone on your roster."
+   },
+   {
+    "slot": "WR",
+    "name": "Makai Lemon",
+    "team": "PHI",
+    "pos": "WR",
+    "opp": "ARI",
+    "defRank": null,
+    "defRankNote": "Arizona is a middling-to-tough pass defense, ~26.8 pts/g allowed to WRs, 14th-most-generous of 32 \u2014 fantasypros.com points-allowed tracker, Wks 1-12.",
+    "weather": {
+     "impact": "none",
+     "note": "Retractable roof, State Farm Stadium \u2014 typically closed."
+    },
+    "vegas": {
+     "total": 43.5,
+     "spread": -8.5,
+     "impliedTeam": 26.0
+    },
+    "takeaway": "Average matchup rank, but Philly's heavy-favorite blowout potential (highest implied total on your roster) is the stronger signal."
+   },
+   {
+    "slot": "K",
+    "name": "Brandon Aubrey",
+    "team": "DAL",
+    "pos": "K",
+    "opp": "SEA",
+    "defRank": null,
+    "defRankNote": "Kicker matchup grading isn't rank-tracked the way skill positions are; volume follows the game script below.",
+    "weather": {
+     "impact": "none",
+     "note": "Outdoor, Lumen Field \u2014 routine PNW rain chance (~58-60%), nothing extreme as of today; recheck Monday afternoon."
+    },
+    "vegas": {
+     "total": 48.5,
+     "spread": -4.5,
+     "impliedTeam": 22.0
+    },
+    "takeaway": "Road-dog Dallas offense in the week's 2nd-highest total is a fine field-goal environment; the one weather variable on your roster worth a Monday re-check."
+   },
+   {
+    "slot": "DEF",
+    "name": "Jacksonville Jaguars",
+    "team": "JAX",
+    "pos": "DEF",
+    "opp": "CHI",
+    "defRank": null,
+    "defRankNote": "Grades split by source \u2014 SI has JAX 11th overall this week; Fantasy Society has them 20th with a -29% matchup edge vs Chicago's offense.",
+    "weather": {
+     "impact": "none",
+     "note": "Outdoor, Soldier Field \u2014 no severe forecast flagged; unconfirmed primetime-flex chatter per Chicago Sun-Times."
+    },
+    "vegas": {
+     "total": 47.5,
+     "spread": -3,
+     "impliedTeam": null
+    },
+    "takeaway": "Streaming-caliber, not a lock \u2014 competitive total, mixed grades."
+   }
+  ],
+  "yahoo": [
+   {
+    "slot": "QB",
+    "name": "Matthew Stafford",
+    "team": "LAR",
+    "pos": "QB",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "RB",
+    "name": "Blake Corum",
+    "team": "LAR",
+    "pos": "RB",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "RB",
+    "name": "Quinshon Judkins",
+    "team": "CLE",
+    "pos": "RB",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "WR",
+    "name": "George Pickens",
+    "team": "DAL",
+    "pos": "WR",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "WR",
+    "name": "Garrett Wilson",
+    "team": "NYJ",
+    "pos": "WR",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot. CONFIRMED season-ending IR this run regardless.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Makai Lemon",
+    "team": "PHI",
+    "pos": "WR",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "TE",
+    "name": "Isaiah Likely",
+    "team": "NYG",
+    "pos": "TE",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Michael Wilson",
+    "team": "ARI",
+    "pos": "WR",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "K",
+    "name": "Jason Myers",
+    "team": "SEA",
+    "pos": "K",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   },
+   {
+    "slot": "DEF",
+    "name": "49ers",
+    "team": "SF",
+    "pos": "DEF",
+    "opp": "TBD",
+    "defRank": null,
+    "defRankNote": "Roster/schedule unverified \u2014 79 days stale, no analysis possible without a current screenshot.",
+    "weather": {
+     "impact": "none",
+     "note": "Unverified."
+    },
+    "vegas": {
+     "total": null,
+     "spread": null,
+     "impliedTeam": null
+    },
+    "takeaway": "Unverified roster spot \u2014 no analysis possible without a current screenshot."
+   }
+  ]
+ },
+ "news": [
+  {
+   "player": "Tyler Shough",
+   "team": "NO",
+   "headline": "Saints' Tyler Shough: Getting shoulder examined after Week 12 loss",
+   "summary": "Shough injured his throwing shoulder sliding after a scramble in New Orleans' Week 12 loss to Cincinnati, and coach Kellen Moore says he's still being evaluated with Spencer Rattler ready if needed.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/fantasy/football/news/saints-tyler-shough-getting-shoulder-examined-after-week-12-loss/",
+   "at": "2026-11-30T00:00:00-08:00"
+  },
+  {
+   "player": "Malik Washington",
+   "team": "MIA",
+   "headline": "Dolphins' Malik Washington Hit With Devastating News After Week 12 Injury",
+   "summary": "Washington tore his ACL in Miami's Week 12 loss to the Jets and is headed to IR, ending his season after leading the Dolphins with 41 catches.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-malik-washington-hit-devastating-204436987.html",
+   "at": "2026-11-30T00:00:00-08:00"
+  },
+  {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "headline": "Strange does not return after concussion check",
+   "summary": "Strange hit his head on the ground late in Jacksonville's Week 12 win over Tennessee and was ruled out with a concussion after a 5-catch, 58-yard day; his Week 13 status at Chicago is unresolved.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/strange-does-not-return-after-concussion-check",
+   "at": "2026-11-29T00:00:00-08:00"
+  },
+  {
+   "player": "Dylan Sampson",
+   "team": "CLE",
+   "headline": "Six touches for Dylan Sampson in Week 12 loss",
+   "summary": "Sampson managed only 3 carries for 11 yards and 3 catches for 20 yards, but out-snapped Quinshon Judkins 39-28 for a second straight week even though Judkins still led in carries.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-30/six-touches-for-dylan-sampson-in-week-12-loss",
+   "at": "2026-11-30T00:00:00-08:00"
+  },
+  {
+   "player": "Samaje Perine",
+   "team": "CIN",
+   "headline": "Samaje Perine outshines Chase Brown again in Bengals backfield",
+   "summary": "Perine out-produced Chase Brown for a second straight week, leading Cincinnati's Week 12 win over New Orleans with 64 yards on 14 carries and roughly 49% of offensive snaps.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/nfl/articles/samaje-perine-outshines-chase-brown-212036719.html",
+   "at": "2026-11-30T00:00:00-08:00"
+  },
+  {
+   "player": "Marvin Harrison Jr.",
+   "team": "HOU",
+   "headline": "Marvin Harrison Jr. scores, adds 63 yards in win",
+   "summary": "Returning from a two-game hamstring absence, Harrison scored a touchdown and added 63 receiving yards in Houston's Week 12 win over Baltimore, confirming he's fully healthy entering Week 13.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/marvin-harrison-jr-scores-adds-63-yards-in-win",
+   "at": "2026-11-29T00:00:00-08:00"
+  },
+  {
+   "player": "Adonai Mitchell",
+   "team": "NYJ",
+   "headline": "Adonai Mitchell & David Bailey Team Up to Put an Early Stamp on Jets' Miami Win",
+   "summary": "Mitchell caught a 54-yard touchdown in the Jets' Week 12 win over Miami, his best game in weeks \u2014 moot for you this week since New York is on its Week 13 bye.",
+   "source": "NewYorkJets.com",
+   "url": "https://www.newyorkjets.com/news/adonai-mitchell-david-bailey-team-up-to-put-an-early-stamp-on-jets-miami-win-11-30-2026",
+   "at": "2026-11-30T00:00:00-08:00"
+  },
+  {
+   "player": "Pat Bryant",
+   "team": "DEN",
+   "headline": "Pat Bryant's Return Sparks Unexpected Broncos Roster Shakeup",
+   "summary": "Since returning from a Week 4 ankle sprain, Bryant has caught 7 of 9 targets for 88 yards and a touchdown over his last two games \u2014 your one clean, healthy bench WR this week.",
+   "source": "Yahoo Sports",
+   "url": "https://sports.yahoo.com/articles/pat-bryants-return-sparks-unexpected-224427200.html",
+   "at": "2026-11-25T00:00:00-08:00"
+  },
+  {
+   "player": "Hunter Henry",
+   "team": "NE",
+   "headline": "Hunter Henry leads Pats in receptions vs. Chargers",
+   "summary": "Playing through a lingering foot injury, Henry led New England in catches against the Chargers in Week 12, a clean streaming option for Strange's spot this week.",
+   "source": "NBC Sports",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-11-29/hunter-henry-leads-pats-in-receptions-vs-chargers",
+   "at": "2026-11-29T00:00:00-08:00"
+  },
+  {
+   "player": "Fernando Mendoza",
+   "team": "LV",
+   "headline": "A rainy night, no turnovers and a rookie breakthrough for Raiders QB Fernando Mendoza",
+   "summary": "Mendoza won his first career start, going 11-of-15 for 174 yards and a touchdown in a Week 12 win over Cleveland \u2014 moot for Week 13 since the Raiders are on bye.",
+   "source": "AP via ABC News",
+   "url": "https://abcnews.com/Politics/wireStory/rainy-night-turnovers-rookie-breakthrough-raiders-qb-fernando-138551910",
+   "at": "2026-11-30T00:00:00-08:00"
+  },
+  {
+   "player": "Tyquan Thornton",
+   "team": "KC",
+   "headline": "Chiefs' Thornton out 12-16 weeks after dislocating left ankle and tearing ligaments, AP source says",
+   "summary": "Thornton dislocated his ankle and tore ligaments in an October game; the 12-16 week recovery window points to a possible return around the playoffs, not Week 13.",
+   "source": "AP via NY1",
+   "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/10/05/chiefs-thornton-out-12-16-weeks-after-dislocating-left-ankle-and-tearing-ligaments-ap-source-says",
+   "at": "2026-10-05T00:00:00-07:00"
+  },
+  {
+   "player": "Bhayshul Tuten",
+   "team": "JAX",
+   "headline": "Bhayshul Tuten Downgraded to Non-Participation Thursday",
+   "summary": "Tuten was downgraded to a full non-participant in Jaguars practice on November 19, consistent with the ankle injury that has kept him on IR with no clear timetable.",
+   "source": "RotoBaller",
+   "url": "https://www.rotoballer.com/player-news/bhayshul-tuten-downgraded-to-non-participation-thursday/1998331",
+   "at": "2026-11-19T00:00:00-08:00"
+  },
+  {
+   "player": "Garrett Wilson",
+   "team": "NYJ",
+   "headline": "Garrett Wilson injury update: Jets WR done for the season, coach confirms",
+   "summary": "Jets coach Aaron Glenn confirmed Wilson, on IR since a Week 10-11 knee injury, will not return this season \u2014 a permanent zero for the rest of your Yahoo schedule, not a weekly IR watch.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/nfl/news/garrett-wilson-injury-update-jets-wr-knee",
+   "at": "2026-11-24T00:00:00-08:00"
+  }
+ ],
+ "waivers": {
+  "text": "SLEEPER \u2014 $18 FAAB left. Top priority this week is an emergency add, not a speculative one: your bench is down to exactly ONE healthy WR/FLEX-type body (Pat Bryant) for TWO open starting slots (Zay Flowers on bye, Malik Washington's season-ending ACL tear) \u2014 Adonai Mitchell, your other bench WR, is also on the Jets' Week 13 bye, and backup QB Fernando Mendoza is on the Raiders' bye too. 1) Jerry Jeudy (WR, CLE) \u2014 if he's really still a free agent in your league (confirm before bidding; he's a clear starter-type name that would be surprising to find unclaimed), grab him NOW, don't wait for Wednesday's FAAB clear if he's a true free agent. FAAB $9 if he's on waivers, drop Pat Bryant's roster spot is NOT the move \u2014 you need Bryant to start; instead this has to come from an open bench spot or by cutting the long-shot Tee Higgins/Tyquan Thornton IR stashes if you're truly full. 2) LeQuint Allen Jr. (RB, JAX) \u2014 the real direct Jacksonville backfield piece behind Tuten now that Chris Rodriguez already got scooped by another team in this league; FAAB $6. 3) Devin Singletary (RB, NYG) \u2014 cheap PPR floor stash, immediately relevant if Cam Skattebo or Tyrone Tracy miss time; FAAB $2. Honorable mention, lowest priority: Harold Fannin Jr. (TE, CLE) if still somehow available \u2014 real receiving volume, better than Sam Roush, but likely already gone in a 12-team league; check before Roush. Skip DEF/K streams \u2014 Aubrey and Jacksonville DEF are both fine starts this week. Also: if Tyler Shough (shoulder, still being evaluated) is downgraded by Friday, you have ZERO rostered QB \u2014 be ready to add any streaming QB who's actually playing Sunday, FAAB $1-2, don't overpay for a one-week fill-in. YAHOO \u2014 still no waiver-wire visibility (private league, no login, screenshots 79 days stale). Check the Yahoo app directly for your actual roster and free-agent pool before any move \u2014 and if Garrett Wilson (NYJ) is still rostered, drop him regardless of anything else: his season is confirmed over.",
+  "at": "2026-12-01T06:25:02-08:00"
+ },
+ "trades": {
+  "text": "SLEEPER \u2014 Trade deadline was Week 12, which just finished \u2014 the league's trade window is now CLOSED for the rest of the season. No new trade idea; the Mike Gesicki (efrain115) pitch from last week never got sent and is now moot. Don't spend time chasing a Sleeper trade again until next offseason. YAHOO \u2014 still no visibility into other Yahoo rosters (private league, no login) and no trade.txt in the War room Drive folder this run. No trade idea.",
+  "at": "2026-12-01T06:25:02-08:00"
+ },
+ "season": [
+  {
+   "week": 1,
+   "league": "Sleeper",
+   "me": 118.06,
+   "opp": 151.56,
+   "result": "L",
+   "record": "0-1",
+   "bench": "56.3",
+   "lesson": "Started Josh Downs (5.7) over Stefon Diggs sitting on the bench (15.5) in the flex \u2014 9.8 points left on the table. Separately, Zay Flowers' 26-point day ended in a hamstring re-injury that's now clouding Week 2; watch practice reports closely on players who leave games early even when the box score looks great."
+  },
+  {
+   "week": 2,
+   "league": "Sleeper",
+   "me": 115.48,
+   "opp": 136.1,
+   "result": "L",
+   "record": "0-2",
+   "bench": "56.48",
+   "lesson": "Tyler Shough (22.38, waiver QB stash) outscored started QB Justin Herbert (9.88) by 12.5 \u2014 not a real swap given Shough's a Saints starter you don't play, but the bigger miss was starting Michael Wilson (3.8) over bench WR Josh Downs (14.2), a 10.4-point gap; the Week 3 lineup already has that fixed. Also: Zay Flowers stayed rostered through a scoreless Week 2 (ruled Out, no IR move) \u2014 a wasted bench spot two weeks running."
+  },
+  {
+   "week": 3,
+   "league": "Sleeper",
+   "me": 127.54,
+   "opp": 120.08,
+   "result": "W",
+   "record": "1-2",
+   "bench": "73.5",
+   "lesson": "Michael Wilson (25.9) outscored started Josh Downs (12.7) by 13.2 on the bench \u2014 the second straight week a bench WR beat a starter by double digits. Backup QB Tyler Shough (24.8) also beat Herbert (13.74) again. Tempting as that pattern looks, don't chase last week's points by benching your clearly better asset \u2014 that exact overcorrection sat live in your Week 4 lineup for five straight days (Shough over Herbert) until this run flagged it again."
+  },
+  {
+   "week": 4,
+   "league": "Sleeper",
+   "me": 138.3,
+   "opp": 135.72,
+   "result": "W",
+   "record": "2-2",
+   "bench": "86.6",
+   "lesson": "Left the QB slot completely empty all week (Shough would've scored 15.94 sitting there unused) and started Josh Downs (4.6) over Omarion Hampton (13.3) in the flex \u2014 an 8.7-point unforced error stacked on a totally wasted roster slot. A win over a weak opponent papered over the worst bench-management week of the season so far; double-check every single slot is filled before Thursday lock, every week, no exceptions."
+  },
+  {
+   "week": 5,
+   "league": "Sleeper",
+   "me": 84.42,
+   "opp": 130.2,
+   "result": "L",
+   "record": "2-3",
+   "bench": "36.44",
+   "lesson": "Nothing was mismanaged this week (Herbert/Tuten/Brown/Higgins/Wilson/Strange/Downs/Flowers/Aubrey/Jaguars was the right call going in) \u2014 Weak Homie Quon just had a bigger week. First game with Mike Gesicki rostered: he scored 7.4 on the bench in his debut, real TE depth for the first time all season. Separately, Jaguars DEF cratered to 2.0 for the second time in three weeks despite a plus matchup grade \u2014 stop trusting the defRank alone for that unit, check the actual opposing offense's health too."
+  },
+  {
+   "week": 6,
+   "league": "Sleeper",
+   "me": 108.96,
+   "opp": 128.48,
+   "result": "L",
+   "record": "2-4",
+   "bench": "39.66",
+   "lesson": "Correctly sat Tee Higgins and Chase Brown through Cincinnati's bye (both would've scored 0 either way), but still left 10.9 points on the bench elsewhere: Dameon Pierce (15.0) outscored started RB Woody Marks (10.1) by 4.9, and bench K Jason Myers (7.0) beat started K Brandon Aubrey (1.0) by 6.0. Bigger trap now unfolding into Week 7: Bhayshul Tuten's huge Week 6 output (24.7) and a quiet Herbert bench week apparently prompted a swap into both of them as Week 7 starters \u2014 except Jacksonville AND the Chargers are both on bye Week 7. Don't chase last week's box score without checking the bye schedule first."
+  },
+  {
+   "week": 7,
+   "league": "Sleeper",
+   "me": 129.42,
+   "opp": 125.12,
+   "result": "W",
+   "record": "3-4",
+   "bench": "30.80",
+   "lesson": "Bench K Brandon Aubrey (14.0) outscored started Jason Myers (8.0) by 6.0 \u2014 the week's only avoidable miss; Tuten and Hampton both being on bye forced the rest of the lineup, no mistake there. The bigger story heading into Week 8: Tyler Shough is your ONLY rostered QB, and New Orleans' bye lands this week \u2014 a zero-QB-depth problem that's been sitting unnoticed on this roster all season and is now live. Fix it on waivers, and keep a real backup QB rostered going forward so a single bye week doesn't cost you a start."
+  },
+  {
+   "week": 8,
+   "league": "Sleeper",
+   "me": 160.26,
+   "opp": 124.58,
+   "result": "W",
+   "record": "4-4",
+   "bench": "28.00",
+   "lesson": "Zay Flowers' 0.0 is now explained and wasn't a bad call \u2014 Lamar Jackson left the Bills game on the first series with a thumb injury (surgery, IR-bound) and Baltimore's backup QB play sank the whole passing game; nothing to have flagged going in. Real lesson: Antonio Williams (10.4) was sitting in that exact same WR slot on your bench the entire game \u2014 a same-slot swap beats a blank week, FLEX-only bench adds (Sampson, MHJ, added the same week) couldn't have helped there since they can't fill a straight WR spot."
+  },
+  {
+   "week": 9,
+   "league": "Sleeper",
+   "me": 90.66,
+   "opp": 145.96,
+   "result": "L",
+   "record": "4-5",
+   "bench": "55.50",
+   "lesson": "Lost by 55.3, mostly because Im robin u son simply had a monster week (145.96) \u2014 but you still left 55.5 on your own bench. Michael Wilson's 12.0 sat behind Adonai Mitchell's 0.0 in the FLEX (12-point swing, the exact same trap flagged in Week 4), and Tyler Shough's 19.7 sat behind Joe Milton's 13.16 at QB in Milton's first career start. Three separate weeks now a bench piece has outscored the starter in its own slot by double digits \u2014 stop locking lineups Tuesday and run one more check Thursday/Friday once practice reports are out."
+  },
+  {
+   "week": 10,
+   "league": "Sleeper",
+   "me": 109.78,
+   "opp": 132.94,
+   "result": "L",
+   "record": "4-6",
+   "bench": "33.0",
+   "lesson": "Brenton Strange (8.9, bench) outscored started TE Hunter Henry (4.2) by 4.7, and Dylan Sampson (7.7, bench) beat started RB-flex Audric Estime (2.1) by 5.6 \u2014 two slot-for-slot misses stacked in the same week. Both are moot now since Strange starts and Henry's benched, but it's the same pattern as weeks 4/8/9: check every marginal bench piece against its starter before Thursday lock, not just the obvious ones."
+  },
+  {
+   "week": 11,
+   "league": "Sleeper",
+   "me": 90.68,
+   "opp": 152.06,
+   "result": "L",
+   "record": "4-7",
+   "bench": "33.88",
+   "lesson": "Lost by 61.4 mostly because Emeka Eggbucock simply had a monster week (152.06) \u2014 nothing meaningfully mismanaged: bench WR Malik Washington's 7.1 barely beat started flex Adonai Mitchell's 5.0, and backup QB Fernando Mendoza's huge 23.88 was stranded behind Shough with no second QB slot to use it. The real lesson is structural, not tactical: you're now 4-7 in 8th place, and the 6th playoff seed sits at 6-5 with three weeks (12-14) left before the Week 15 cutoff \u2014 treat every remaining week as a must-win, and revisit the Gesicki/TE trade idea if it doesn't land this week."
+  },
+  {
+   "week": 12,
+   "league": "Sleeper",
+   "me": 90.42,
+   "opp": 103.34,
+   "result": "L",
+   "record": "4-8",
+   "bench": "59.86",
+   "lesson": "Costliest single-slot miss of the season: started Malik Washington (3.3, now torn ACL/done for the year) over bench WRs Makai Lemon (16.1) and Adonai Mitchell (15.5) in the same WR slot -- a 12.8-point gift. Marvin Harrison Jr. (16.3) also sat on the bench behind a FLEX Pat Bryant start (8.2), another 8.1 points stranded -- stacking both corrections would have flipped a 90.42-103.34 loss into a win. Lesson: a player who looks banged up pregame needs a same-slot bench check before the early lock, not just a glance at the injury tag."
+  }
+ ]
 }
