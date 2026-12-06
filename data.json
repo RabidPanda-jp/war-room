@@ -1,18 +1,18 @@
 {
- "updatedAt": "2026-12-05T06:11:46-08:00",
+ "updatedAt": "2026-12-06T06:14:27-08:00",
  "week": 13,
  "yahoo": {
   "updatedAt": "2026-09-13",
   "week": 13,
   "opponent": "OJ Simpsons Glove Company (per original season-preview screenshot; NOT reconfirmed live — schedules/opponents can change)",
   "oppManager": "unknown — not shown in any screenshot",
-  "record": "unknown — Yahoo screenshots stale since 2026-09-13 (now 83 days)",
-  "oppRecord": "unknown — Yahoo screenshots stale since 2026-09-13 (now 83 days)",
+  "record": "unknown — Yahoo screenshots stale since 2026-09-13 (now 84 days)",
+  "oppRecord": "unknown — Yahoo screenshots stale since 2026-09-13 (now 84 days)",
   "myProj": 70.73,
   "oppProj": 87.64,
   "myPts": null,
   "oppPts": null,
-  "winProb": "unverified — no new screenshots this run either, now 83 days stale (last one 2026-09-13; newest file in the War room Drive folder is still that same 2026-09-13 screenshot; no trade.txt present). Roster below is last confirmed from Week 1 and almost certainly wrong by now. Garrett Wilson (season-ending IR, knee) and Michael Wilson (season-ending IR, fractured neck vertebra) remain out for the year regardless of what this stale screenshot shows. Please drop fresh screenshots in the War room Drive folder — this has now been stale for 83 days straight.",
+  "winProb": "unverified — no new screenshots this run either, now 84 days stale (last one 2026-09-13; newest file in the War room Drive folder is still that same batch from 2026-09-06/09-13; no trade.txt present). Roster below is last confirmed from Week 1 and almost certainly wrong by now. Garrett Wilson (season-ending IR, knee) and Michael Wilson (season-ending IR, fractured neck vertebra) remain out for the year regardless of what this stale screenshot shows. Please drop fresh screenshots in the War room Drive folder — this has now been stale for 84 days straight.",
   "starters": [
    {
     "slot": "QB",
@@ -159,152 +159,34 @@
   ],
   "opp": [],
   "standings": [
-   {
-    "team": "Serving Punt",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "The White Man's Run Game",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "GIBBBBBYYYY",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "Bullseye simarpal",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "Mostaza Picante",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "FrostFosterHome",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "Kade",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "Tight End Danny",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "KING VERGA",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "First Down Syndrome",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "OJ Simpsons Glove Company",
-    "record": "0-0-0",
-    "pf": "0.00"
-   },
-   {
-    "team": "BigDoughSummers",
-    "record": "0-0-0",
-    "pf": "0.00"
-   }
+   { "team": "Serving Punt", "record": "0-0-0", "pf": "0.00" },
+   { "team": "The White Man's Run Game", "record": "0-0-0", "pf": "0.00" },
+   { "team": "GIBBBBBYYYY", "record": "0-0-0", "pf": "0.00" },
+   { "team": "Bullseye simarpal", "record": "0-0-0", "pf": "0.00" },
+   { "team": "Mostaza Picante", "record": "0-0-0", "pf": "0.00" },
+   { "team": "FrostFosterHome", "record": "0-0-0", "pf": "0.00" },
+   { "team": "Kade", "record": "0-0-0", "pf": "0.00" },
+   { "team": "Tight End Danny", "record": "0-0-0", "pf": "0.00" },
+   { "team": "KING VERGA", "record": "0-0-0", "pf": "0.00" },
+   { "team": "First Down Syndrome", "record": "0-0-0", "pf": "0.00" },
+   { "team": "OJ Simpsons Glove Company", "record": "0-0-0", "pf": "0.00" },
+   { "team": "BigDoughSummers", "record": "0-0-0", "pf": "0.00" }
   ],
   "schedule": [
-   {
-    "week": 1,
-    "oppName": "GIBBBBBYYYY",
-    "myPts": 103.75,
-    "oppPts": 115.43
-   },
-   {
-    "week": 2,
-    "oppName": "OJ Simpsons Glove Company",
-    "myPts": 104.73,
-    "oppPts": 110.58
-   },
-   {
-    "week": 3,
-    "oppName": "Serving Punt",
-    "myPts": 105.25,
-    "oppPts": 110.44
-   },
-   {
-    "week": 4,
-    "oppName": "BigDoughSummers",
-    "myPts": 103.84,
-    "oppPts": 108.14
-   },
-   {
-    "week": 5,
-    "oppName": "KING VERGA",
-    "myPts": 103.7,
-    "oppPts": 113.47
-   },
-   {
-    "week": 6,
-    "oppName": "Kade",
-    "myPts": 90.8,
-    "oppPts": 87.78
-   },
-   {
-    "week": 7,
-    "oppName": "Mostaza Picante",
-    "myPts": 92.95,
-    "oppPts": 110.56
-   },
-   {
-    "week": 8,
-    "oppName": "Tight End Danny",
-    "myPts": 81.64,
-    "oppPts": 101.05
-   },
-   {
-    "week": 9,
-    "oppName": "FrostFosterHome",
-    "myPts": 105.98,
-    "oppPts": 92.23
-   },
-   {
-    "week": 10,
-    "oppName": "First Down Syndrome",
-    "myPts": 105.1,
-    "oppPts": 96.78
-   },
-   {
-    "week": 11,
-    "oppName": "The White Man's Run Game",
-    "myPts": 70.73,
-    "oppPts": 87.64
-   },
-   {
-    "week": 12,
-    "oppName": "GIBBBBBYYYY",
-    "myPts": 105.64,
-    "oppPts": 112.69
-   },
-   {
-    "week": 13,
-    "oppName": "OJ Simpsons Glove Company",
-    "myPts": 94.07,
-    "oppPts": 107.0
-   },
-   {
-    "week": 14,
-    "oppName": "Serving Punt",
-    "myPts": 90.23,
-    "oppPts": 102.69
-   }
+   { "week": 1, "oppName": "GIBBBBBYYYY", "myPts": 103.75, "oppPts": 115.43 },
+   { "week": 2, "oppName": "OJ Simpsons Glove Company", "myPts": 104.73, "oppPts": 110.58 },
+   { "week": 3, "oppName": "Serving Punt", "myPts": 105.25, "oppPts": 110.44 },
+   { "week": 4, "oppName": "BigDoughSummers", "myPts": 103.84, "oppPts": 108.14 },
+   { "week": 5, "oppName": "KING VERGA", "myPts": 103.7, "oppPts": 113.47 },
+   { "week": 6, "oppName": "Kade", "myPts": 90.8, "oppPts": 87.78 },
+   { "week": 7, "oppName": "Mostaza Picante", "myPts": 92.95, "oppPts": 110.56 },
+   { "week": 8, "oppName": "Tight End Danny", "myPts": 81.64, "oppPts": 101.05 },
+   { "week": 9, "oppName": "FrostFosterHome", "myPts": 105.98, "oppPts": 92.23 },
+   { "week": 10, "oppName": "First Down Syndrome", "myPts": 105.1, "oppPts": 96.78 },
+   { "week": 11, "oppName": "The White Man's Run Game", "myPts": 70.73, "oppPts": 87.64 },
+   { "week": 12, "oppName": "GIBBBBBYYYY", "myPts": 105.64, "oppPts": 112.69 },
+   { "week": 13, "oppName": "OJ Simpsons Glove Company", "myPts": 94.07, "oppPts": 107.0 },
+   { "week": 14, "oppName": "Serving Punt", "myPts": 90.23, "oppPts": 102.69 }
   ]
  },
  "lineup": {
@@ -315,17 +197,17 @@
     "team": "PHI",
     "status": "",
     "call": "start",
-    "note": "Eagles tightened to -4.5 at Arizona (38.5 total, 21.5 implied) with Jalen Hurts out for the season — Milton remains the unchallenged starter.",
+    "note": "Eagles -4.5 at Arizona, 38.5 total, 21.5 implied — unchallenged starter against a bottom-tier defense. Locks 1:05pm PT.",
     "ifOut": ""
    },
    {
     "slot": "RB",
-    "name": "Bhayshul Tuten",
-    "team": "JAX",
-    "status": "Out",
-    "call": "sit",
-    "note": "Ruled OUT for Sunday's game at Chicago (Jaguars.com Friday Quick Hits) — same foot/ankle issue he's played through the last three weeks finally sat him down. This is confirmed, not a game-time call.",
-    "ifOut": "Sean Tucker (TB) is your only healthy bench RB — thin, but he has to go in Tuten's slot. No better option is rostered; make it a waiver priority Wednesday regardless of this week's result."
+    "name": "Sean Tucker",
+    "team": "TB",
+    "status": "",
+    "call": "start",
+    "note": "Already swapped in for Tuten (confirmed live on your roster) — Bucs -6.5 at home, 23.5 implied, and Kenneth Gainwell just hit IR, bumping his snaps. But Bucky Irving is the clear workhorse (1,000+ rush yards) — Tucker's role is complementary, not a feature back; still start him, no one else is rostered. Locks 10:00am PT.",
+    "ifOut": ""
    },
    {
     "slot": "RB",
@@ -333,7 +215,7 @@
     "team": "CIN",
     "status": "",
     "call": "start",
-    "note": "Bengals jumped to -7.5 on the road at Cleveland (42.5 total, 25.0 implied) — line moved hard in Cincinnati's favor overnight. Volume starter regardless of matchup grade.",
+    "note": "Bengals -7.5 on the road at Cleveland, 42.5 total, 25.0 implied — bell-cow role regardless of matchup grade. Locks 10:00am PT.",
     "ifOut": ""
    },
    {
@@ -342,8 +224,8 @@
     "team": "CIN",
     "status": "Questionable",
     "call": "watch",
-    "note": "Same hamstring that cost him Weeks 10 and 12 — still tagged Questionable, with reporting trending toward him playing Sunday at Cleveland. Confirm the inactive list before your early lock.",
-    "ifOut": "Jerry Jeudy (CLE, bench) is back to full health — a clean 1-for-1 swap if Higgins is a late scratch, unlike recent weeks."
+    "note": "Same hamstring that cost him Weeks 10 and 12 — Friday's Bengals report (Fox19) still has him Questionable alongside Burrow for Sunday at Cleveland. Confirm inactives before the 10:00am PT lock.",
+    "ifOut": "Jerry Jeudy (CLE, bench) — healthy, same-slot swap."
    },
    {
     "slot": "WR",
@@ -351,17 +233,17 @@
     "team": "PHI",
     "status": "",
     "call": "start",
-    "note": "Same Eagles-Cardinals spot as Milton — he's Milton's top healthy target against a defense that grades poorly on talent alone.",
+    "note": "Same Eagles-Cardinals spot as Milton — his top healthy target against a defense that grades poorly on talent alone. Locks 1:05pm PT.",
     "ifOut": ""
    },
    {
     "slot": "TE",
-    "name": "Brenton Strange",
-    "team": "JAX",
-    "status": "Out",
-    "call": "sit",
-    "note": "Still in the concussion protocol from the exit two weeks ago and tagged Out on Sleeper for Sunday at Chicago — treat this as locked, not a game-time watch.",
-    "ifOut": "Hunter Henry (NE, bench) — the clean default start in Strange's slot."
+    "name": "Hunter Henry",
+    "team": "NE",
+    "status": "",
+    "call": "start",
+    "note": "Already swapped in for Strange (confirmed live on your roster) — Strange is still out with the concussion that's kept him out all week (SI/John Shipley via The Fantasy Footballers). Toughest matchup on your roster this week (Patriots +9.5 home dogs vs Buffalo, 16.5 implied, Buffalo graded best-in-league vs TE last season), but nothing else is rostered. Locks 1:25pm PT.",
+    "ifOut": ""
    },
    {
     "slot": "FLEX",
@@ -369,7 +251,7 @@
     "team": "DEN",
     "status": "",
     "call": "start",
-    "note": "Broncos -15.5 at home over Miami, but the total dropped to 36.5 (26.0 implied) — still the best game script and the week's biggest home favorite on your roster.",
+    "note": "Broncos -16.5 at home over Miami, 36.5 total, 26.5 implied — the week's biggest favorite on your roster. Cold (~33°F) with a light-snow chance and light wind forecast; not enough to change the game script. Locks 1:05pm PT.",
     "ifOut": ""
    },
    {
@@ -378,7 +260,7 @@
     "team": "CLE",
     "status": "",
     "call": "start",
-    "note": "Cleveland is now a 7.5-point home underdog in a 42.5-point game (17.5 implied) — tougher spot than earlier in the week, but Judkins (healthy, lead back) and Sampson both still start on volume with no better bench option.",
+    "note": "Cleveland is a 7.5-point home underdog (42.5 total, 17.5 implied), but Cincinnati's defense ranks dead-last in the league vs RB (28.55 fantasy ppg allowed, NFL.com points-against table) — plus matchup on paper. Judkins/Sampson split work, no better bench option. Locks 10:00am PT.",
     "ifOut": ""
    },
    {
@@ -387,7 +269,7 @@
     "team": "DAL",
     "status": "",
     "call": "start",
-    "note": "Monday night at Seattle draws fantasy's top-rated defense, but the 51.5-point total (highest on the Week 13 slate) keeps Dallas in scoring range (22.5 implied) all night.",
+    "note": "Monday night at Seattle draws fantasy's top-rated defense, but the 51.5 total (among the week's highest) keeps Dallas in scoring range (22.5 implied) all night. Locks Monday 5:15pm PT.",
     "ifOut": ""
    },
    {
@@ -396,7 +278,7 @@
     "team": "JAX",
     "status": "",
     "call": "start",
-    "note": "Total at Chicago climbed to roughly 48-49 points with the Bears implied near 26 — a tougher shootout risk than it looked earlier in the week, but no streaming alternative is rostered so they start regardless.",
+    "note": "47.5-point total at Chicago with the Bears implied near 25.5 — tougher shootout risk than a typical streaming week (Chicago's offense grades as a legitimately dangerous unit this year), but no alternative is rostered so they start regardless. Locks 10:00am PT.",
     "ifOut": ""
    }
   ],
@@ -407,7 +289,7 @@
     "team": "LAR",
     "status": "BYE",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    },
    {
@@ -416,7 +298,7 @@
     "team": "LAR",
     "status": "BYE",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    },
    {
@@ -425,7 +307,7 @@
     "team": "CLE",
     "status": "BYE",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    },
    {
@@ -434,7 +316,7 @@
     "team": "DAL",
     "status": "",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    },
    {
@@ -443,7 +325,7 @@
     "team": "NYJ",
     "status": "IR",
     "call": "sit",
-    "note": "CONFIRMED this run: season-ending IR (knee), Jets coach Aaron Glenn says he will not return. Drop/IR him regardless of what this stale screenshot shows.",
+    "note": "Confirmed season-ending IR (knee), Jets coach Aaron Glenn says he will not return. Drop/IR him regardless of what this stale screenshot shows.",
     "ifOut": "Any healthy bench WR from your actual current Yahoo roster — can't name one without a fresh screenshot."
    },
    {
@@ -452,7 +334,7 @@
     "team": "PHI",
     "status": "",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    },
    {
@@ -461,7 +343,7 @@
     "team": "NYG",
     "status": "",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    },
    {
@@ -479,7 +361,7 @@
     "team": "SEA",
     "status": "BYE",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    },
    {
@@ -488,7 +370,7 @@
     "team": "SF",
     "status": "",
     "call": "watch",
-    "note": "Roster unverified — 83 days stale, send a fresh screenshot.",
+    "note": "Roster unverified — 84 days stale, send a fresh screenshot.",
     "ifOut": "Unknown — need a current Yahoo screenshot."
    }
   ]
@@ -502,36 +384,22 @@
     "pos": "QB",
     "opp": "ARI",
     "defRank": null,
-    "defRankNote": "No clean QB-specific split found; Arizona's defense still projects as one of the league's worst overall (29th, NFL Draft Buzz team grade) — unchanged from earlier in the week.",
-    "weather": {
-     "impact": "none",
-     "note": "State Farm Stadium — retractable roof, treated as a dome."
-    },
-    "vegas": {
-     "total": 38.5,
-     "spread": -4.5,
-     "impliedTeam": 21.5
-    },
-    "takeaway": "Line tightened further to -4.5/38.5 (DraftKings/FanDuel via PhillyVoice) — 21.5 implied is plenty for a locked-in starting job against a bad defense."
+    "defRankNote": "No clean QB-specific split found; Arizona's defense still grades as one of the league's weaker units overall in 2026 previews (NFL Draft Buzz team grade) — unchanged read.",
+    "weather": { "impact": "none", "note": "State Farm Stadium — retractable roof, treated as a dome." },
+    "vegas": { "total": 38.5, "spread": -4.5, "impliedTeam": 21.5 },
+    "takeaway": "Eagles -4.5, 38.5 total (DraftKings) — 21.5 implied against a leaky defense; comfortable start."
    },
    {
     "slot": "RB",
-    "name": "Bhayshul Tuten",
-    "team": "JAX",
+    "name": "Sean Tucker",
+    "team": "TB",
     "pos": "RB",
-    "opp": "CHI",
+    "opp": "LAC",
     "defRank": null,
-    "defRankNote": "No clean RB-specific rank found for Chicago this week; moot now that he's ruled out.",
-    "weather": {
-     "impact": "none",
-     "note": "Soldier Field, outdoor — ruled out regardless of conditions."
-    },
-    "vegas": {
-     "total": 49.5,
-     "spread": -3.5,
-     "impliedTeam": 23.0
-    },
-    "takeaway": "Ruled out Friday (Jaguars.com) — matchup quality is irrelevant now; see lineup tab for the Sean Tucker swap."
+    "defRankNote": "No clean RB-specific split found for the Chargers this week; FantasyPros lists their DST 18th in rest-of-season strength of schedule.",
+    "weather": { "impact": "none", "note": "Raymond James Stadium, outdoor — no severe forecast found for Tampa this week." },
+    "vegas": { "total": 40.5, "spread": -6.5, "impliedTeam": 23.5 },
+    "takeaway": "Bucs -6.5, 40.5 total (FanDuel) — 23.5 implied, but Bucky Irving (1,000+ rush yards) is the clear workhorse; Tucker's bigger role this week is from Kenneth Gainwell landing on IR, not an Irving absence. Start him anyway — no one else is rostered — but temper expectations."
    },
    {
     "slot": "RB",
@@ -540,17 +408,10 @@
     "pos": "RB",
     "opp": "CLE",
     "defRank": null,
-    "defRankNote": "No clean RB-specific split found; Cleveland's defense still grades strong on a total-D basis (NBC Sports) — tougher than the new line suggests.",
-    "weather": {
-     "impact": "none",
-     "note": "Cleveland, outdoor/lakefront — no severe forecast flagged this far out; recheck Sunday morning."
-    },
-    "vegas": {
-     "total": 42.5,
-     "spread": -7.5,
-     "impliedTeam": 25.0
-    },
-    "takeaway": "Line jumped from -5.5 to -7.5 overnight (Dimers/FanDuel) — 25.0 implied, the market likes Cincinnati more than it did yesterday. Bell-cow role starts regardless."
+    "defRankNote": "No clean RB-specific split found for Cleveland this week; search results were mostly 2026 preseason team previews, not current rankings.",
+    "weather": { "impact": "minor", "note": "Cleveland, outdoor/lakefront — rain in the forecast, with the heaviest reportedly arriving late in the game (Fantasy Alarm); not flagged as severe or high-wind." },
+    "vegas": { "total": 42.5, "spread": -7.5, "impliedTeam": 25.0 },
+    "takeaway": "Bengals -7.5, 42.5 total — 25.0 implied, bell-cow role, start regardless of the rain chatter."
    },
    {
     "slot": "WR",
@@ -559,17 +420,10 @@
     "pos": "WR",
     "opp": "CLE",
     "defRank": null,
-    "defRankNote": "No clean WR-specific split found; same strong Cleveland defense Brown faces.",
-    "weather": {
-     "impact": "none",
-     "note": "Cleveland, outdoor/lakefront — no severe forecast flagged this far out."
-    },
-    "vegas": {
-     "total": 42.5,
-     "spread": -7.5,
-     "impliedTeam": 25.0
-    },
-    "takeaway": "Bengals now a bigger favorite (-7.5, 25.0 implied) than earlier in the week — still start, with your eyes on the inactive list given the hamstring tag."
+    "defRankNote": "No clean WR-specific split found; same Cleveland defense Brown faces.",
+    "weather": { "impact": "minor", "note": "Same Cleveland rain forecast as Brown — heaviest reportedly late in the game, not severe." },
+    "vegas": { "total": 42.5, "spread": -7.5, "impliedTeam": 25.0 },
+    "takeaway": "Still a must-start if active, but Friday's Bengals report (Fox19) has him Questionable for a third time this stretch on the same hamstring — confirm inactives before locking."
    },
    {
     "slot": "WR",
@@ -578,36 +432,22 @@
     "pos": "WR",
     "opp": "ARI",
     "defRank": null,
-    "defRankNote": "No clean WR-specific rank found; same Arizona defense Milton faces, graded poorly overall (29th, NFL Draft Buzz).",
-    "weather": {
-     "impact": "none",
-     "note": "State Farm Stadium — retractable roof, treated as a dome."
-    },
-    "vegas": {
-     "total": 38.5,
-     "spread": -4.5,
-     "impliedTeam": 21.5
-    },
-    "takeaway": "Same tightened line as Milton — comfortable start as his top healthy target against a bad defense."
+    "defRankNote": "No clean WR-specific split found; same Arizona defense Milton faces, graded poorly overall.",
+    "weather": { "impact": "none", "note": "State Farm Stadium — retractable roof, treated as a dome." },
+    "vegas": { "total": 38.5, "spread": -4.5, "impliedTeam": 21.5 },
+    "takeaway": "Same plus matchup as Milton — his clear top healthy target, comfortable start."
    },
    {
     "slot": "TE",
-    "name": "Brenton Strange",
-    "team": "JAX",
+    "name": "Hunter Henry",
+    "team": "NE",
     "pos": "TE",
-    "opp": "CHI",
+    "opp": "BUF",
     "defRank": null,
-    "defRankNote": "No clean TE-specific rank found for Chicago this week; moot now that he's ruled out.",
-    "weather": {
-     "impact": "none",
-     "note": "Soldier Field, outdoor — ruled out regardless of conditions."
-    },
-    "vegas": {
-     "total": 49.5,
-     "spread": -3.5,
-     "impliedTeam": 23.0
-    },
-    "takeaway": "Still in the concussion protocol and tagged Out — default to Hunter Henry, see lineup tab."
+    "defRankNote": "No 2026 TE-specific split found; Buffalo's defense was the NFL's stingiest vs TE in 2025 (7.57 fantasy ppg allowed, Pro-Football-Reference) under a new coordinator this year, so carryover is uncertain but the trend is tough.",
+    "weather": { "impact": "none", "note": "Gillette Stadium, outdoor — no severe forecast found for Foxborough this week." },
+    "vegas": { "total": 42.5, "spread": 9.5, "impliedTeam": 16.5 },
+    "takeaway": "Patriots a 9.5-point home underdog, 16.5 implied, facing a defense that graded elite vs TE last year — the toughest matchup on your roster, but still the right Strange replacement with nothing better rostered."
    },
    {
     "slot": "FLEX",
@@ -616,17 +456,10 @@
     "pos": "WR",
     "opp": "MIA",
     "defRank": null,
-    "defRankNote": "No MIA-vs-WR specific split found; Miami's defense grades middling-to-bad overall — unchanged read from earlier in the week.",
-    "weather": {
-     "impact": "none",
-     "note": "Empower Field, outdoor — no severe forecast flagged this far out; Denver's December climate typically runs dry."
-    },
-    "vegas": {
-     "total": 36.5,
-     "spread": -15.5,
-     "impliedTeam": 26.0
-    },
-    "takeaway": "Still the biggest favorite on your roster (26.0 implied) even as the total shrank to 36.5 — best game-script play you have."
+    "defRankNote": "No clean MIA-vs-WR split found; Miami's defense projects as a rebuilding, bottom-half unit per 2026 previews (Footballguys).",
+    "weather": { "impact": "minor", "note": "Empower Field, outdoor — forecast is cold (~33°F) with a light-snow chance and light wind (5-7 mph); not severe but worth knowing going in." },
+    "vegas": { "total": 36.5, "spread": -16.5, "impliedTeam": 26.5 },
+    "takeaway": "Broncos -16.5, 26.5 implied — still the week's biggest favorite on your roster; the cold/light-snow forecast won't meaningfully dent a run-first blowout script."
    },
    {
     "slot": "FLEX",
@@ -635,17 +468,10 @@
     "pos": "RB",
     "opp": "CIN",
     "defRank": 32,
-    "defRankNote": "Cincinnati still grades as the NFL's worst run defense on a points-allowed basis (unchanged read) — but the market now has Cincinnati's offense/defense combo favored by 7.5, a bigger gap than earlier in the week.",
-    "weather": {
-     "impact": "none",
-     "note": "Cleveland, outdoor/lakefront — no severe forecast flagged this far out."
-    },
-    "vegas": {
-     "total": 42.5,
-     "spread": 7.5,
-     "impliedTeam": 17.5
-    },
-    "takeaway": "Matchup quality still grades well on paper, but Cleveland's implied total dropped to 17.5 as the spread widened — Judkins (healthy, lead back) and Sampson both start on volume with no better bench option."
+    "defRankNote": "Cincinnati's defense has allowed the most fantasy points to RBs in the league this season (28.55 ppg, 32nd of 32 — NFL.com points-against table) — a genuine plus matchup on paper.",
+    "weather": { "impact": "minor", "note": "Same Cleveland rain forecast as Brown/Higgins — heaviest reportedly late in the game, not severe." },
+    "vegas": { "total": 42.5, "spread": 7.5, "impliedTeam": 17.5 },
+    "takeaway": "Bengals' defense ranks dead-last vs RB, but Cleveland's implied total is only 17.5 as a 7.5-point underdog — Judkins/Sampson split work, start on volume with no better bench option."
    },
    {
     "slot": "K",
@@ -654,17 +480,10 @@
     "pos": "K",
     "opp": "SEA",
     "defRank": null,
-    "defRankNote": "No K-specific industry rank exists; Seattle's defense remains among fantasy's best units — unchanged read from earlier in the week.",
-    "weather": {
-     "impact": "none",
-     "note": "Lumen Field — partial canopy roof blunts wind; no severe forecast flagged for Monday night."
-    },
-    "vegas": {
-     "total": 51.5,
-     "spread": 6.5,
-     "impliedTeam": 22.5
-    },
-    "takeaway": "Elite Seattle defense, but the 51.5 total is still the highest on the Week 13 slate (SI/Dimers) — field-goal range should hold up fine."
+    "defRankNote": "No K-specific industry rank exists; Seattle's defense remains among the league's best units overall.",
+    "weather": { "impact": "none", "note": "Lumen Field — partial canopy roof blunts wind; no severe forecast flagged for Monday night." },
+    "vegas": { "total": 51.5, "spread": 6.5, "impliedTeam": 22.5 },
+    "takeaway": "Elite Seattle defense, but the 51.5 total is still among the highest on the Week 13 slate — field-goal range should hold up fine."
    },
    {
     "slot": "DEF",
@@ -673,17 +492,10 @@
     "pos": "DEF",
     "opp": "CHI",
     "defRank": null,
-    "defRankNote": "No industry-standard vs-DST rank exists; Chicago's defense itself grades near the bottom of the league (30th of 32, theScore) — good for Jacksonville's offense, less good for this DEF's fantasy ceiling against a game expected to have points.",
-    "weather": {
-     "impact": "none",
-     "note": "Soldier Field, outdoor — no severe forecast flagged this far out."
-    },
-    "vegas": {
-     "total": 49.5,
-     "spread": 3.5,
-     "impliedTeam": null
-    },
-    "takeaway": "Total climbed from 43.5 to roughly 49.5 (Dimers) with Chicago implied near 26 — tougher shootout risk than it looked earlier in the week, but no streaming alternative is rostered."
+    "defRankNote": "No industry-standard vs-DST rank exists; Chicago's offense grades as a genuinely dangerous unit in 2026 previews (buzzy weapons, improved Caleb Williams pressure-to-sack rate) — tougher than a typical streaming matchup.",
+    "weather": { "impact": "none", "note": "Soldier Field, outdoor — no confirmed severe forecast found this week despite the stadium's wind reputation; worth a pregame check." },
+    "vegas": { "total": 47.5, "spread": -3.5, "impliedTeam": null },
+    "takeaway": "47.5-point total with Chicago implied near 25.5 — a tougher shootout risk than a normal streaming week, but no alternative is rostered so Jacksonville starts regardless."
    }
   ],
   "yahoo": [
@@ -694,16 +506,9 @@
     "pos": "QB",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -713,16 +518,9 @@
     "pos": "RB",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -732,16 +530,9 @@
     "pos": "RB",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -751,16 +542,9 @@
     "pos": "WR",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -770,16 +554,9 @@
     "pos": "WR",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot. CONFIRMED season-ending IR this run regardless.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot. CONFIRMED season-ending IR this run regardless.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -789,16 +566,9 @@
     "pos": "WR",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -808,16 +578,9 @@
     "pos": "TE",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -827,16 +590,9 @@
     "pos": "WR",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -846,16 +602,9 @@
     "pos": "K",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    },
    {
@@ -865,42 +614,53 @@
     "pos": "DEF",
     "opp": "TBD",
     "defRank": null,
-    "defRankNote": "Roster/schedule unverified — 82 days stale, no analysis possible without a current screenshot.",
-    "weather": {
-     "impact": "none",
-     "note": "Unverified."
-    },
-    "vegas": {
-     "total": null,
-     "spread": null,
-     "impliedTeam": null
-    },
+    "defRankNote": "Roster/schedule unverified — 84 days stale, no analysis possible without a current screenshot.",
+    "weather": { "impact": "none", "note": "Unverified." },
+    "vegas": { "total": null, "spread": null, "impliedTeam": null },
     "takeaway": "Unverified roster spot — no analysis possible without a current screenshot."
    }
   ]
  },
  "news": [
   {
+   "player": "Brenton Strange",
+   "team": "JAX",
+   "headline": "Brenton Strange: Ruled out for Week 13",
+   "summary": "Strange will miss Sunday's game at Chicago after failing to clear the concussion protocol all week, leaving rookie Nate Boerkircher as Jacksonville's top healthy tight end.",
+   "source": "The Fantasy Footballers",
+   "url": "https://www.thefantasyfootballers.com/news/651380/brenton-strange-ruled-out-for-week-13/",
+   "at": "2026-12-06T06:14:27-08:00"
+  },
+  {
    "player": "Bhayshul Tuten",
    "team": "JAX",
-   "headline": "Friday Quick Hits: Tuten Out Sunday",
-   "summary": "Tuten was downgraded to out for Sunday's game at Chicago after playing through a lingering foot/ankle issue the last three weeks — a confirmed scratch, not a game-time decision.",
-   "source": "Jaguars.com",
-   "url": "https://www.jaguars.com/news/friday-quick-hits-tuten-out-sunday",
-   "at": "2026-12-05T06:11:46-08:00"
+   "headline": "Jaguars' Bhayshul Tuten: Downgraded to out",
+   "summary": "Tuten was downgraded to out for Sunday's game at Chicago with his lingering ankle/foot injury, with Chris Rodriguez, Ameer Abdullah and LeQuint Allen set to handle Jacksonville's backfield work.",
+   "source": "CBS Sports",
+   "url": "https://www.cbssports.com/fantasy/football/news/jaguars-bhayshul-tuten-downgraded-to-out",
+   "at": "2026-12-06T06:14:27-08:00"
   },
   {
    "player": "Tee Higgins",
    "team": "CIN",
-   "headline": "Tee Higgins injury update: Latest on Bengals WR for Week 13 Fantasy Football",
-   "summary": "Higgins is still working through the same hamstring that sidelined him in Weeks 10 and 12, with reporting trending toward him playing Sunday at Cleveland despite the Questionable tag.",
-   "source": "Sportskeeda",
-   "url": "https://www.sportskeeda.com/nfl/tee-higgins-injury-update-latest-bengals-wr-week-13-fantasy-football",
-   "at": "2026-12-05T06:11:46-08:00"
+   "headline": "Burrow, Higgins questionable for Sunday's game: Injury report",
+   "summary": "Higgins remains questionable with the same hamstring that cost him Weeks 10 and 12, after Friday's Bengals injury report listed him alongside Joe Burrow ahead of Sunday's game at Cleveland.",
+   "source": "Fox19",
+   "url": "https://www.fox19.com/2026/12/04/burrow-higgins-questionable-sundays-game-injury-report/",
+   "at": "2026-12-06T06:14:27-08:00"
+  },
+  {
+   "player": "Sean Tucker",
+   "team": "TB",
+   "headline": "5 Bucs to Watch Against the Chargers in Week 13",
+   "summary": "With Kenneth Gainwell now on injured reserve, Tucker is in line for a bigger share of Tampa Bay's backfield work this week, but Bucky Irving remains the clear workhorse lead back.",
+   "source": "Buccaneers.com",
+   "url": "https://www.buccaneers.com/news/5-bucs-to-watch-against-chargers-week-13",
+   "at": "2026-12-06T06:14:27-08:00"
   }
  ],
  "waivers": {
-  "text": "SLEEPER — $13 FAAB left (down from $18 after a $5 waiver claim last week added Joe Milton). Today's priority is emergency depth, not just value shopping: Tee Higgins (hamstring) is trending toward sitting and Brenton Strange (concussion) is leaning out too, but your healthy bench is gone — Zay Flowers (BAL), Adonai Mitchell (NYJ), and backup QB Fernando Mendoza (LV) are all on this week's bye. Hunter Henry covers Strange cleanly at TE; nothing covers Higgins. 1) Marvin Harrison Jr. (WR, HOU) — FAAB $9. Yes, this is the player you dropped for Joe Milton on 11/26; he's now a hot leaguewide re-add off a 16.3-point game two weeks ago and minimal target competition behind Nico Collins in Houston. He's a bye-proof, this-week-active fix for the Higgins hole and a legitimate long-term starter. Drop Malik Washington (IR, torn ACL, done for the year) to make room. 2) Jerry Jeudy (WR, CLE) — FAAB $1. Cheap second arm who's actually active this week, now throwing to a settled starter in Shedeur Sanders. Drop Tyquan Thornton (IR, still 12-16 weeks out). 3) LeQuint Allen (RB, JAX) — FAAB $1, if he's actually on waivers in your league (verify in the app — he's Jacksonville's real RB2 behind Tuten now, not Chris Rodriguez as flagged previously). Direct ankle insurance. Drop Zay Flowers (BAL bye, dead bench spot this week anyway). 4) Will Shipley (RB, PHI) — FAAB $1. Saquon Barkley's direct backup on a run-heavy offense that just lost its starting QB for the year; cheap stash. Drop Adonai Mitchell (NYJ bye, unproductive). 5) Shedeur Sanders (QB, CLE) — FAAB $1, pure luxury. You don't need a third QB — Mendoza has looked like a real streamable arm in his own right since taking over as Las Vegas's starter, and Tyler Shough's season is effectively over — but if you want a speculative name, Sanders is Cleveland's full-time starter now. Drop Tyler Shough (IR, AC-joint shoulder, likely done for the year) if you go this route. No DEF/K stream needed: Jacksonville plays Chicago this week (not Tennessee, in case you saw that claim elsewhere) in a roughly neutral matchup — not bad enough to sit them — and Brandon Aubrey's Monday-night total (48.5) is strong enough to carry him through a tough Seattle defense. YAHOO — still zero waiver-wire visibility (private league, no login, screenshots 80 days stale). Check the Yahoo app directly for your real roster and free-agent pool before any move.",
+  "text": "SLEEPER — $13 FAAB left (down from $18 after a $5 waiver claim last week added Joe Milton). Today's priority is emergency depth, not just value shopping: Tee Higgins (hamstring) is trending toward sitting and Brenton Strange (concussion) is leaning out too, but your healthy bench is gone — Zay Flowers (BAL), Adonai Mitchell (NYJ), and backup QB Fernando Mendoza (LV) are all on this week's bye. Hunter Henry covers Strange cleanly at TE; nothing covers Higgins. 1) Marvin Harrison Jr. (WR, HOU) — FAAB $9. Yes, this is the player you dropped for Joe Milton on 11/26; he's now a hot leaguewide re-add off a 16.3-point game two weeks ago and minimal target competition behind Nico Collins in Houston. He's a bye-proof, this-week-active fix for the Higgins hole and a legitimate long-term starter. Drop Malik Washington (IR, torn ACL, done for the year) to make room. 2) Jerry Jeudy (WR, CLE) — FAAB $1. Cheap second arm who's actually active this week, now throwing to a settled starter in Shedeur Sanders. Drop Tyquan Thornton (IR, still 12-16 weeks out). 3) LeQuint Allen (RB, JAX) — FAAB $1, if he's actually on waivers in your league (verify in the app — he's Jacksonville's real RB2 behind Tuten now, not Chris Rodriguez as flagged previously). Direct ankle insurance. Drop Zay Flowers (BAL bye, dead bench spot this week anyway). 4) Will Shipley (RB, PHI) — FAAB $1. Saquon Barkley's direct backup on a run-heavy offense that just lost its starting QB for the year; cheap stash. Drop Adonai Mitchell (NYJ bye, unproductive). 5) Shedeur Sanders (QB, CLE) — FAAB $1, pure luxury. You don't need a third QB — Mendoza has looked like a real streamable arm in his own right since taking over as Las Vegas's starter, and Tyler Shough's season is effectively over — but if you want a speculative name, Sanders is Cleveland's full-time starter now. Drop Tyler Shough (IR, AC-joint shoulder, likely done for the year) if you go this route. No DEF/K stream needed: Jacksonville plays Chicago this week (not Tennessee, in case you saw that claim elsewhere) in a roughly neutral matchup — not bad enough to sit them — and Brandon Aubrey's Monday-night total (48.5) is strong enough to carry him through a tough Seattle defense. YAHOO — still zero waiver-wire visibility (private league, no login, screenshots 84 days stale). Check the Yahoo app directly for your real roster and free-agent pool before any move.",
   "at": "2026-12-02T06:22:50-08:00"
  },
  "trades": {
@@ -1030,8 +790,8 @@
   }
  ],
  "brief": {
-  "text": "GANGSTAS PARADISE (Sleeper) — Tuten and Strange both flipped from Questionable to OUT overnight, forcing a real lineup move before Sunday\nDo now: swap Sean Tucker in for Bhayshul Tuten (ruled out Friday, foot/ankle) and Hunter Henry in for Brenton Strange (still in concussion protocol, tagged Out) — both are confirmed scratches, not game-time risks. Higgins remains Questionable (hamstring) but is trending to play; Jerry Jeudy is now fully healthy if you need a same-slot swap there.\nLocks next 24h: none — earliest kickoff for your roster is Sunday ~10:00am PT (Jaguars-Bears, Bengals-Browns), about 28 hours out.\nLineup: Start Milton and Lemon (Eagles now -4.5 at Arizona, 38.5 total). Start Brown and Higgins (Bengals jumped to -7.5 at Cleveland overnight, 42.5 total, 25.0 implied). Start Sampson (same Browns-Bengals game, tougher now at 17.5 implied, but no better option). Start Bryant (Broncos still -15.5 over Miami, the best game script on your roster even as the total shrank to 36.5). Start Aubrey (Monday night at Seattle, 51.5 total, still the week's highest) and the Jaguars DEF (total at Chicago climbed to ~49.5, a tougher shootout risk but no streaming alternative rostered). If Higgins is a late scratch, start Jeudy.\n\nGAME OF THROWS (Yahoo) — still flying blind: screenshots are now 83 days stale, nothing new in the Drive folder this run, no trade.txt either\nDo now: send fresh screenshots — your actual Week 13 roster, lineup, and opponent can't be verified from data this old.\nLocks next 24h: unknown — can't verify without current data.\nLineup: can't be trusted — treat the lineup tab as a placeholder until new screenshots arrive. Garrett Wilson and Michael Wilson are both season-ending IR regardless of what the stale screenshot shows.\n\nFYI: Shared Cincinnati exposure again this week — Brown and Higgins play the same Bengals-Browns game as Sampson, on opposite sides of it; Vegas lines moved toward Cincinnati across the board overnight.\nData: Sleeper live · Yahoo screenshots from 2026-09-13 (83 days stale — please send new ones)",
-  "at": "2026-12-05T06:11:46-08:00",
+  "text": "GANGSTAS PARADISE (Sleeper) — Yesterday's recommended swaps are already live; only Higgins' hamstring is still in play before the first locks at 10am PT\nDo now: nothing new to execute — Sean Tucker is already in for Bhayshul Tuten (ruled out, ankle/foot) and Hunter Henry is already in for Brenton Strange (still out, concussion). Higgins remains Questionable (hamstring, per Friday's Bengals report) but nothing's changed since yesterday; Jerry Jeudy is the same-slot swap if he's scratched.\nLocks next 24h: Tucker, Brown, Higgins, Sampson, and the Jaguars DEF lock at 10:00am PT (Jaguars-Bears, Bengals-Browns, Chargers-Bucs all kick 1:00pm ET). Milton, Lemon, and Bryant lock at 1:05pm PT (Eagles-Cardinals, Broncos-Dolphins, both 4:05pm ET). Henry locks at 1:25pm PT (Patriots-Bills, 4:25pm ET). Aubrey doesn't lock until Monday 5:15pm PT.\nLineup: Start Milton/Lemon (Eagles -4.5 at Arizona, 21.5 implied, dome). Start Brown/Higgins (Bengals -7.5 at Cleveland, 25.0 implied; rain possible late, not severe). Start Sampson (Browns +7.5, 17.5 implied, but Cincinnati's defense ranks dead-last vs RB league-wide — plus matchup, no better option). Start Tucker (Bucs -6.5, 23.5 implied, but Bucky Irving remains the clear Tampa Bay workhorse — manage expectations even in the good game script). Start Bryant (Broncos -16.5, the week's biggest favorite; cold with a light-snow chance, not expected to matter). Start Henry (toughest matchup on the roster — Patriots +9.5 home dogs vs a defense that graded elite vs TE last year — but the only Strange replacement rostered). Start Aubrey (Monday at Seattle, 51.5 total still the week's highest despite the league's best defense). Start the Jaguars DEF (47.5-point total, tougher shootout risk than usual, no streaming alternative rostered). If Higgins is scratched, start Jeudy.\n\nGAME OF THROWS (Yahoo) — still flying blind: screenshots are now 84 days stale, nothing new in the Drive folder this run, no trade.txt either\nDo now: send fresh screenshots — your actual Week 13 roster, lineup, and opponent can't be verified from data this old.\nLocks next 24h: unknown — can't verify without current data.\nLineup: can't be trusted — treat the lineup tab as a placeholder until new screenshots arrive. Garrett Wilson and Michael Wilson are both season-ending IR regardless of what the stale screenshot shows.\n\nFYI: Shared Bengals-Browns exposure again this week — Brown and Higgins (Sleeper, Cincinnati) face Sampson (Sleeper, Cleveland) in the same game on opposite sides of it.\nData: Sleeper live · Yahoo screenshots from 2026-09-13 (84 days stale — please send new ones)",
+  "at": "2026-12-06T06:14:27-08:00",
   "mode": "daily"
  }
 }
