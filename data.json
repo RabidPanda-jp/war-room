@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T06:15:56-08:00",
+ "updatedAt": "2026-12-10T06:11:39-08:00",
  "week": 14,
  "yahoo": {
   "updatedAt": "2026-09-13",
@@ -12,7 +12,7 @@
   "oppProj": 102.69,
   "myPts": null,
   "oppPts": null,
-  "winProb": "unverified — no new screenshots this run either, now 87 days stale (last one 2026-09-13; newest file in the War room Drive folder is still that same Sept 6/13 batch; no trade.txt present). One correction this run: the stale roster data had Matthew Stafford/Blake Corum (LAR) tagged BYE for Week 14 — that's wrong, Dallas and Arizona are this week's only byes; the Rams play @ SF Sunday. Fixed above, but the rest of this roster is still last confirmed Week 1 and almost certainly wrong by now. Garrett Wilson (season-ending IR, knee) and Michael Wilson (season-ending IR, fractured neck vertebra) remain out for the year regardless of what this stale screenshot shows. Please drop fresh screenshots in the War room Drive folder — this has now been stale for 87 days straight.",
+  "winProb": "unverified — no new screenshots this run either, now 88 days stale (last one 2026-09-13; newest file in the War room Drive folder is still that same Sept 6/13 batch; no trade.txt present). One correction this run: the stale roster data had Matthew Stafford/Blake Corum (LAR) tagged BYE for Week 14 — that's wrong, Dallas and Arizona are this week's only byes; the Rams play @ SF Sunday. Fixed above, but the rest of this roster is still last confirmed Week 1 and almost certainly wrong by now. Garrett Wilson (season-ending IR, knee) and Michael Wilson (season-ending IR, fractured neck vertebra) remain out for the year regardless of what this stale screenshot shows. Please drop fresh screenshots in the War room Drive folder — this has now been stale for 88 days straight.",
   "starters": [
    {
     "slot": "QB",
@@ -315,7 +315,7 @@
     "team": "PHI",
     "status": "",
     "call": "start",
-    "note": "No competing option on the roster. Line has tightened (Eagles -3, 41.5 total) but still the clear QB1 on this roster.",
+    "note": "No competing option on the roster. Eagles -4.5, 45.5 total vs Indianapolis (consensus across books) — 25.0 implied, the best QB number on this roster.",
     "ifOut": ""
    },
    {
@@ -324,7 +324,7 @@
     "team": "TB",
     "status": "",
     "call": "start",
-    "note": "Only startable RB2 on the roster. Bucky Irving is Questionable for Sunday (hamstring) per Bengals... per Bucs beat reporting — if Irving sits, Tucker's role opens up. Recheck Thursday/Friday practice report.",
+    "note": "Upgraded role: Kenny Gainwell (shoulder) landed on IR this week (out minimum 4 games), and Tucker was specifically named the Bucs' new clear backup behind Bucky Irving. Irving is Questionable again this week — if he sits, Tucker's workload grows further. 22.5 implied in a tight Ravens game.",
     "ifOut": ""
    },
    {
@@ -333,17 +333,17 @@
     "team": "CIN",
     "status": "",
     "call": "start",
-    "note": "Clear bell-cow. KC game moved to 1pm ET, Chiefs now favored by 2.5 — tougher measuring stick than last look, but no change to the start call.",
+    "note": "Clear bell-cow, no change. Game total ticked up to 48.5 with Chiefs -1.5 — 23.5 implied, the best RB number on the roster.",
     "ifOut": ""
    },
    {
     "slot": "WR",
     "name": "Jerry Jeudy",
     "team": "CLE",
-    "status": "",
+    "status": "Questionable",
     "call": "start",
-    "note": "Locked-in WR1 role in Cleveland. Lowest total on the Week 14 slate (36.5) caps the ceiling but doesn't change the call.",
-    "ifOut": ""
+    "note": "NEW this run: picked up a hip injury and was limited at Wednesday/Thursday practice — Sleeper's live feed now tags him Questionable (he was healthy on the last check). He's cleared similar limited tags each of the last few weeks and remains Cleveland's unquestioned WR1 with no like-for-like replacement on this bench. Recheck Friday's final injury report before Sunday lock.",
+    "ifOut": "Zay Flowers (BAL, bench) — same Ravens-Bucs game as Tucker, good matchup, ~22+ implied."
    },
    {
     "slot": "WR",
@@ -351,7 +351,7 @@
     "team": "PHI",
     "status": "",
     "call": "start",
-    "note": "Thin WR corps otherwise — stays in by default even with target competition capping the ceiling.",
+    "note": "Same PHI-IND game as Milton (25.0 implied). Thin WR corps otherwise — stays in by default even with target competition capping the ceiling.",
     "ifOut": ""
    },
    {
@@ -360,7 +360,7 @@
     "team": "NE",
     "status": "",
     "call": "start",
-    "note": "Only healthy TE on the roster — Strange still on IR in concussion recovery. Tommy DeVito (not Drake Maye, out for the season with a fractured fibula) is throwing to him now, which caps the ceiling further on top of a tough Minnesota matchup. No alternative either way.",
+    "note": "LOCKS TONIGHT — Thursday 5:15pm PT vs Minnesota. Only healthy TE on the roster (Strange still on IR), no alternative either way. Tommy DeVito (not Drake Maye, out for the season) still throwing to him, and Minnesota remains the toughest matchup on the slate — 18.25 implied, the lowest number on this roster.",
     "ifOut": ""
    },
    {
@@ -369,7 +369,7 @@
     "team": "DEN",
     "status": "",
     "call": "start",
-    "note": "Best current Vegas number among the non-elite options (Broncos -3, 22.25 implied). Forecast for East Rutherford Sunday is cold (upper-30s) but wind is light — not enough to flag.",
+    "note": "Best current Vegas number among the non-elite options — Broncos -4.5, 22.0 implied vs the Jets. No severe weather flagged for Denver this week.",
     "ifOut": ""
    },
    {
@@ -378,7 +378,7 @@
     "team": "CLE",
     "status": "",
     "call": "start",
-    "note": "Behind Judkins in the split; Judkins took a brief medical-tent trip in Week 13 but returned and finished the game — nothing new reported since. Same low-total game as Jeudy — floor play.",
+    "note": "Same CLE-ATL game as Jeudy (21.0 implied). Behind Judkins in the split — nothing new reported on Judkins since his Week 13 medical-tent scare — floor play only.",
     "ifOut": ""
    },
    {
@@ -387,8 +387,8 @@
     "team": "DAL",
     "status": "BYE",
     "call": "sit",
-    "note": "Cowboys are on the Week 14 bye — this is now the SECOND straight run flagging this. Must bench him this week.",
-    "ifOut": "Jason Myers (FA, SEA) — still unclaimed. Seattle is a 7.5-point home favorite over the Giants, 45.5 total, 26.5 implied — the best kicker number on the board. Submit the claim today."
+    "note": "Cowboys are on the Week 14 bye — confirmed again (Dallas + Arizona are this week's only byes). THIRD straight run flagging this unaddressed. Must bench him.",
+    "ifOut": "Jason Myers (FA, SEA) — still unclaimed per this week's transaction log. Submit the FAAB claim today; waivers clear Wednesday."
    },
    {
     "slot": "DEF",
@@ -396,7 +396,7 @@
     "team": "JAX",
     "status": "",
     "call": "start",
-    "note": "Home favorite by 6.5 over Pittsburgh on Monday night; Steelers' implied total is a modest 17.0 — good matchup, no change.",
+    "note": "Home favorite by 6.5 over Pittsburgh on Monday night; total 40.5 — 23.5 implied for Jacksonville, good matchup, no change.",
     "ifOut": ""
    }
   ],
@@ -502,17 +502,17 @@
     "pos": "QB",
     "opp": "IND",
     "defRank": null,
-    "defRankNote": "No clean current-season QB-specific split for Indianapolis; proxy only — Footballguys had their pass D among the league's weakest last season.",
+    "defRankNote": "No reliable current-season defense-vs-position split retrievable this run (fantasy stat sites returned conflicting or stale data in search); treat as unconfirmed.",
     "weather": {
      "impact": "none",
-     "note": "Lincoln Financial Field, outdoor — no severe forecast for Sunday."
+     "note": "Lincoln Financial Field, outdoor — no severe forecast found for Sunday."
     },
     "vegas": {
-     "total": 41.5,
-     "spread": -3.0,
-     "impliedTeam": 22.25
+     "total": 45.5,
+     "spread": -4.5,
+     "impliedTeam": 25.0
     },
-    "takeaway": "Line tightened from last look (was 46/-4.5, now 41.5/-3) — 22.25 implied, still playable with no alternative."
+    "takeaway": "Eagles -4.5, 45.5 total — 25.0 implied, the best number on the slate for this roster. No alternative anyway."
    },
    {
     "slot": "RB",
@@ -521,17 +521,17 @@
     "pos": "RB",
     "opp": "BAL",
     "defRank": null,
-    "defRankNote": "No reliable current-season RB-specific rank for Baltimore found this run — proxy data was unconfirmed/stale.",
+    "defRankNote": "No reliable current-season defense-vs-position split retrievable this run (fantasy stat sites returned conflicting or stale data in search); treat as unconfirmed.",
     "weather": {
      "impact": "none",
-     "note": "M&T Bank Stadium, outdoor — no severe forecast for Sunday."
+     "note": "M&T Bank Stadium, outdoor — no severe forecast found for Sunday."
     },
     "vegas": {
-     "total": 43.5,
-     "spread": -2.5,
-     "impliedTeam": 20.5
+     "total": 46.5,
+     "spread": -1.5,
+     "impliedTeam": 22.5
     },
-    "takeaway": "20.5 implied in a near-pick'em game. Bucky Irving is Questionable (hamstring) — if he sits, Tucker's workload grows. Recheck Thursday/Friday reports."
+    "takeaway": "22.5 implied in a near-even game, and his role just grew — Kenny Gainwell (shoulder) hit IR this week, leaving Tucker as the clear backup behind a still-Questionable Bucky Irving."
    },
    {
     "slot": "RB",
@@ -540,17 +540,17 @@
     "pos": "RB",
     "opp": "KC",
     "defRank": null,
-    "defRankNote": "No confirmed current-season RB rank for Kansas City; last run's '7th-stingiest' figure couldn't be re-verified as 2026 data this time — treat as unconfirmed.",
+    "defRankNote": "No reliable current-season defense-vs-position split retrievable this run (fantasy stat sites returned conflicting or stale data in search); treat as unconfirmed.",
     "weather": {
      "impact": "none",
-     "note": "Paycor Stadium, outdoor — no severe forecast for Sunday."
+     "note": "Paycor Stadium, outdoor — no severe forecast found for Sunday."
     },
     "vegas": {
-     "total": 47.5,
-     "spread": -2.5,
-     "impliedTeam": 22.5
+     "total": 48.5,
+     "spread": -1.5,
+     "impliedTeam": 23.5
     },
-    "takeaway": "Game flexed earlier to 1pm ET; Chiefs now favored by 2.5. Still the clear bell-cow in a near-even, high-total game — stays in."
+    "takeaway": "Total climbed to 48.5 with Chiefs -1.5 — 23.5 implied, the best RB number on the roster. Clear bell-cow, locked in."
    },
    {
     "slot": "WR",
@@ -559,17 +559,17 @@
     "pos": "WR",
     "opp": "ATL",
     "defRank": null,
-    "defRankNote": "No clean current-season WR split for Atlanta found; proxy only.",
+    "defRankNote": "No reliable current-season defense-vs-position split retrievable this run (fantasy stat sites returned conflicting or stale data in search); treat as unconfirmed.",
     "weather": {
      "impact": "none",
-     "note": "Huntington Bank Field, outdoor — no severe forecast for Sunday."
+     "note": "Huntington Bank Field, outdoor — no severe forecast found for Sunday."
     },
     "vegas": {
-     "total": 36.5,
-     "spread": -4.5,
-     "impliedTeam": 20.5
+     "total": 40.5,
+     "spread": -1.5,
+     "impliedTeam": 21.0
     },
-    "takeaway": "Lowest total on the whole Week 14 slate (36.5) — caps the ceiling, but still Cleveland's clear WR1 and locked in."
+    "takeaway": "21.0 implied on a low-total slate, compounded by a new hip/Questionable tag this week — still the clear CLE WR1, but recheck Friday's report before locking."
    },
    {
     "slot": "WR",
@@ -578,17 +578,17 @@
     "pos": "WR",
     "opp": "IND",
     "defRank": null,
-    "defRankNote": "Same Indianapolis proxy as Milton — no confirmed current-season split.",
+    "defRankNote": "No reliable current-season defense-vs-position split retrievable this run (fantasy stat sites returned conflicting or stale data in search); treat as unconfirmed.",
     "weather": {
      "impact": "none",
-     "note": "Lincoln Financial Field, outdoor — no severe forecast for Sunday."
+     "note": "Lincoln Financial Field, outdoor — no severe forecast found for Sunday."
     },
     "vegas": {
-     "total": 41.5,
-     "spread": -3.0,
-     "impliedTeam": 22.25
+     "total": 45.5,
+     "spread": -4.5,
+     "impliedTeam": 25.0
     },
-    "takeaway": "Same game as Milton (22.25 implied), but target competition in this offense keeps the ceiling capped — low-end floor play."
+    "takeaway": "Same game as Milton (25.0 implied), but target competition in this offense keeps the ceiling capped — low-end floor play."
    },
    {
     "slot": "TE",
@@ -596,18 +596,18 @@
     "team": "NE",
     "pos": "TE",
     "opp": "MIN",
-    "defRank": 1,
-    "defRankNote": "Minnesota allowed just 7.6 fantasy pts/g to TEs as of last check (FantasyData, small 5-game sample flagged by the source itself) — not reconfirmed fresh this run, carried over as the toughest matchup on the roster.",
+    "defRank": null,
+    "defRankNote": "Minnesota flagged as a tough TE matchup on prior checks (FantasyData, small sample) — not reconfirmed fresh this run; carried over as the toughest matchup on the roster.",
     "weather": {
      "impact": "none",
      "note": "Gillette Stadium, outdoor, Thursday night — no severe forecast found."
     },
     "vegas": {
-     "total": 39.5,
-     "spread": -5.5,
-     "impliedTeam": 17.0
+     "total": 41.5,
+     "spread": -5.0,
+     "impliedTeam": 18.25
     },
-    "takeaway": "Toughest TE matchup on the board and a depressed 17.0 implied, compounded by Tommy DeVito (not Drake Maye, out for the season) now throwing — no alternative, start and hope."
+    "takeaway": "Lowest implied total on the roster (18.25) against a tough matchup, and Tommy DeVito (not Maye, out for the season) is still throwing to him — no alternative, start and hope. Locks tonight."
    },
    {
     "slot": "FLEX",
@@ -616,17 +616,17 @@
     "pos": "WR",
     "opp": "NYJ",
     "defRank": null,
-    "defRankNote": "No clean WR-specific split for the Jets; sources still disagree wildly on their overall defense grade — too unreliable to cite a rank.",
+    "defRankNote": "No reliable current-season defense-vs-position split retrievable this run (fantasy stat sites returned conflicting or stale data in search); treat as unconfirmed.",
     "weather": {
      "impact": "none",
-     "note": "MetLife Stadium, outdoor — forecast is cold (upper-30s) with light wind (5-10mph) for Sunday, not severe enough to flag."
+     "note": "Empower Field, outdoor — no specific severe-weather forecast found for this far out; Denver in December can run cold, recheck closer to kickoff."
     },
     "vegas": {
-     "total": 41.5,
-     "spread": -3.0,
-     "impliedTeam": 22.25
+     "total": 39.5,
+     "spread": -4.5,
+     "impliedTeam": 22.0
     },
-    "takeaway": "Best current Vegas number among the non-elite options (22.25 implied, Broncos favored) — cold but not a weather concern."
+    "takeaway": "Best current Vegas number among the non-elite options (22.0 implied, Broncos favored by 4.5)."
    },
    {
     "slot": "FLEX",
@@ -635,17 +635,17 @@
     "pos": "RB",
     "opp": "ATL",
     "defRank": null,
-    "defRankNote": "No clean current-season fantasy-points split for Atlanta vs RB; proxy only.",
+    "defRankNote": "No reliable current-season defense-vs-position split retrievable this run (fantasy stat sites returned conflicting or stale data in search); treat as unconfirmed.",
     "weather": {
      "impact": "none",
-     "note": "Huntington Bank Field, outdoor — no severe forecast for Sunday."
+     "note": "Huntington Bank Field, outdoor — no severe forecast found for Sunday."
     },
     "vegas": {
-     "total": 36.5,
-     "spread": -4.5,
-     "impliedTeam": 20.5
+     "total": 40.5,
+     "spread": -1.5,
+     "impliedTeam": 21.0
     },
-    "takeaway": "Same low-total game as Jeudy. Judkins had a brief Week 13 medical-tent scare but finished the game and nothing new is reported — Sampson's role stays capped, floor play only."
+    "takeaway": "Same low-total game as Jeudy. Judkins' Week 13 medical-tent scare produced nothing new since — Sampson's role stays capped, floor play only."
    },
    {
     "slot": "K",
@@ -654,7 +654,7 @@
     "pos": "K",
     "opp": "BYE",
     "defRank": null,
-    "defRankNote": "Cowboys are on the Week 14 bye.",
+    "defRankNote": "Cowboys are on the Week 14 bye (confirmed — Dallas + Arizona are this week's only byes).",
     "weather": {
      "impact": "none",
      "note": "N/A — bye week."
@@ -664,7 +664,7 @@
      "spread": null,
      "impliedTeam": null
     },
-    "takeaway": "BYE WEEK — must be benched. See Waivers for the Jason Myers replacement, still unclaimed after two runs flagging it."
+    "takeaway": "BYE WEEK — must be benched. See Waivers for the Jason Myers replacement, still unclaimed after three runs flagging it."
    },
    {
     "slot": "DEF",
@@ -673,17 +673,17 @@
     "pos": "DEF",
     "opp": "PIT",
     "defRank": null,
-    "defRankNote": "No industry-standard DST-vs-offense rank exists; Pittsburgh's offense implied total is a modest 17.0.",
+    "defRankNote": "No industry-standard DST-vs-offense rank found this run; Pittsburgh's implied total (17.0ish) is the more useful signal.",
     "weather": {
      "impact": "none",
-     "note": "EverBank Stadium, outdoor, open-air — Jacksonville in mid-December typically runs mild, no severe forecast found."
+     "note": "EverBank Stadium, outdoor, open-air — Jacksonville in mid-December typically mild, no severe forecast found."
     },
     "vegas": {
      "total": 40.5,
      "spread": -6.5,
      "impliedTeam": 23.5
     },
-    "takeaway": "Jacksonville favored by 6.5 at home on a short week for Pittsburgh (17.0 implied for the Steelers) — good matchup, locked in."
+    "takeaway": "Jacksonville favored by 6.5 at home on a short week for Pittsburgh — good matchup, locked in for Monday night."
    }
   ],
   "yahoo": [
@@ -881,40 +881,40 @@
  },
  "news": [
   {
-   "player": "Hunter Henry",
-   "team": "NE",
-   "headline": "‘Tommy’s our starter’: Patriots are sticking with Tommy DeVito following Drake Maye’s injury",
-   "summary": "Drake Maye's fractured fibula has him out long-term, so Tommy DeVito remains New England's starting QB, which caps Henry's touchdown upside on top of a tough Thursday matchup.",
-   "source": "Boston.com",
-   "url": "https://www.boston.com/sports/new-england-patriots/2026/11/23/tommys-our-starter-patriots-are-sticking-with-tommy-devito-following-drake-mayes-injury/",
-   "at": "2026-12-09T06:15:56-08:00"
+   "player": "Sean Tucker",
+   "team": "TB",
+   "headline": "Set for RB2 duties sans Gainwell",
+   "summary": "With Kenny Gainwell now on injured reserve, Tucker is the Buccaneers' clear backup running back behind Bucky Irving, which raises his floor regardless of Irving's own questionable tag.",
+   "source": "The Fantasy Footballers",
+   "url": "https://www.thefantasyfootballers.com/news/651090/sean-tucker-set-for-rb2-duties-sans-gainwell/",
+   "at": "2026-12-10T06:11:39-08:00"
   },
   {
-   "player": "Tee Higgins",
-   "team": "CIN",
-   "headline": "Zac Taylor reveals sliver of good news following Bengals’ rough weekend, and the latest on Tee Higgins’ hamstring injury",
-   "summary": "Bengals coach Zac Taylor was non-committal on whether Higgins (hamstring) plays Sunday, calling him “right up there” in his recovery but stopping short of a guarantee.",
-   "source": "A to Z Sports",
-   "url": "https://atozsports.com/nfl/cincinnati-bengals-news/tee-higgins-hamstring-injury-update-zac-taylor-demetrius-knight-jr/",
-   "at": "2026-12-09T06:15:56-08:00"
-  },
-  {
-   "player": "Quinshon Judkins",
-   "team": "CLE",
-   "headline": "Quinshon Judkins in Medical Tent",
-   "summary": "Judkins was briefly checked in the medical tent during Cleveland's Week 13 win but returned to the game, with nothing new reported on his health since.",
-   "source": "RotoBaller",
-   "url": "https://www.rotoballer.com/player-news/quinshon-judkins-in-medical-tent-2/2014352",
-   "at": "2026-12-09T06:15:56-08:00"
+   "player": "Kenny Gainwell",
+   "team": "TB",
+   "headline": "Kenny Gainwell placed on injured reserve",
+   "summary": "The Buccaneers placed Gainwell on IR with a shoulder injury suffered against Carolina, ruling him out a minimum of four games and clearing the way for Sean Tucker as Bucky Irving's backup.",
+   "source": "Buccaneers.com",
+   "url": "https://www.buccaneers.com/news/kenny-gainwell-placed-on-injured-reserve",
+   "at": "2026-12-10T06:11:39-08:00"
   },
   {
    "player": "Bucky Irving",
    "team": "TB",
    "headline": "Buccaneers' Bucky Irving: Questionable for Week 14",
-   "summary": "Irving carries a Week 14 questionable tag with his practice participation unresolved, which directly affects Sean Tucker's workload if Irving ends up sitting.",
+   "summary": "Irving again carries a Week 14 questionable tag, which directly determines how much of the workload Sean Tucker inherits on Sunday.",
    "source": "CBS Sports",
    "url": "https://www.cbssports.com/fantasy/football/news/buccaneers-bucky-irving-questionable-for-week-14/",
-   "at": "2026-12-09T06:15:56-08:00"
+   "at": "2026-12-10T06:11:39-08:00"
+  },
+  {
+   "player": "Jerry Jeudy",
+   "team": "CLE",
+   "headline": "Jerry Jeudy limited by hip injury in Thursday's practice",
+   "summary": "Jeudy picked up a new hip injury and was limited again at Thursday's practice, putting him on track for a Questionable tag after being healthy on the last check.",
+   "source": "NBC Sports (ProFootballTalk)",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jerry-jeudy-limited-by-hip-injury-in-thursdays-practice",
+   "at": "2026-12-10T06:11:39-08:00"
   }
  ],
  "waivers": {
@@ -1058,8 +1058,8 @@
   }
  ],
  "brief": {
-  "text": "GANGSTAS PARADISE (Sleeper) — Aubrey/bye still sitting unaddressed for a second straight run; everything else holds\nDo now: Brandon Aubrey is STILL rostered and started at K despite Dallas' Week 14 bye — this is the second run flagging it. Claim Jason Myers (FA, SEA) off waivers today; Seattle's a 7.5-point home favorite over the Giants (26.5 implied), still the best kicker number on the wire, and your bench has the open slot once Aubrey rotates down.\nLocks next 24h: none — first game is Thursday 5:15pm PT (Vikings @ Patriots, Hunter Henry's game), about 35 hours out.\nLineup: no other changes — Milton, Tucker, Brown, Jeudy, Lemon, Henry, Bryant, and Sampson all start as-is. Bucky Irving (TB, Tucker's competition) is Questionable for hamstring — recheck Thursday/Friday before Sunday's lock; if Irving sits, Tucker's role only grows, no change needed either way. Quinshon Judkins (CLE, Sampson's competition) had a brief Week 13 medical-tent scare but played through it, nothing new since. Tommy DeVito, not Drake Maye (out for the season, fractured fibula), is still throwing to Henry — caps the ceiling on an already-tough Minnesota matchup, but there's no alternative TE on this roster.\nWaivers / trades: see the Waivers tab — Myers at K is mandatory and overdue, Eli Raridon (TE) is a cheap speculative add, Cleveland's DEF is trending league-wide but not a fit for your bench this week. Sleeper trade deadline closed in Week 12; no Yahoo trade idea (still no visibility, no trade.txt).\n\nGAME OF THROWS (Yahoo) — STILL FLYING BLIND: no new screenshots again, data now 87 days stale\nDo now: drop fresh Week 14 screenshots into the War room Drive folder — can't verify your actual roster, opponent, or score without them. One correction this run: the stale screenshot had Matthew Stafford/Blake Corum (LAR) tagged BYE for Week 14, but that's wrong — the Rams play @ SF Sunday; Dallas and Arizona are this week's only byes, so if George Pickens is still your WR, he's the one actually on bye. Garrett Wilson and Michael Wilson remain season-ending IR regardless of what the stale screenshot shows.\nLocks next 24h: unknown — can't verify without current data.\nLineup: can't be trusted — treat the lineup tab as a placeholder until new screenshots arrive. The one clean data point available is the original preseason schedule, which projects a 90.23-102.69 loss (38% underdog) against \"Serving Punt\" this week — a rough guess, not a live number.\n\nFYI: If Makai Lemon is still rostered on your Yahoo team too, he's started in both leagues this week (same PHI vs IND game). Tee Higgins (Sleeper bench, Bengals WR) remains a game-time-decision hamstring case per the Bengals' own non-committal language — nothing actionable yet, recheck Thursday/Friday.\nData: Sleeper live · Yahoo screenshots from 2026-09-13 (87 days stale — please send new ones)",
-  "at": "2026-12-09T06:15:56-08:00",
+  "text": "GANGSTAS PARADISE (Sleeper) — Aubrey/bye now a THIRD straight run unaddressed; Tucker's role just grew, Jeudy picked up a new hip tag\nDo now: Brandon Aubrey is STILL rostered and started at K despite Dallas' Week 14 bye — third run flagging it. Claim Jason Myers (FA, SEA) off waivers today, still unclaimed, $4 FAAB.\nLocks next 24h: HUNTER HENRY LOCKS TONIGHT (THU 5:15PM PT, NE vs MIN) — about 11 hours out, no changes needed, he's the only healthy TE on the roster.\nLineup: new injury news on Jerry Jeudy (hip, Questionable — he'd been healthy on the last check) but he stays in as Cleveland's clear WR1; if he's out, start Zay Flowers instead. Sean Tucker's role firmed up — Kenny Gainwell (TB, Bucky Irving's other backup) landed on IR this week, so Tucker is now the clear #2 behind a still-Questionable Irving. No other changes: Milton, Brown, Lemon, Henry, Bryant, and Sampson all start as-is.\nWaivers / trades: see the Waivers tab — Myers at K is mandatory and now overdue for a third run; Sleeper trade deadline closed in Week 12.\n\nGAME OF THROWS (Yahoo) — STILL FLYING BLIND: no new screenshots again, data now 88 days stale\nDo now: drop fresh Week 14 screenshots into the War room Drive folder — can't verify your actual roster, opponent, or score without them. The newest file in the folder is still the same Sept 6/13 batch. No trade.txt present either.\nLocks next 24h: unknown — can't verify without current data.\nLineup: can't be trusted — treat the lineup tab as a placeholder until new screenshots arrive. The one clean data point available is the original preseason schedule, which projects a 90.23-102.69 loss (38% underdog) against \"Serving Punt\" this week — a rough guess, not a live number.\n\nFYI: If Makai Lemon is still rostered on your Yahoo team too, he's started in both leagues this week (same PHI vs IND game). Tee Higgins (Sleeper bench, Bengals WR) remains a game-time-decision hamstring case with nothing new reported since the last check — recheck Friday/Saturday. Bhayshul Tuten (Sleeper bench, JAX RB) and Brenton Strange (Sleeper IR, JAX TE) both still carry Questionable tags with no new confirmed update found this run.\nData: Sleeper live · Yahoo screenshots from 2026-09-13 (88 days stale — please send new ones)",
+  "at": "2026-12-10T06:11:39-08:00",
   "mode": "daily"
  }
 }
