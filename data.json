@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T06:09:01-08:00",
+  "updatedAt": "2026-12-20T08:07:59-08:00",
   "week": 15,
   "yahoo": {
     "updatedAt": "2026-09-13",
@@ -12,7 +12,7 @@
     "oppProj": null,
     "myPts": null,
     "oppPts": null,
-    "winProb": "unverified — no new screenshots this run either, now 98 days stale (last batch 2026-09-13). Resolved this run: Garrett Wilson is healthy and played a normal Week 14 (5 catches, 46 yards vs Denver) — the recurring 'season-ending injury' scare traced entirely to a 2025 story, not 2026; stop hedging on him if he's still rostered. Quinshon Judkins has been officially ruled OUT for a second straight week (concussion protocol) per News 5 Cleveland — not just trending, a confirmed sit. Raheim Sanders is Cleveland's confirmed lead back again (out-snapped Sampson 37-36, out-carried him 24-10 with 2 TDs last week) if you need a stream. Blake Corum also upgrades from a matchup-only watch to a real start: recent reporting has him outsnapping Kyren Williams and handling the clear majority of Rams carries (Rotoballer) — verify his exact role in the Yahoo app, but the trend is strongly in his favor now. Drake Maye (fibula) remains OUT; Matthew Stafford's elbow remains a non-issue. Michael Wilson (season-ending IR, fractured neck vertebra) remains out for the year. Please drop fresh screenshots in the War room Drive folder — this is now the 98th day in a row asking.",
+    "winProb": "unverified — no new screenshots this run either, still 98 days stale (last batch 2026-09-13). Re-checked this run: Garrett Wilson's 'season-ending injury' story is confirmed to be a recycled 2025-season article (dated 2025-12-19) resurfacing in search results — he is healthy in 2026, not a real update. Quinshon Judkins remains officially OUT (concussion, 2nd straight week). Raheim Sanders is still Cleveland's confirmed lead back. Blake Corum still trending up — FanDuel's own Week 15 preview now has him projected ~7.8-8.7 pts with Dallas owning the league's 32nd-ranked run defense; Kyren Williams is questionable but trending to play, so verify Corum's exact role in the Yahoo app before lock. Drake Maye (fibula) remains OUT; Tommy DeVito (ribs) still limited/unconfirmed for Monday. Michael Wilson (IR, fractured neck vertebra) remains out for the year. Please drop fresh screenshots in the War room Drive folder — 98 days running now.",
     "starters": [
       {
         "slot": "QB",
@@ -315,7 +315,7 @@
         "team": "CLE",
         "status": "",
         "call": "start",
-        "note": "Still CLE's unquestioned QB1 after yesterday's free-agent pickup. No fresh red flags. Road game at the Giants, modest matchup.",
+        "note": "No change — still CLE's unquestioned QB1, no new red flags this run. Road game at the Giants, 10am PT lock.",
         "ifOut": ""
       },
       {
@@ -324,7 +324,7 @@
         "team": "JAX",
         "status": "",
         "call": "start",
-        "note": "CLEARED — full practice Friday, no designation (ankle/foot no longer a concern). Trevor Lawrence (concussion) is OUT and Quinn Ewers starts at QB for Jacksonville — could mean more called runs, which helps Tuten even against a tough Houston run D.",
+        "note": "Cleared Friday (full practice, no tag), confirmed no new injury news this run. Ewers starts at QB for JAX over Lawrence (concussion) — could mean more called runs even against a tough Houston run D. 10am PT lock.",
         "ifOut": ""
       },
       {
@@ -333,16 +333,7 @@
         "team": "CIN",
         "status": "",
         "call": "start",
-        "note": "Smash spot holds — Carolina still the league's most generous run D. Clear RB1 week.",
-        "ifOut": ""
-      },
-      {
-        "slot": "WR",
-        "name": "Zay Flowers",
-        "team": "BAL",
-        "status": "",
-        "call": "start",
-        "note": "CLEARED — full practice Friday after two limited days, no designation (foot no longer a concern). Modest matchup at Pittsburgh, no hedge needed anymore.",
+        "note": "Smash spot holds. Bengals backup Samaje Perine (Chase Brown's handcuff) is questionable after a missed practice this week — doesn't change anything, just confirms Brown is the clear workload. 10am PT lock.",
         "ifOut": ""
       },
       {
@@ -351,16 +342,16 @@
         "team": "CIN",
         "status": "",
         "call": "start",
-        "note": "Same smash-spot Carolina game as Chase Brown. Good start.",
+        "note": "Same smash-spot Carolina game as Chase Brown. No new red flags found this run. 10am PT lock.",
         "ifOut": ""
       },
       {
-        "slot": "TE",
-        "name": "Hunter Henry",
-        "team": "NE",
+        "slot": "WR",
+        "name": "Zay Flowers",
+        "team": "BAL",
         "status": "",
         "call": "start",
-        "note": "Still the shakiest start on the roster: Drake Maye (fibula) remains OUT for Monday night at Kansas City. Backup Tommy DeVito (ribs) was limited Thursday but is trending to play per coach Vrabel — not fully confirmed. Chiefs are ~10.5-point favorites. Still your best TE option.",
+        "note": "Cleared Friday — reconfirmed this run (thefantasyfootballers: cleared to play Week 15, no injury designation). Foot issue is resolved. 10am PT lock.",
         "ifOut": ""
       },
       {
@@ -369,25 +360,7 @@
         "team": "CLE",
         "status": "",
         "call": "start",
-        "note": "Role took a hit this run: Raheim Sanders, not Sampson, is confirmed as Cleveland's clear lead back again with Judkins out — Sanders out-snapped him 37-36 and out-carried him 24-10 with 2 TDs last week. Still your best flex option since nothing else is rostered, but treat him as touchdown-dependent, not a safe floor play.",
-        "ifOut": ""
-      },
-      {
-        "slot": "FLEX",
-        "name": "Pat Bryant",
-        "team": "DEN",
-        "status": "",
-        "call": "start",
-        "note": "No tag, fully healthy. Best implied team total on your bench/flex outside the Bengals game, Broncos favored at home. Default start.",
-        "ifOut": ""
-      },
-      {
-        "slot": "K",
-        "name": "Jason Sanders",
-        "team": "NYJ",
-        "status": "",
-        "call": "start",
-        "note": "Healthy. Road game at Arizona (dome, no weather variance), favored team — comfortable start.",
+        "note": "No change from this morning: Raheim Sanders, not Sampson, is confirmed as Cleveland's clear lead back again with Judkins out. Still your best flex option since nothing else is rostered — treat as touchdown-dependent, not a safe floor play. 10am PT lock.",
         "ifOut": ""
       },
       {
@@ -396,54 +369,45 @@
         "team": "JAX",
         "status": "",
         "call": "start",
-        "note": "Trevor Lawrence (concussion) is OUT and Quinn Ewers starts at QB for Jacksonville — that's a problem for the Jaguars' offense, not this defense, which still faces a Houston attack. A backup-QB game script could even mean more defensive opportunities. Solid start regardless.",
+        "note": "No change. Ewers at QB for Jacksonville is a problem for their offense, not this defense, which still faces Houston's attack — a backup-QB script could even mean more defensive opportunities. 10am PT lock.",
+        "ifOut": ""
+      },
+      {
+        "slot": "K",
+        "name": "Jason Sanders",
+        "team": "NYJ",
+        "status": "",
+        "call": "start",
+        "note": "Healthy, no news found this run. Favored team in a dome at Arizona (1:05pm PT lock), comfortable start.",
+        "ifOut": ""
+      },
+      {
+        "slot": "FLEX",
+        "name": "Pat Bryant",
+        "team": "DEN",
+        "status": "",
+        "call": "start",
+        "note": "Best implied team total on your bench/flex, Broncos favored at Las Vegas (1:25pm PT lock). One unconfirmed hamstring mention surfaced in this run's search (couldn't pin it to this week vs. an older report) — not enough to bench him, but worth a last glance at the inactive list before lock.",
+        "ifOut": ""
+      },
+      {
+        "slot": "TE",
+        "name": "Hunter Henry",
+        "team": "NE",
+        "status": "",
+        "call": "start",
+        "note": "Still the shakiest start on the roster, but still your only real TE option. Drake Maye (fibula) remains OUT. Backup Tommy DeVito (ribs) was limited again this week with no official designation found yet — not fully confirmed, but no better alternative. Monday 5:15pm PT lock at Kansas City.",
         "ifOut": ""
       }
     ],
     "yahoo": [
       {
-        "slot": "QB",
-        "name": "Matthew Stafford",
-        "team": "LAR",
+        "slot": "DEF",
+        "name": "49ers",
+        "team": "SF",
         "status": "",
         "call": "start",
-        "note": "Elbow remains a non-issue per McVay. High-total shootout vs a leaky Dallas D. Start if still rostered.",
-        "ifOut": ""
-      },
-      {
-        "slot": "RB",
-        "name": "Blake Corum",
-        "team": "LAR",
-        "status": "",
-        "call": "start",
-        "note": "UPGRADED from watch to start: recent reporting has Corum outsnapping Kyren Williams and handling the clear majority of Rams carries while Williams deals with turf toe (Rotoballer). Combined with a plus matchup vs Dallas, treat him as a confident start — verify his exact role in the Yahoo app, but the trend is strongly in his favor.",
-        "ifOut": "Unknown — need a current Yahoo screenshot."
-      },
-      {
-        "slot": "RB",
-        "name": "Quinshon Judkins",
-        "team": "CLE",
-        "status": "O",
-        "call": "sit",
-        "note": "Officially RULED OUT for a second straight week (concussion protocol) per News 5 Cleveland — confirmed, not just trending.",
-        "ifOut": "Raheim Sanders (CLE) is the confirmed lead back league-wide with Judkins out — from your own bench, start any healthy RB you have; can't name one without a fresh screenshot."
-      },
-      {
-        "slot": "WR",
-        "name": "George Pickens",
-        "team": "DAL",
-        "status": "",
-        "call": "start",
-        "note": "Off the bye, no fresh red flags, high-total game (~51.5) vs the Rams. Start if still rostered.",
-        "ifOut": "Unknown — need a current Yahoo screenshot."
-      },
-      {
-        "slot": "WR",
-        "name": "Garrett Wilson",
-        "team": "NYJ",
-        "status": "",
-        "call": "start",
-        "note": "RESOLVED this run: he played a normal Week 14 (5 catches, 46 yards vs Denver) and is healthy — the recurring 'season-ending injury' confusion traced entirely to a 2025 story, not 2026 (The Fantasy Footballers). Stop hedging; plus matchup vs a bottom-tier Arizona D. Start if still rostered.",
+        "note": "Already played and locked Thursday night at the Chargers — nothing actionable now either way.",
         "ifOut": "Unknown — need a current Yahoo screenshot."
       },
       {
@@ -452,8 +416,26 @@
         "team": "PHI",
         "status": "",
         "call": "start",
-        "note": "Correction from yesterday: this Eagles-Seahawks game was actually Saturday Dec 19 and is already final, not an upcoming Sunday lock. Seattle was a heavy favorite (~9.5-11.5 pts). Nothing actionable now — can't confirm his actual final score without a fresh Yahoo screenshot.",
+        "note": "Already played and final Saturday vs Seattle — nothing actionable now. Can't confirm his actual final score without a fresh Yahoo screenshot.",
         "ifOut": ""
+      },
+      {
+        "slot": "K",
+        "name": "Jason Myers",
+        "team": "SEA",
+        "status": "",
+        "call": "start",
+        "note": "Already played and final Saturday at Philadelphia — nothing actionable now.",
+        "ifOut": "Unknown — need a current Yahoo screenshot."
+      },
+      {
+        "slot": "RB",
+        "name": "Quinshon Judkins",
+        "team": "CLE",
+        "status": "O",
+        "call": "sit",
+        "note": "Officially RULED OUT for a 2nd straight week (concussion protocol) — confirmed, not just trending. Locks 10am PT @ NYG, but moot.",
+        "ifOut": "Raheim Sanders (CLE) is the confirmed lead back league-wide with Judkins out — from your own bench, start any healthy RB you have; can't name one without a fresh screenshot."
       },
       {
         "slot": "TE",
@@ -461,7 +443,43 @@
         "team": "NYG",
         "status": "",
         "call": "start",
-        "note": "No red flags. NYG is a short home favorite over Cleveland. Start if still rostered.",
+        "note": "No red flags found this run. NYG is a short home favorite over Cleveland. Locks 10am PT. Start if still rostered.",
+        "ifOut": "Unknown — need a current Yahoo screenshot."
+      },
+      {
+        "slot": "WR",
+        "name": "Garrett Wilson",
+        "team": "NYJ",
+        "status": "",
+        "call": "start",
+        "note": "RECONFIRMED this run: healthy, played a normal Week 14 (5 catches, 46 yards). The recurring 'season-ending injury' scare is a recycled 2025-season article (dated 2025-12-19) resurfacing in search — not a 2026 update. Plus matchup vs a bottom-tier Arizona D. Locks 1:05pm PT. Start if still rostered.",
+        "ifOut": "Unknown — need a current Yahoo screenshot."
+      },
+      {
+        "slot": "QB",
+        "name": "Matthew Stafford",
+        "team": "LAR",
+        "status": "",
+        "call": "start",
+        "note": "Elbow remains a non-issue. High-total shootout vs a leaky Dallas D. Locks 1:25pm PT. Start if still rostered.",
+        "ifOut": ""
+      },
+      {
+        "slot": "RB",
+        "name": "Blake Corum",
+        "team": "LAR",
+        "status": "",
+        "call": "start",
+        "note": "Role trend still strongly in his favor — FanDuel's own Week 15 preview has him projected and notes Dallas owns the league's 32nd-ranked run defense. Kyren Williams is questionable but trending to play per CBS Sports, so verify Corum's exact role in the Yahoo app before the 1:25pm PT lock — but treat him as a confident start.",
+        "ifOut": "Unknown — need a current Yahoo screenshot."
+      },
+      {
+        "slot": "WR",
+        "name": "George Pickens",
+        "team": "DAL",
+        "status": "",
+        "call": "start",
+        "note": "No fresh red flags found this run. High-total game (~51.5) as a road underdog. Locks 1:25pm PT. Start if still rostered.",
         "ifOut": "Unknown — need a current Yahoo screenshot."
       },
       {
@@ -472,24 +490,6 @@
         "call": "sit",
         "note": "Confirmed out for the season (fractured neck vertebra) — still applies.",
         "ifOut": "Any healthy bench WR from your actual current Yahoo roster."
-      },
-      {
-        "slot": "K",
-        "name": "Jason Myers",
-        "team": "SEA",
-        "status": "",
-        "call": "start",
-        "note": "Also already played Saturday vs Philadelphia (Seahawks were big road favorites) — already final, not an upcoming lock. Nothing actionable now.",
-        "ifOut": "Unknown — need a current Yahoo screenshot."
-      },
-      {
-        "slot": "DEF",
-        "name": "49ers",
-        "team": "SF",
-        "status": "",
-        "call": "start",
-        "note": "Already locked and played Thursday night at the Chargers before this run — nothing actionable now either way.",
-        "ifOut": "Unknown — need a current Yahoo screenshot."
       }
     ]
   },
@@ -645,7 +645,7 @@
           "spread": -6.5,
           "impliedTeam": 25.5
         },
-        "takeaway": "Best implied team total on your bench/flex outside the Bengals game (~25.5, DEN -6.5, 44.5 — SI/FanDuel). Comfortable start, no change."
+        "takeaway": "Best implied team total on your bench/flex outside the Bengals game (~25.5, DEN -6.5, 44.5 — SI/FanDuel). One unconfirmed hamstring mention surfaced in this run's search but couldn't be pinned to this week specifically — not enough to bench him; check the inactive list before the 1:25pm PT lock."
       },
       {
         "slot": "K",
@@ -713,7 +713,7 @@
         "pos": "RB",
         "opp": "DAL",
         "defRank": 2,
-        "defRankNote": "Dallas allows the 2nd-most fantasy points/game to RBs in the NFL — RotoBaller Week 15 start/sit",
+        "defRankNote": "Dallas owns the league's 32nd-ranked rushing defense (149.5 yds/gm allowed) — FanDuel Week 15 preview, reconfirms RotoBaller's 2nd-most-fantasy-points-to-RBs rank",
         "weather": {
           "impact": "none",
           "note": "Dome — SoFi Stadium"
@@ -723,7 +723,7 @@
           "spread": -4.0,
           "impliedTeam": 27.75
         },
-        "takeaway": "Upgraded this run: recent reporting has Corum outsnapping Kyren Williams and handling the clear majority of Rams carries while Williams deals with turf toe (Rotoballer). Combined with a plus matchup (27.75 implied LAR total), treat him as a confident start — verify his exact role in the Yahoo app."
+        "takeaway": "Role trend still strongly in his favor (outsnapping Kyren Williams per Rotoballer) against the NFL's 32nd-ranked run D (27.75 implied LAR total). Williams is questionable but trending to play per CBS Sports — verify Corum's exact role in the app, but treat him as a confident start."
       },
       {
         "slot": "RB",
@@ -882,10 +882,10 @@
     {
       "player": "Zay Flowers",
       "team": "BAL",
-      "headline": "Zay Flowers cleared to face Steelers, will have chance to make Ravens history",
-      "summary": "Flowers returned to a full practice Friday and has no injury designation for Sunday's game at Pittsburgh, resolving the foot issue that limited him earlier in the week.",
-      "source": "Yardbarker",
-      "url": "https://www.yardbarker.com/nfl/articles/zay_flowers_cleared_to_face_steelers_will_have_chance_to_make_ravens_history/s1_13132_44732866",
+      "headline": "Zay Flowers: Cleared to play Week 15",
+      "summary": "Flowers has no injury designation for Sunday's game at Pittsburgh after practicing fully Friday, resolving the foot issue that limited him earlier in the week.",
+      "source": "The Fantasy Footballers",
+      "url": "https://www.thefantasyfootballers.com/news/653884/zay-flowers-cleared-to-play-week-15/",
       "at": "2026-12-19T00:00:00-08:00"
     },
     {
@@ -910,7 +910,7 @@
       "player": "Hunter Henry",
       "team": "NE",
       "headline": "New England Patriots injury report: Tommy DeVito (Chiefs)",
-      "summary": "Backup QB Tommy DeVito was a limited practice participant Thursday with a rib/chest issue but is expected by both himself and coach Vrabel to start Monday night at Kansas City, with no official designation confirmed yet.",
+      "summary": "Backup QB Tommy DeVito was a limited practice participant with a rib/chest issue but is expected by himself and coach Vrabel to start Monday night at Kansas City, with no official designation confirmed yet.",
       "source": "Boston.com",
       "url": "https://www.boston.com/sports/new-england-patriots/2026/12/17/new-england-patriots-injury-report-nfl-football-tommy-devito-chiefs/",
       "at": "2026-12-17T00:00:00-08:00"
@@ -919,7 +919,7 @@
       "player": "Garrett Wilson",
       "team": "NYJ",
       "headline": "Garrett Wilson: Five catches in Week 14 loss",
-      "summary": "Wilson played a normal Week 14 workload against Denver, confirming he's healthy for the 2026 season and resolving the recurring injury confusion from past runs, which traced back to a 2025 story.",
+      "summary": "Wilson played a normal Week 14 workload against Denver, confirming he's healthy for the 2026 season; the recurring 'season-ending injury' scare that keeps resurfacing in searches is a recycled story from the 2025 season, not a 2026 update.",
       "source": "The Fantasy Footballers",
       "url": "https://www.thefantasyfootballers.com/news/653038/garrett-wilson-five-catches-in-week-14-loss/",
       "at": "2026-12-15T00:00:00-08:00"
@@ -932,6 +932,24 @@
       "source": "RotoBaller",
       "url": "https://www.rotoballer.com/player-news/blake-corum-continues-to-lead-the-backfield-for-rams/2020741",
       "at": "2026-12-19T00:00:00-08:00"
+    },
+    {
+      "player": "Kyren Williams",
+      "team": "LAR",
+      "headline": "Rams' Kyren Williams: Questionable, should play",
+      "summary": "Williams carries a questionable tag into Sunday's game against Dallas but is expected to play, which keeps some uncertainty around exactly how much Blake Corum's role eats into his workload.",
+      "source": "CBS Sports",
+      "url": "https://www.cbssports.com/fantasy/football/news/rams-kyren-williams-questionable-should-play",
+      "at": "2026-12-20T08:07:59-08:00"
+    },
+    {
+      "player": "Samaje Perine",
+      "team": "CIN",
+      "headline": "Samaje Perine: Questionable after missed practice",
+      "summary": "Perine, Chase Brown's primary backup in the Bengals backfield, is questionable for Sunday after missing a practice this week, though it doesn't change Brown's workhorse role.",
+      "source": "The Fantasy Footballers",
+      "url": "https://www.thefantasyfootballers.com/news/653878/samaje-perine-questionable-after-missed-practice/",
+      "at": "2026-12-20T08:07:59-08:00"
     }
   ],
   "waivers": {
@@ -1085,8 +1103,8 @@
     }
   ],
   "brief": {
-    "text": "GANGSTAS PARADISE (Sleeper) — Tuten and Zay Flowers both cleared Friday; Jaguars turn to backup QB Ewers vs Houston, doesn't touch your defense\nDo now: nothing roster-wise. One context update worth knowing: Raheim Sanders, not Dylan Sampson, is confirmed as Cleveland's clear lead back again this week — still start Sampson since nothing else is rostered, just expect a smaller role.\nLocks next 24h: everyone. Early Sunday games (Sanders/Sampson at NYG, Brown+Higgins vs CAR, Tuten vs HOU, Flowers at PIT, Sanders K at ARI) lock around 10am PT; Henry's Monday night game at KC locks ~5:15pm PT Monday.\nLineup: no changes from yesterday's pickup. Tuten (ankle/foot) and Flowers (foot) both cleared Friday with full practices — hedges dropped, no ifOut needed at either spot anymore. Chase Brown and Tee Higgins keep the week's best smash spot vs Carolina's league-worst run D. Hunter Henry stays the shakiest start: Drake Maye is OUT, backup Tommy DeVito (ribs) is trending to play per Vrabel but not fully confirmed — still your only real TE option. Jacksonville's Trevor Lawrence (concussion) is OUT and Quinn Ewers starts at QB for Jacksonville — a wrinkle that could help Tuten's workload and is a non-issue for your Jaguars D, which still targets Houston's offense.\n\nGAME OF THROWS (Yahoo) — still 98 days stale, but two running question marks got resolved: Garrett Wilson is healthy, Judkins is officially OUT\nDo now: send fresh Week 15 screenshots — 98 days running now, this roster is still a guess. Sit Judkins (concussion, officially ruled OUT for a 2nd straight week per News 5 Cleveland, not just trending). Garrett Wilson is resolved healthy — he played a normal Week 14 and the \"season-ending injury\" scare traced to a 2025 story, not 2026; stop hedging on him. Blake Corum also upgrades from watch to start: recent reports have him outsnapping Kyren Williams and handling the clear majority of Rams carries — verify in the app, but the trend is strongly in his favor.\nLocks next 24h: Stafford/Corum/Pickens (LAR-DAL), Judkins/Likely (CLE-NYG), Garrett Wilson (NYJ-ARI) all lock ~10am PT today. Correction from yesterday: Makai Lemon and Jason Myers' Seahawks-Eagles game was actually Saturday and is already final — that was wrongly flagged as an upcoming lock last run. The 49ers DEF already played Thursday.\nLineup: still can't be fully trusted without a current roster, but the Judkins-sit, Wilson-start, and Corum-upgrade calls above apply regardless of what's actually on your bench.\n\nFYI: Dylan Sampson (Sleeper FLEX) and Quinshon Judkins (presumed Yahoo RB) still share the Cleveland backfield, but Raheim Sanders — not either of them — is now confirmed as the clear lead back with Judkins out again. Jacksonville's QB change (Lawrence out, Ewers in) touches Tuten and your Jaguars DEF across both leagues without hurting either.\nData: Sleeper live · Yahoo screenshots from 2026-09-13 (98 days stale — please send new ones)",
-    "at": "2026-12-20T06:09:01-08:00",
-    "mode": "daily"
+    "text": "LOCKS IN UNDER 3 HOURS (10AM PT): SHEDEUR SANDERS, BHAYSHUL TUTEN, CHASE BROWN, TEE HIGGINS, ZAY FLOWERS, DYLAN SAMPSON, JAGUARS DEF (SLEEPER) — QUINSHON JUDKINS, ISAIAH LIKELY (YAHOO)\n\nGANGSTAS PARADISE (Sleeper) — Six starters and your DEF lock at 10am PT; nothing changed overnight, lineup is clean\nDo now: nothing — lineup is set, no new negative injury news since Friday's clearances.\nLocks next 24h: Shedeur Sanders, Tuten, Chase Brown, Higgins, Flowers, Sampson, and Jaguars DEF all lock 10am PT today. Jason Sanders locks 1:05pm PT. Pat Bryant locks 1:25pm PT. Hunter Henry is last, locking Monday 5:15pm PT at Kansas City.\nLineup, in kickoff order: Shedeur Sanders (QB, CLE @ NYG, 10am PT) start, no tag. Bhayshul Tuten (RB, JAX vs HOU, 10am PT) start, cleared Friday, Ewers at QB for JAX could mean more called runs. Chase Brown (RB, CIN vs CAR, 10am PT) start, smash spot vs the league's worst run D. Tee Higgins (WR, CIN vs CAR, 10am PT) start, same smash spot. Zay Flowers (WR, BAL @ PIT, 10am PT) start, cleared Friday, foot resolved. Dylan Sampson (RB/FLEX, CLE @ NYG, 10am PT) start — Raheim Sanders is still the confirmed lead back, so treat Sampson as touchdown-dependent, not a safe floor play. Jaguars DEF (vs HOU, 10am PT) start, Ewers game script could even help this D. Jason Sanders (K, NYJ @ ARI, 1:05pm PT) start, favored team in a dome. Pat Bryant (WR/FLEX, DEN @ LV, 1:25pm PT) start — best bench/flex implied total; one unconfirmed hamstring mention surfaced in this run's search but couldn't be pinned to this week, so start him but glance at inactives before lock. Hunter Henry (TE, NE @ KC, Mon 5:15pm PT) start, your only real option — Maye stays OUT, DeVito (ribs) still limited and unconfirmed.\n\nGAME OF THROWS (Yahoo) — Judkins sits, Likely locks early at 10am PT; still no fresh screenshots (98 days stale), rest of the roster is a guess\nDo now: sit Judkins (concussion, officially OUT for a 2nd straight week, confirmed not just trending). Send fresh Week 15 screenshots — 98 days running now.\nLocks next 24h: Judkins and Likely lock 10am PT (CLE@NYG). Garrett Wilson locks 1:05pm PT (NYJ@ARI). Stafford, Corum, and Pickens all lock 1:25pm PT (Rams-Cowboys). Lemon, Myers, and the 49ers DEF already played Thursday/Saturday — nothing actionable there now.\nLineup, in kickoff order: 49ers DEF (SF @ LAC) already final Thursday, nothing to do. Makai Lemon (WR/FLEX, PHI vs SEA) and Jason Myers (K, SEA @ PHI) already final Saturday, nothing to do. Quinshon Judkins (RB, CLE @ NYG, 10am PT) SIT, officially ruled out 2nd straight week — if you need a stream, Raheim Sanders is Cleveland's confirmed lead back, otherwise start your best healthy bench RB. Isaiah Likely (TE, NYG vs CLE, 10am PT) start, no red flags, short home favorite. Garrett Wilson (WR, NYJ @ ARI, 1:05pm PT) start — reconfirmed healthy (normal Week 14 workload); the recurring \"season-ending injury\" scare is a recycled 2025-season story resurfacing in searches, not real this year, stop hedging. Matthew Stafford (QB, LAR vs DAL, 1:25pm PT) start, high-total shootout, elbow a non-issue. Blake Corum (RB, LAR vs DAL, 1:25pm PT) start — still outsnapping Kyren Williams per recent reports against the league's 32nd-ranked run D; Williams himself is questionable but trending to play, so verify Corum's exact role in the app before lock. George Pickens (WR, DAL @ LAR, 1:25pm PT) start, no red flags, high-scoring game. Michael Wilson (WR/FLEX, ARI) OUT for the season (fractured neck vertebra), bench any healthy WR you have.\n\nFYI: Samaje Perine (Bengals backup RB, Chase Brown's handcuff) is questionable after a missed practice — doesn't change the Chase Brown start. Kyren Williams is questionable for the Rams but trending to play, which is exactly why Corum's role needs a final app-check before lock. Raheim Sanders, not Sampson or Judkins, remains the real lead back in Cleveland's backfield across both leagues.\nData: Sleeper live · Yahoo screenshots from 2026-09-13 (98 days stale — please send new ones)",
+    "at": "2026-12-20T08:07:59-08:00",
+    "mode": "sunday"
   }
 }
