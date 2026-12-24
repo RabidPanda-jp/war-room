@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-23T06:19:47-08:00",
+  "updatedAt": "2026-12-24T06:08:43-08:00",
   "week": 16,
   "yahoo": {
     "updatedAt": "2026-09-13",
     "week": 16,
     "opponent": "Serving Punt (per original season-preview screenshot; NOT reconfirmed live \u2014 schedules/opponents can change)",
     "oppManager": "Karn (per same stale screenshot)",
-    "record": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 101 days)",
-    "oppRecord": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 101 days)",
+    "record": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 102 days)",
+    "oppRecord": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 102 days)",
     "myProj": null,
     "oppProj": null,
     "myPts": null,
     "oppPts": null,
-    "winProb": "unverified \u2014 no new screenshots again this run, now 101 days stale (last batch 2026-09-13). Week 16: Makai Lemon's Eagles host Houston Thursday 12/24 8:15pm ET/5:15pm PT; Stafford/Corum's Rams play at Seattle Friday 12/25 8:15pm ET/5:15pm PT; Judkins' Browns play at Baltimore Sunday 12/27 1:00pm ET; Likely's Giants close the week at Detroit Monday 12/28 8:15pm ET. CORRECTION this run: Tank Bigsby was NOT done for the season \u2014 Eagles activated him off IR around Dec 12 and he played (2 carries, 5 yards) in Week 14's loss to the Colts; the prior 'needs core muscle surgery, done for the year' note in this file was stale and wrong. Judkins' concussion-protocol status for Week 16 is still unresolved \u2014 Browns HC Todd Monken said Dec 21 he expects Judkins back at Wednesday practice as a step toward clearing, but no confirmation he's actually cleared; re-check before locking. Michael Wilson remains out for the season (fractured neck vertebra). Please drop fresh screenshots in the War room Drive folder \u2014 this is now the 101st day in a row asking, and without them there's no way to confirm your actual current roster, let alone set a Week 16 lineup.",
+    "winProb": "unverified \u2014 no new screenshots again this run, now 102 days stale (last batch 2026-09-13). CORRECTION this run: the Ravens-Browns Week 16 line is nowhere near the blowout previously logged here \u2014 Baltimore is only -2.5 (total 41), not -10, so if Judkins clears protocol this is a playable game (~19.25 implied for Cleveland), not a throwaway one. Makai Lemon's Eagles host Houston TONIGHT, Thu 12/24 8:15pm ET/5:15pm PT, opening the whole Week 16 slate \u2014 Houston is now a ~7-point favorite (37.5 total), dropping Philly's implied total to ~15.25 (was ~14.9 last run, roughly flat). Stafford/Corum's Rams play at Seattle Friday 12/25 8:15pm ET/5:15pm PT as ~3.5-point underdogs (total 40.5, LAR implied ~18.5). Judkins' concussion-protocol status for Week 16 is STILL unresolved \u2014 Browns HC Todd Monken said Dec 21 he expects Judkins back at Wednesday practice as a step toward clearing, but no result from that practice has surfaced and no outlet confirms he's actually cleared; re-check before locking. Michael Wilson remains out for the season (fractured neck vertebra) \u2014 no new update found this run. Please drop fresh screenshots in the War room Drive folder \u2014 this is now the 102nd day in a row asking, and without them there's no way to confirm your actual current roster, let alone set a Week 16 lineup.",
     "starters": [
       {
         "slot": "QB",
         "name": "Matthew Stafford",
         "team": "LAR",
         "pos": "QB",
-        "game": "Fri 8:15p ET/5:15p PT @ SEA (SEA favored ~5, total ~41 \u2014 LAR implied ~18.0)",
+        "game": "Fri 8:15p ET/5:15p PT @ SEA (SEA favored ~3.5, total ~40.5 \u2014 LAR implied ~18.5)",
         "status": "",
         "proj": null,
         "pts": null
@@ -39,7 +39,7 @@
         "name": "Quinshon Judkins",
         "team": "CLE",
         "pos": "RB",
-        "game": "Sun 1:00p ET @ BAL \u2014 concussion protocol status for Week 16 unconfirmed; Monken said Dec 21 he expects Judkins back at Wed practice as a step toward clearing",
+        "game": "Sun 1:00p ET @ BAL \u2014 concussion protocol status for Week 16 STILL unconfirmed; Monken said Dec 21 he expects Judkins back at Wed practice as a step toward clearing, no confirmation yet he's actually cleared. CORRECTED line this run: BAL only -2.5 (total 41), not the -10 blowout previously logged \u2014 a genuinely playable spot if he's cleared.",
         "status": "Q",
         "proj": null,
         "pts": null
@@ -49,7 +49,7 @@
         "name": "George Pickens",
         "team": "DAL",
         "pos": "WR",
-        "game": "Sun night ET vs JAX (dome, AT&T Stadium) \u2014 JAX -3.5, total 53.5, DAL implied ~25.0",
+        "game": "Sun night ET vs JAX (dome, AT&T Stadium) \u2014 JAX -3.5, total 54, DAL implied ~25.25",
         "status": "",
         "proj": null,
         "pts": null
@@ -59,7 +59,7 @@
         "name": "Garrett Wilson",
         "team": "NYJ",
         "pos": "WR",
-        "game": "vs NE \u2014 couldn't confirm this game's date/line this run; treating as part of the Sunday slate, recheck kickoff in the Yahoo app",
+        "game": "vs NE \u2014 couldn't independently confirm this game's exact kickoff slot this run; NYJ favored ~2, total ~40.5, NYJ implied ~21.25. Verify kickoff in the Yahoo app.",
         "status": "",
         "proj": null,
         "pts": null
@@ -69,7 +69,7 @@
         "name": "Makai Lemon",
         "team": "PHI",
         "pos": "WR",
-        "game": "Thu 8:15p ET/5:15p PT vs HOU \u2014 opens the whole Week 16 slate. DOWNGRADE this run: HOU is now a sizable road favorite (-6.5 to -8.5, total ~37), dropping PHI's implied total to ~14.9 (was 20.5 last run)",
+        "game": "Thu 8:15p ET/5:15p PT vs HOU \u2014 opens the whole Week 16 slate TONIGHT. Houston is now a ~7-point favorite (total 37.5), Philly's implied total ~15.25.",
         "status": "",
         "proj": null,
         "pts": null
@@ -79,7 +79,7 @@
         "name": "Isaiah Likely",
         "team": "NYG",
         "pos": "TE",
-        "game": "Mon 8:15p ET/5:15p PT @ DET (dome, Ford Field) \u2014 closes the week, DET -6.5, total 49.5, NYG implied ~21.5",
+        "game": "Mon 8:15p ET/5:15p PT @ DET (dome, Ford Field) \u2014 closes the week, DET favored ~6.5, total 49.5, NYG implied ~21.5",
         "status": "",
         "proj": null,
         "pts": null
@@ -89,7 +89,7 @@
         "name": "Michael Wilson",
         "team": "ARI",
         "pos": "WR",
-        "game": "OUT FOR SEASON \u2014 fractured neck vertebra, IR since 11/10 \u2014 confirmed accurate for 2026",
+        "game": "OUT FOR SEASON \u2014 fractured neck vertebra, IR since 11/10 \u2014 confirmed accurate for 2026, no new update this run",
         "status": "IR",
         "proj": null,
         "pts": null
@@ -99,7 +99,7 @@
         "name": "Jason Myers",
         "team": "SEA",
         "pos": "K",
-        "game": "Fri 8:15p ET/5:15p PT vs LAR \u2014 same game as Stafford/Corum, SEA implied ~23.0",
+        "game": "Fri 8:15p ET/5:15p PT vs LAR \u2014 same game as Stafford/Corum, SEA implied ~22.0",
         "status": "",
         "proj": null,
         "pts": null
@@ -109,7 +109,7 @@
         "name": "49ers",
         "team": "SF",
         "pos": "DEF",
-        "game": "Sun ET @ KC \u2014 outdoor Arrowhead; no Vegas line found yet this run, exact kickoff time also unconfirmed",
+        "game": "Sun ET @ KC \u2014 outdoor Arrowhead; SF favored ~3, total 47, SF implied ~25.0; exact kickoff time still unconfirmed",
         "status": "",
         "proj": null,
         "pts": null
@@ -315,26 +315,26 @@
         "team": "LV",
         "status": "",
         "call": "start",
-        "note": "Confirmed full-time Raiders starter; matchup moves to 27.0 implied (LV -2.5, total 51.5) vs Tennessee. No new injury news found this run \u2014 locked in.",
+        "note": "LV vs TEN Sunday, 27.0 implied (LV -2.5, total 51.5) \u2014 best matchup on the roster at the position. No injury flags. Locked in.",
         "ifOut": ""
       },
       {
         "slot": "RB",
         "name": "Bhayshul Tuten",
         "team": "JAX",
-        "status": "",
-        "call": "start",
-        "note": "JAX @ DAL Sunday Night, 28.8 implied in a high-total dome game. Clean start \u2014 Jacksonville's backup (Chris Rodriguez Jr.) isn't a real threat to his role.",
-        "ifOut": ""
+        "status": "Q",
+        "call": "watch",
+        "note": "Sleeper flipped him to Questionable since yesterday's run with no clean reason surfaced \u2014 search results were contaminated with his unrelated 2025 finger-surgery saga. JAX @ DAL Sunday night (28.8 implied) is the environment worth keeping him for if he clears. Check Friday's official Jaguars report before locking.",
+        "ifOut": "Chris Rodriguez Jr. is the depth-chart #2, but his own role is muddled by an unconfirmed foot-injury note \u2014 verify he's actually active before plugging him in."
       },
       {
         "slot": "RB",
         "name": "Chase Brown",
         "team": "CIN",
         "status": "Q",
-        "call": "start",
-        "note": "CIN @ IND Saturday 4:30pm ET, 30.5 implied \u2014 best matchup on the roster. Search results this run were contaminated with cross-season noise and couldn't confirm a clean current practice report, so this Q tag may reflect a real new issue rather than a stale carryover. This game locks Saturday, earlier than the rest of your lineup \u2014 check the Bengals' official Thu/Fri injury report before then.",
-        "ifOut": "No bench RB rostered. If Brown sits: move Dylan Sampson from FLEX into this RB slot, and start Adonai Mitchell (or Jerry Jeudy) in the vacated FLEX spot."
+        "call": "watch",
+        "note": "Real injury, not a stale tag this time: NFL Media's Ian Rapoport reported Dec 22 that a left ankle sprain puts Brown's Saturday availability vs the Colts in \"real doubt.\" Bengals HC Zac Taylor pushed back, saying he expects Brown to play. Conflicting enough that this is a genuine watch, not a lock \u2014 and it's the week's best matchup (30.5 implied, CIN @ IND) if he's active. Game locks Saturday 1:30pm PT, earlier than the rest of your lineup. Check Friday's final Bengals injury report.",
+        "ifOut": "No bench RB rostered. If Brown sits: Samaje Perine is confirmed as Cincinnati's next man up (Taylor named him), move Dylan Sampson from FLEX into this RB slot, and start Adonai Mitchell (or Jerry Jeudy) in the vacated FLEX spot."
       },
       {
         "slot": "WR",
@@ -342,7 +342,7 @@
         "team": "BAL",
         "status": "",
         "call": "start",
-        "note": "BAL vs CLE, 21.5 implied on the better side of the line. One unconfirmed, undated report floated a practice absence \u2014 not verified for this week specifically. Start, but check Thursday's report.",
+        "note": "BAL vs CLE, 21.75 implied on the favored side. No fresh injury news found this run \u2014 no red flags. Start.",
         "ifOut": ""
       },
       {
@@ -351,7 +351,7 @@
         "team": "CIN",
         "status": "",
         "call": "start",
-        "note": "Same CIN @ IND smash spot as Brown \u2014 30.5 implied. Locked in.",
+        "note": "Same CIN @ IND smash spot as Brown \u2014 30.5 implied. No injury tag, no concerns. Locked in.",
         "ifOut": ""
       },
       {
@@ -360,7 +360,7 @@
         "team": "NE",
         "status": "",
         "call": "start",
-        "note": "NE @ NYJ, 18.75 implied \u2014 modest but no red flags found. Keep him in the lineup; last week's empty-slot mistake is behind you.",
+        "note": "NE @ NYJ, 19.25 implied (Jets only -2, total 40.5). No fresh news found this run, no red flags. Keep him in the lineup.",
         "ifOut": ""
       },
       {
@@ -369,7 +369,7 @@
         "team": "CLE",
         "status": "",
         "call": "start",
-        "note": "CLE @ BAL, weakest implied total on the roster (19.0) and still a genuine committee with Raheim Sanders \u2014 one recent game had Sanders out-snapping him 37-36 with 24 carries to Sampson's 10. Floor play, no better bench option.",
+        "note": "CLE @ BAL \u2014 the Vegas line corrected itself this run (Ravens now only -2.5, not -10), lifting Cleveland's implied total to 19.25 from last run's 19.0. Still a genuine committee with Raheim Sanders, and Judkins' concussion-protocol outcome (still unresolved) will reshape this backfield either way. Floor play, no better bench option.",
         "ifOut": ""
       },
       {
@@ -378,7 +378,7 @@
         "team": "DEN",
         "status": "",
         "call": "start",
-        "note": "DEN vs BUF Friday, 23.0 implied. Still the clear best bench alternative over Lemon/Jeudy/Mitchell.",
+        "note": "DEN vs BUF Friday (Christmas Day), 23.0 implied \u2014 unchanged from last run and still the clear best bench alternative over Lemon/Jeudy/Mitchell. Locks Friday 1:30pm PT, more than 24 hours out.",
         "ifOut": ""
       },
       {
@@ -387,7 +387,7 @@
         "team": "NYJ",
         "status": "",
         "call": "start",
-        "note": "NYJ vs NE, 21.75 implied \u2014 your best rostered kicker play.",
+        "note": "NYJ vs NE, 21.25 implied \u2014 still your best rostered kicker play.",
         "ifOut": ""
       },
       {
@@ -396,7 +396,7 @@
         "team": "JAX",
         "status": "",
         "call": "start",
-        "note": "Same JAX @ DAL dome game as Tuten; Dallas' own 25.25 implied total makes this middling, not a smash spot, but still the right start.",
+        "note": "Same JAX @ DAL dome game as Tuten; Dallas' own 25.25 implied total keeps this middling rather than a smash spot, but still the right start.",
         "ifOut": ""
       }
     ],
@@ -407,7 +407,7 @@
         "team": "LAR",
         "status": "",
         "call": "start",
-        "note": "LAR @ SEA Friday Christmas game, ~18.0 implied (SEA favored ~5, total ~41). Can't confirm you still roster him without a fresh screenshot.",
+        "note": "LAR @ SEA Friday Christmas game, ~18.5 implied (SEA favored ~3.5, total ~40.5). Can't confirm you still roster him without a fresh screenshot.",
         "ifOut": ""
       },
       {
@@ -425,7 +425,7 @@
         "team": "CLE",
         "status": "Q",
         "call": "watch",
-        "note": "Concussion-protocol status for Week 16 still unresolved. Browns HC Todd Monken said Dec 21 he expects Judkins back at Wednesday practice as a step toward clearing, but there's no confirmation he's actually cleared. CLE @ BAL is also a tough spot either way (15.75 implied). Re-verify in the Yahoo app Thu/Fri before locking.",
+        "note": "Concussion-protocol status for Week 16 still unresolved \u2014 Monken said Dec 21 he expects Judkins back at Wednesday practice as a step toward clearing, but there's no confirmation he actually practiced or cleared. CORRECTION this run: the Vegas line for CLE @ BAL is nowhere near as bad as previously logged \u2014 Baltimore is only -2.5 (total 41, CLE implied ~19.25), not the -10 blowout spread this file had been carrying. If he clears, this is a playable game, not a punt. Re-verify in the Yahoo app Thu/Fri before locking.",
         "ifOut": "Raheim Sanders is the real Cleveland backfield piece if Judkins sits. From your actual current Yahoo roster, start any healthy bench RB; can't name one without a fresh screenshot."
       },
       {
@@ -434,7 +434,7 @@
         "team": "DAL",
         "status": "",
         "call": "start",
-        "note": "DAL vs JAX Sunday night, 25.0 implied in a likely dome shootout. Good spot.",
+        "note": "DAL vs JAX Sunday night, 25.25 implied in a likely dome shootout (total 54). Good spot.",
         "ifOut": ""
       },
       {
@@ -443,7 +443,7 @@
         "team": "NYJ",
         "status": "",
         "call": "start",
-        "note": "vs NE \u2014 couldn't confirm this game's date or line this run. Treating it as part of the Sunday slate at roughly 21.75 implied; verify kickoff in the Yahoo app.",
+        "note": "vs NE \u2014 couldn't independently confirm this game's exact kickoff slot this run. Treating it as part of the Sunday slate at roughly 21.25 implied (NYJ favored ~2, total ~40.5); verify kickoff in the Yahoo app.",
         "ifOut": ""
       },
       {
@@ -452,7 +452,7 @@
         "team": "PHI",
         "status": "",
         "call": "start",
-        "note": "Opens Week 16 Thursday night vs Houston. Downgrade this run: Houston is now a sizable road favorite (-6.5 to -8.5) with a lower total (~37), dropping Philly's implied total to ~14.9, down from 20.5 last run. Still your best option at this slot, just temper expectations.",
+        "note": "Opens Week 16 TONIGHT, Thursday 5:15pm PT vs Houston \u2014 locks in about 11 hours. Houston is now a ~7-point favorite (total 37.5), dropping Philly's implied total to ~15.25. Still your best option at this slot if he's actually on your roster, just temper expectations.",
         "ifOut": ""
       },
       {
@@ -461,7 +461,7 @@
         "team": "NYG",
         "status": "",
         "call": "start",
-        "note": "Closes the week Monday night at Detroit, 21.5 implied. No red flags found.",
+        "note": "Closes the week Monday night at Detroit, 21.5 implied (DET favored ~6.5, total 49.5). No red flags found.",
         "ifOut": ""
       },
       {
@@ -470,7 +470,7 @@
         "team": "ARI",
         "status": "IR",
         "call": "sit",
-        "note": "Confirmed out for the season (fractured neck vertebra) \u2014 still applies.",
+        "note": "Confirmed out for the season (fractured neck vertebra) \u2014 still applies, no new update found this run.",
         "ifOut": "Any healthy bench WR from your actual current Yahoo roster."
       },
       {
@@ -479,7 +479,7 @@
         "team": "SEA",
         "status": "",
         "call": "start",
-        "note": "Same Friday Christmas game as Stafford/Corum, ~23.0 implied \u2014 the better side of a competitive game.",
+        "note": "Same Friday Christmas game as Stafford/Corum, ~22.0 implied \u2014 the better side of the line.",
         "ifOut": ""
       },
       {
@@ -488,7 +488,7 @@
         "team": "SF",
         "status": "",
         "call": "start",
-        "note": "Road trip to Arrowhead Sunday vs KC \u2014 no Vegas line found yet this run; outdoor late-December spot still worth a closer look nearer kickoff.",
+        "note": "Road trip to Arrowhead Sunday vs KC \u2014 found a line this run: SF favored ~3 (total 47), SF implied ~25.0. Reasonable start, not a smash spot.",
         "ifOut": ""
       }
     ]
@@ -502,7 +502,7 @@
         "pos": "QB",
         "opp": "TEN",
         "defRank": null,
-        "defRankNote": "No clean TEN-vs-QB 2026 rank found this run (search results mixed across seasons); one unconfirmed table lists TEN 28th allowing ~19 pts/gm to QBs \u2014 soft lean only.",
+        "defRankNote": "No clean, current TEN-vs-QB 2026 rank found this run \u2014 search results stayed mixed across seasons.",
         "weather": {
           "impact": "none",
           "note": "Dome \u2014 Allegiant Stadium"
@@ -512,7 +512,7 @@
           "spread": -2.5,
           "impliedTeam": 27.0
         },
-        "takeaway": "Confirmed full-time starter facing a soft-leaning matchup with a plus implied total (27.0). Locked in."
+        "takeaway": "Best implied total on the roster (27.0) with no injury flags. Locked in regardless of matchup-rank uncertainty."
       },
       {
         "slot": "RB",
@@ -521,7 +521,7 @@
         "pos": "RB",
         "opp": "DAL",
         "defRank": null,
-        "defRankNote": "No clean DAL-vs-RB 2026 rank found this run.",
+        "defRankNote": "No clean, current DAL-vs-RB 2026 rank found this run.",
         "weather": {
           "impact": "none",
           "note": "Dome \u2014 AT&T Stadium"
@@ -531,7 +531,7 @@
           "spread": -3.5,
           "impliedTeam": 28.8
         },
-        "takeaway": "Best implied total jump of the week (28.8) in a high-scoring dome game Sunday night. Clean start."
+        "takeaway": "Great environment (28.8 implied, high-total dome game) undercut by a fresh Questionable tag with no clear explanation found this run \u2014 verify Friday before locking."
       },
       {
         "slot": "RB",
@@ -540,17 +540,17 @@
         "pos": "RB",
         "opp": "IND",
         "defRank": null,
-        "defRankNote": "No clean IND-vs-RB 2026 rank found this run.",
+        "defRankNote": "No clean, current IND-vs-RB 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 Lucas Oil Stadium"
+          "note": "Dome \u2014 Lucas Oil Stadium (retractable roof, typically closed)"
         },
         "vegas": {
           "total": 53.5,
           "spread": -7.5,
           "impliedTeam": 30.5
         },
-        "takeaway": "Smash-spot environment (30.5 implied, best on roster), but his Q tag couldn't be freshly confirmed this run \u2014 recheck the Thu/Fri Bengals report before this Saturday 4:30pm ET lock."
+        "takeaway": "Best matchup on the roster (30.5 implied) but now carrying a real injury report (Rapoport: ankle, \"real doubt\") against a coach's pushback \u2014 genuine coin-flip, not a confirmed Q-tag non-issue. Recheck Friday."
       },
       {
         "slot": "WR",
@@ -559,17 +559,17 @@
         "pos": "WR",
         "opp": "CLE",
         "defRank": null,
-        "defRankNote": "No clean CLE-vs-WR 2026 rank found this run.",
+        "defRankNote": "No clean, current CLE-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, M&T Bank Stadium; no severe forecast confirmed"
+          "note": "Outdoor, M&T Bank Stadium; no severe forecast confirmed for Dec 27"
         },
         "vegas": {
-          "total": 40.5,
+          "total": 41.0,
           "spread": -2.5,
-          "impliedTeam": 21.5
+          "impliedTeam": 21.75
         },
-        "takeaway": "Best side of the line (21.5 implied); one unconfirmed practice-absence report floated \u2014 monitor Thursday, not yet a real flag."
+        "takeaway": "Favored side of a tightening line (21.75 implied, up slightly from 21.5 last run). No red flags \u2014 start with confidence."
       },
       {
         "slot": "WR",
@@ -588,7 +588,7 @@
           "spread": -7.5,
           "impliedTeam": 30.5
         },
-        "takeaway": "Same smash-spot game as Brown \u2014 30.5 implied. Locked in."
+        "takeaway": "Same smash-spot game as Brown \u2014 30.5 implied, and Higgins carries no injury tag of his own. Locked in."
       },
       {
         "slot": "TE",
@@ -597,55 +597,55 @@
         "pos": "TE",
         "opp": "NYJ",
         "defRank": null,
-        "defRankNote": "No clean NYJ-vs-TE 2026 rank found this run.",
+        "defRankNote": "No clean, current NYJ-vs-TE 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, MetLife Stadium; no forecast found this far out"
+          "note": "Outdoor, MetLife Stadium; no confirmed forecast found for game day"
         },
         "vegas": {
           "total": 40.5,
-          "spread": -3.0,
-          "impliedTeam": 18.75
+          "spread": -2.0,
+          "impliedTeam": 19.25
         },
-        "takeaway": "Modest 18.75 implied, no red flags found \u2014 just keep him in the lineup."
+        "takeaway": "Modest 19.25 implied (line tightened slightly from 18.75), no red flags found \u2014 keep him in the lineup."
       },
       {
-        "slot": "FLEX",
+        "slot": "RB",
         "name": "Dylan Sampson",
         "team": "CLE",
         "pos": "RB",
         "opp": "BAL",
         "defRank": null,
-        "defRankNote": "No clean BAL-vs-RB 2026 rank found this run.",
+        "defRankNote": "No clean, current BAL-vs-RB 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, M&T Bank Stadium; no forecast found this far out"
+          "note": "Outdoor, M&T Bank Stadium; no confirmed forecast found for game day"
         },
         "vegas": {
-          "total": 40.5,
+          "total": 41.0,
           "spread": -2.5,
-          "impliedTeam": 19.0
+          "impliedTeam": 19.25
         },
-        "takeaway": "Toughest spot on the roster (19.0 implied) and a real ongoing committee with Raheim Sanders (one game: Sanders 37 snaps/24 carries to Sampson's 36 snaps/10 carries) \u2014 floor play, no better bench option."
+        "takeaway": "Line correction this run: Baltimore is only -2.5, not the -10 blowout spread previously logged, lifting Cleveland's implied total to 19.25. Still a real committee with Raheim Sanders and tangled up with Judkins' unresolved concussion-protocol status \u2014 floor play, no better bench option."
       },
       {
-        "slot": "FLEX",
+        "slot": "WR",
         "name": "Pat Bryant",
         "team": "DEN",
         "pos": "WR",
         "opp": "BUF",
         "defRank": null,
-        "defRankNote": "No clean BUF-vs-WR 2026 rank found this run.",
+        "defRankNote": "No clean, current BUF-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, Empower Field; only unconfirmed regional (not stadium-specific) cold chatter found \u2014 no real flag"
+          "note": "Outdoor, Empower Field; no confirmed severe forecast found for Christmas Day"
         },
         "vegas": {
           "total": 49.5,
           "spread": -3.5,
           "impliedTeam": 23.0
         },
-        "takeaway": "Solid 23.0 implied \u2014 still clearly the best bench option over Lemon/Jeudy/Mitchell."
+        "takeaway": "Solid 23.0 implied, unchanged from last run \u2014 still clearly the best bench option over Lemon/Jeudy/Mitchell."
       },
       {
         "slot": "K",
@@ -657,14 +657,14 @@
         "defRankNote": "No reliable K-specific defense data.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, MetLife Stadium; no forecast found this far out"
+          "note": "Outdoor, MetLife Stadium; no confirmed forecast found for game day"
         },
         "vegas": {
           "total": 40.5,
-          "spread": -3.0,
-          "impliedTeam": 21.75
+          "spread": -2.0,
+          "impliedTeam": 21.25
         },
-        "takeaway": "21.75 implied \u2014 your best rostered kicker play."
+        "takeaway": "21.25 implied \u2014 still your best rostered kicker play."
       },
       {
         "slot": "DEF",
@@ -683,7 +683,7 @@
           "spread": -3.5,
           "impliedTeam": 25.25
         },
-        "takeaway": "Same high-total dome game as Tuten \u2014 Dallas' own 25.25 implied makes this a middling DST matchup, not a smash spot."
+        "takeaway": "Same high-total dome game as Tuten \u2014 Dallas' own 25.25 implied keeps this a middling DST matchup, not a smash spot."
       }
     ],
     "yahoo": [
@@ -694,17 +694,17 @@
         "pos": "QB",
         "opp": "SEA",
         "defRank": null,
-        "defRankNote": "No clean SEA-vs-QB 2026 rank found this run.",
+        "defRankNote": "No clean, current SEA-vs-QB 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, Lumen Field; no forecast confirmed >3 days out"
+          "note": "Outdoor, Lumen Field; no confirmed forecast found for game day"
         },
         "vegas": {
-          "total": 41.0,
-          "spread": -5.0,
-          "impliedTeam": 18.0
+          "total": 40.5,
+          "spread": -3.5,
+          "impliedTeam": 18.5
         },
-        "takeaway": "Friday Christmas road game as a ~5-pt underdog, 18.0 implied. Can't confirm he's still your QB without a fresh screenshot."
+        "takeaway": "Friday Christmas road game as a ~3.5-pt underdog, 18.5 implied. Can't confirm he's still your QB without a fresh screenshot."
       },
       {
         "slot": "RB",
@@ -713,15 +713,15 @@
         "pos": "RB",
         "opp": "SEA",
         "defRank": null,
-        "defRankNote": "No clean SEA-vs-RB 2026 rank found this run.",
+        "defRankNote": "No clean, current SEA-vs-RB 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, Lumen Field; no forecast confirmed >3 days out"
+          "note": "Outdoor, Lumen Field; no confirmed forecast found for game day"
         },
         "vegas": {
-          "total": 41.0,
-          "spread": -5.0,
-          "impliedTeam": 18.0
+          "total": 40.5,
+          "spread": -3.5,
+          "impliedTeam": 18.5
         },
         "takeaway": "Same Friday game as Stafford. Role unclear \u2014 couldn't confirm this run whether Corum or Kyren Williams leads this backfield."
       },
@@ -732,17 +732,17 @@
         "pos": "RB",
         "opp": "BAL",
         "defRank": null,
-        "defRankNote": "No clean BAL-vs-RB 2026 rank found this run.",
+        "defRankNote": "No clean, current BAL-vs-RB 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, M&T Bank Stadium; no forecast found this far out"
+          "note": "Outdoor, M&T Bank Stadium; no confirmed forecast found for game day"
         },
         "vegas": {
-          "total": 41.5,
-          "spread": -10.0,
-          "impliedTeam": 15.75
+          "total": 41.0,
+          "spread": -2.5,
+          "impliedTeam": 19.25
         },
-        "takeaway": "Tough road spot either way (15.75 implied); concussion-protocol status for Week 16 still unresolved as of Dec 21. Re-check before locking."
+        "takeaway": "Line correction this run: this is only a -2.5 game (total 41), not the -10 blowout previously logged \u2014 genuinely playable if he clears protocol. Concussion-protocol status still unresolved as of Dec 21; re-check before locking."
       },
       {
         "slot": "WR",
@@ -751,7 +751,7 @@
         "pos": "WR",
         "opp": "JAX",
         "defRank": null,
-        "defRankNote": "No clean JAX-vs-WR 2026 rank found this run.",
+        "defRankNote": "No clean, current JAX-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
           "note": "Dome \u2014 AT&T Stadium"
@@ -759,9 +759,9 @@
         "vegas": {
           "total": 54.0,
           "spread": -3.5,
-          "impliedTeam": 25.0
+          "impliedTeam": 25.25
         },
-        "takeaway": "Good spot, 25.0 implied, in a likely shootout-leaning dome game Sunday night."
+        "takeaway": "Good spot, 25.25 implied, in a likely shootout-leaning dome game Sunday night."
       },
       {
         "slot": "WR",
@@ -770,36 +770,36 @@
         "pos": "WR",
         "opp": "NE",
         "defRank": null,
-        "defRankNote": "No clean NE-vs-WR 2026 rank found this run.",
+        "defRankNote": "No clean, current NE-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, MetLife Stadium; no forecast found, game date itself unconfirmed this run"
+          "note": "Outdoor, MetLife Stadium; no confirmed forecast found, exact kickoff slot also unconfirmed this run"
         },
         "vegas": {
           "total": 40.5,
-          "spread": -3.0,
-          "impliedTeam": 21.75
+          "spread": -2.0,
+          "impliedTeam": 21.25
         },
-        "takeaway": "Clear WR1 role in New York if still on this roster, ~21.75 implied \u2014 but couldn't independently reconfirm this game's date/line this run."
+        "takeaway": "Clear WR1 role in New York if still on this roster, ~21.25 implied \u2014 but couldn't independently reconfirm this game's kickoff slot this run."
       },
       {
-        "slot": "W/R/T",
+        "slot": "WR",
         "name": "Makai Lemon",
         "team": "PHI",
         "pos": "WR",
         "opp": "HOU",
         "defRank": null,
-        "defRankNote": "No clean HOU-vs-WR 2026 rank found this run.",
+        "defRankNote": "No clean, current HOU-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, Lincoln Financial Field; no confirmed forecast for 12/24, only unconfirmed general storm chatter"
+          "note": "Outdoor, Lincoln Financial Field; no confirmed severe forecast for tonight"
         },
         "vegas": {
-          "total": 37.25,
-          "spread": -7.5,
-          "impliedTeam": 14.9
+          "total": 37.5,
+          "spread": -7.0,
+          "impliedTeam": 15.25
         },
-        "takeaway": "Downgrade this run: Houston is now a sizable road favorite with a lower total, dropping Philly's implied total to 14.9 (was 20.5 last run). Opens the whole Week 16 slate Thursday night."
+        "takeaway": "Opens the whole Week 16 slate tonight, locking in about 11 hours. Houston is now a bigger favorite than last run's snapshot (~7 points, total 37.5), implied total ~15.25 \u2014 temper expectations if he's actually in your Yahoo lineup."
       },
       {
         "slot": "TE",
@@ -808,7 +808,7 @@
         "pos": "TE",
         "opp": "DET",
         "defRank": null,
-        "defRankNote": "No clean DET-vs-TE 2026 rank found this run.",
+        "defRankNote": "No clean, current DET-vs-TE 2026 rank found this run.",
         "weather": {
           "impact": "none",
           "note": "Dome \u2014 Ford Field"
@@ -821,7 +821,7 @@
         "takeaway": "Closes the week Monday night at Detroit; 21.5 implied, no red flags found."
       },
       {
-        "slot": "W/R/T",
+        "slot": "WR",
         "name": "Michael Wilson",
         "team": "ARI",
         "pos": "WR",
@@ -849,14 +849,14 @@
         "defRankNote": "No reliable K-specific defense data.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, Lumen Field; no forecast confirmed >3 days out"
+          "note": "Outdoor, Lumen Field; no confirmed forecast found for game day"
         },
         "vegas": {
-          "total": 41.0,
-          "spread": -5.0,
-          "impliedTeam": 23.0
+          "total": 40.5,
+          "spread": -3.5,
+          "impliedTeam": 22.0
         },
-        "takeaway": "Same Friday Christmas game as Stafford/Corum, the favored side \u2014 23.0 implied."
+        "takeaway": "Same Friday Christmas game as Stafford/Corum, the favored side \u2014 22.0 implied."
       },
       {
         "slot": "DEF",
@@ -867,33 +867,33 @@
         "defRank": null,
         "defRankNote": "N/A for DEF \u2014 relevant factor is Kansas City's offense, not a position rank.",
         "weather": {
-          "impact": "minor",
-          "note": "Outdoor, Arrowhead Stadium \u2014 late-December road trip; no confirmed forecast found this far out, Arrowhead has trended cold/windy in prior Decembers. Low-confidence, mild flag only."
+          "impact": "none",
+          "note": "Outdoor, Arrowhead Stadium \u2014 late-December road trip; no confirmed forecast found for game day"
         },
         "vegas": {
-          "total": null,
-          "spread": null,
-          "impliedTeam": null
+          "total": 47.0,
+          "spread": -3.0,
+          "impliedTeam": 25.0
         },
-        "takeaway": "Road trip to Arrowhead Sunday; no Vegas line found yet this run, and the outdoor late-December spot is worth a closer look nearer kickoff."
+        "takeaway": "Road trip to Arrowhead Sunday; found a line this run (SF favored ~3, total 47, SF implied 25.0) \u2014 reasonable start, not a smash spot."
       }
     ]
   },
   "news": [
     {
-      "player": "Tank Bigsby",
-      "team": "PHI",
-      "headline": "Eagles activate RB Tank Bigsby off injured reserve",
-      "summary": "Philadelphia activated Tank Bigsby off IR around Dec. 12 after a core-muscle injury, and he played two carries for five yards in the Eagles' Week 14 loss to the Colts \u2014 correcting this file's prior, stale 'done for the season' note.",
-      "source": "NBC Sports Philadelphia",
-      "url": "https://www.nbcsportsphiladelphia.com/nfl/philadelphia-eagles/eagles-activate-rb-tank-bigsby-off-ir-among-other-moves/773572/",
-      "at": "2026-12-12T00:00:00-08:00"
+      "player": "Chase Brown",
+      "team": "CIN",
+      "headline": "Chase Brown could miss Saturday's game due to injury, per report",
+      "summary": "A left ankle sprain has put Chase Brown's availability for Saturday's Week 16 game against the Colts in real doubt according to NFL Media's Ian Rapoport, though Bengals HC Zac Taylor pushed back and said he expects Brown to play.",
+      "source": "FOX19 Cincinnati",
+      "url": "https://www.fox19.com/2026/12/22/chase-brown-could-miss-saturdays-game-due-injury-per-report/",
+      "at": "2026-12-22T00:00:00-08:00"
     },
     {
       "player": "Quinshon Judkins",
       "team": "CLE",
       "headline": "Browns' Todd Monken gives positive Quinshon Judkins injury update after missing Giants game",
-      "summary": "Browns head coach Todd Monken said Dec. 21 he expects Judkins back at Wednesday practice, a step toward clearing the concussion protocol before Week 16 at Baltimore, though there's no confirmation yet that he has actually cleared.",
+      "summary": "Browns head coach Todd Monken said Dec. 21 he expects Judkins back at Wednesday practice, a step toward clearing the concussion protocol before Week 16 at Baltimore, though there's still no confirmation he has actually cleared.",
       "source": "ClutchPoints",
       "url": "https://clutchpoints.com/nfl/cleveland-browns/browns-todd-monken-gives-positive-quinshon-judkins-injury-update-after-missing-giants-game",
       "at": "2026-12-21T00:00:00-08:00"
@@ -1060,8 +1060,8 @@
     }
   ],
   "brief": {
-    "text": "GANGSTAS PARADISE (Sleeper) \u2014 Mathematically eliminated, but your best matchups of the season are sitting right in front of you\nDo now: nothing urgent \u2014 lineup is already set right. Chase Brown (RB, CIN) is the one to watch: he's your best matchup this week (30.5 implied vs IND) but his Questionable tag couldn't be freshly confirmed this run thanks to noisy search results, and his game locks Saturday 1:30pm PT, earlier than the rest of your roster. Check the Bengals' Thursday/Friday injury report. You have zero bench RB behind him \u2014 if he sits, move Dylan Sampson into his RB slot and start Adonai Mitchell or Jerry Jeudy in the vacated FLEX spot.\nLocks next 24h: none \u2014 nothing kicks before Thursday 5:15pm PT (Makai Lemon, Yahoo side, not Sleeper).\nLineup: no changes from the working lineup. Chase Brown and Tee Higgins both get the week's best matchup (30.5 implied, CIN @ IND Saturday); Bhayshul Tuten and the Jaguars DEF aren't far behind at a combined ~28.8/25.25 implied (JAX @ DAL Sunday Night). Mendoza improves to 27.0 implied vs Tennessee. Dylan Sampson remains the weak link (19.0 implied, genuine committee with Raheim Sanders) but has no better bench alternative.\nWaivers / trades: see the Waivers tab \u2014 Samaje Perine (Brown's handcuff) is the one real add this week at $5 FAAB; trade deadline passed Week 12, nothing to propose.\n\nGAME OF THROWS (Yahoo) \u2014 still completely dark; screenshots now 101 days stale, and one of the roster notes you were trusting was wrong\nDo now: send fresh screenshots \u2014 101 days running now. Also, a correction: Tank Bigsby was NOT done for the season as this file previously said \u2014 Philadelphia activated him off IR around Dec 12 and he's already played a game. If you still roster him, that's a live bench spot, not a dead one.\nLocks next 24h: unknown without a screenshot, but Makai Lemon (PHI) opens Week 16 Thursday 5:15pm PT vs Houston \u2014 and that matchup just got tougher (Houston's now a 6.5-8.5 point road favorite, Philly's implied total down to ~14.9 from 20.5 last run).\nLineup: working off the same Sept 13 roster snapshot. Stafford and Corum (LAR) play Friday 5:15pm PT at Seattle as ~5-point underdogs (18.0 implied); Corum's actual role behind Kyren Williams is still unconfirmed. Judkins (CLE) remains stuck in concussion-protocol limbo \u2014 Browns HC Todd Monken said Dec 21 he expects Judkins back at Wednesday practice as a step toward clearing, but nothing's confirmed yet, and Sunday's game at Baltimore is a tough spot either way (15.75 implied). Pickens (DAL) gets a good spot Sunday night (25.0 implied vs Jacksonville). Isaiah Likely (NYG) closes Monday night at Detroit (21.5 implied). Michael Wilson remains out for the season.\nWaivers / trades: no visibility (private league, no login) \u2014 check the Yahoo app directly; no trade.txt in the Drive folder this run.\n\nFYI: shared exposure across both rosters \u2014 your Sleeper FLEX (Dylan Sampson) and Yahoo RB (Quinshon Judkins) are the same Cleveland backfield, so Judkins' concussion-protocol outcome and the Sanders/Sampson committee are tied together. Four total Jaguars across both benches too (Tuten, Jaguars DEF, Strange on Sleeper; Parker Washington on Yahoo).\nData: Sleeper live \u00b7 Yahoo screenshots from 2026-09-13 (101 days stale \u2014 please send new ones)",
-    "at": "2026-12-23T06:19:47-08:00",
+    "text": "GANGSTAS PARADISE (Sleeper) \u2014 Chase Brown's Q tag is real this time, and Tuten just caught one too\nDo now: Chase Brown (RB, CIN) has a genuine injury, not a stale tag \u2014 Ian Rapoport reported Dec 22 that a left ankle sprain puts his Saturday vs the Colts in \"real doubt,\" but HC Zac Taylor pushed back and expects him to play. Bhayshul Tuten (RB, JAX) also flipped to Questionable on Sleeper's live feed since yesterday with no clean reason found \u2014 search results were contaminated with his unrelated 2025 finger-surgery saga. Both games lock before the rest of your lineup (Brown Saturday 1:30pm PT, Tuten Sunday). Check Friday's official injury reports on both before setting your final lineup.\nLocks next 24h: none \u2014 earliest Sleeper kickoff is Pat Bryant Friday 1:30pm PT (Christmas Day), just outside the 24-hour window.\nLineup: no changes made preemptively \u2014 both Brown and Tuten stay in as starters pending Friday's reports. If Brown sits: Samaje Perine is confirmed as Cincinnati's next man up, so move Dylan Sampson from FLEX into the RB slot and start Adonai Mitchell or Jerry Jeudy in the vacated FLEX. If Tuten sits: Chris Rodriguez Jr. is the depth-chart backup but his own status is muddled \u2014 verify he's active first. The Vegas line on Sampson's CLE @ BAL game corrected itself this run (Ravens now only -2.5, not the -10 blowout previously logged), lifting his implied total to 19.25 \u2014 still the weakest spot on the roster but not as grim as before.\n\nGAME OF THROWS (Yahoo) \u2014 Makai Lemon kicks off Week 16 tonight, and the Browns-Ravens line just flipped\nDo now: Send fresh screenshots \u2014 102 days running now, and there's still no way to confirm your actual current Week 16 roster. Correction this run: the Ravens-Browns line this file had been carrying was wrong \u2014 Baltimore is only -2.5 (total 41), not a -10 blowout, so if Judkins clears his concussion protocol, Sunday's game is genuinely playable (~19.25 implied), not a game to write off.\nLocks next 24h: Makai Lemon (PHI) opens the whole Week 16 slate TONIGHT, Thursday 5:15pm PT vs Houston \u2014 locking in about 11 hours. Houston is now a bigger favorite than last run's line (~7 points, total 37.5), dropping Philly's implied total to ~15.25 \u2014 if he's still on your roster, temper expectations.\nLineup: working off the same Sept 13 snapshot. Stafford and Corum (LAR) play Friday 5:15pm PT at Seattle as ~3.5-point underdogs (18.5 implied); Corum's actual role behind Kyren Williams is still unconfirmed. Judkins (CLE) remains stuck in concussion-protocol limbo \u2014 Monken said Dec 21 he expects him back at Wednesday practice as a step toward clearing, but nothing's confirmed yet; re-verify before locking. Pickens (DAL) gets a good spot Sunday night (25.25 implied vs Jacksonville). Isaiah Likely (NYG) closes Monday night at Detroit (21.5 implied). Michael Wilson remains out for the season; 49ers DEF gets a road trip to Arrowhead (found a line this run: SF favored ~3, 25.0 implied).\n\nFYI: shared exposure across both rosters \u2014 Makai Lemon is rostered on both teams (Sleeper bench, Yahoo start), same Thursday-night Eagles-Texans game tonight. The Cleveland backfield ties your Yahoo RB (Judkins) to your Sleeper FLEX (Sampson); four total Browns sit across both rosters (Judkins, Sampson, Jeudy, Shedeur Sanders), plus four Jaguars (Tuten, JAX DEF, Strange on Sleeper; Parker Washington on Yahoo).\nData: Sleeper live \u00b7 Yahoo screenshots from 2026-09-13 (102 days stale \u2014 please send new ones)",
+    "at": "2026-12-24T06:08:43-08:00",
     "mode": "daily"
   }
 }
