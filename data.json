@@ -1,25 +1,25 @@
 {
-  "updatedAt": "2026-12-24T06:08:43-08:00",
+  "updatedAt": "2026-12-25T06:04:31-08:00",
   "week": 16,
   "yahoo": {
     "updatedAt": "2026-09-13",
     "week": 16,
-    "opponent": "Serving Punt (per original season-preview screenshot; NOT reconfirmed live \u2014 schedules/opponents can change)",
+    "opponent": "Serving Punt (per original season-preview screenshot; NOT reconfirmed live — schedules/opponents can change)",
     "oppManager": "Karn (per same stale screenshot)",
-    "record": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 102 days)",
-    "oppRecord": "unknown \u2014 Yahoo screenshots stale since 2026-09-13 (now 102 days)",
+    "record": "unknown — Yahoo screenshots stale since 2026-09-13 (now 102 days)",
+    "oppRecord": "unknown — Yahoo screenshots stale since 2026-09-13 (now 102 days)",
     "myProj": null,
     "oppProj": null,
     "myPts": null,
     "oppPts": null,
-    "winProb": "unverified \u2014 no new screenshots again this run, now 102 days stale (last batch 2026-09-13). CORRECTION this run: the Ravens-Browns Week 16 line is nowhere near the blowout previously logged here \u2014 Baltimore is only -2.5 (total 41), not -10, so if Judkins clears protocol this is a playable game (~19.25 implied for Cleveland), not a throwaway one. Makai Lemon's Eagles host Houston TONIGHT, Thu 12/24 8:15pm ET/5:15pm PT, opening the whole Week 16 slate \u2014 Houston is now a ~7-point favorite (37.5 total), dropping Philly's implied total to ~15.25 (was ~14.9 last run, roughly flat). Stafford/Corum's Rams play at Seattle Friday 12/25 8:15pm ET/5:15pm PT as ~3.5-point underdogs (total 40.5, LAR implied ~18.5). Judkins' concussion-protocol status for Week 16 is STILL unresolved \u2014 Browns HC Todd Monken said Dec 21 he expects Judkins back at Wednesday practice as a step toward clearing, but no result from that practice has surfaced and no outlet confirms he's actually cleared; re-check before locking. Michael Wilson remains out for the season (fractured neck vertebra) \u2014 no new update found this run. Please drop fresh screenshots in the War room Drive folder \u2014 this is now the 102nd day in a row asking, and without them there's no way to confirm your actual current roster, let alone set a Week 16 lineup.",
+    "winProb": "unverified — no new screenshots again this run, now 103 days stale (last batch 2026-09-13). CORRECTIONS this run: the Rams-Seahawks game is confirmed TODAY, Friday 12/25, 5:15pm PT/8:15pm ET at Lumen Field (not an ambiguous Thu/Fri — it's Christmas Day) — Seattle has moved from -3.5 to as much as -4.5 across books, total holds at 40.5, so LAR's implied total ticks down slightly to ~18.25. Makai Lemon's Eagles-Texans Thursday night game has already been played — Sleeper's live scoring feed (same real-world game) shows Lemon already posted 7.4 PPR fantasy points, so that result is locked in, not a pending decision, if he's still on your roster. Quinshon Judkins' concussion-protocol status for Week 16 remains unresolved — Browns HC Todd Monken said this week he \"hasn't cleared yet\"; the Ravens-Browns line is unchanged (BAL -2.5, total 41, CLE implied ~19.25). Michael Wilson remains out for the season (fractured neck vertebra) — no new update. Please drop fresh screenshots in the War room Drive folder — this is now the 103rd day in a row asking, and without them there's no way to confirm your actual current roster, let alone set a Week 16 lineup.",
     "starters": [
       {
         "slot": "QB",
         "name": "Matthew Stafford",
         "team": "LAR",
         "pos": "QB",
-        "game": "Fri 8:15p ET/5:15p PT @ SEA (SEA favored ~3.5, total ~40.5 \u2014 LAR implied ~18.5)",
+        "game": "Fri 8:15p ET/5:15p PT @ SEA TODAY — SEA now favored by as much as -4.5 (was -3.5), total holds 40.5 — LAR implied ~18.25",
         "status": "",
         "proj": null,
         "pts": null
@@ -29,7 +29,7 @@
         "name": "Blake Corum",
         "team": "LAR",
         "pos": "RB",
-        "game": "Fri 8:15p ET/5:15p PT @ SEA \u2014 role unclear, couldn't confirm this run whether Corum or Kyren Williams leads the Rams backfield",
+        "game": "Fri 8:15p ET/5:15p PT @ SEA TODAY — role unclear, couldn't confirm this run whether Corum or Kyren Williams leads the Rams backfield",
         "status": "",
         "proj": null,
         "pts": null
@@ -39,7 +39,7 @@
         "name": "Quinshon Judkins",
         "team": "CLE",
         "pos": "RB",
-        "game": "Sun 1:00p ET @ BAL \u2014 concussion protocol status for Week 16 STILL unconfirmed; Monken said Dec 21 he expects Judkins back at Wed practice as a step toward clearing, no confirmation yet he's actually cleared. CORRECTED line this run: BAL only -2.5 (total 41), not the -10 blowout previously logged \u2014 a genuinely playable spot if he's cleared.",
+        "game": "Sun 1:00p ET @ BAL — concussion protocol STILL unresolved; Monken said this week he \"hasn't cleared yet.\" Line unchanged: BAL -2.5, total 41, CLE implied ~19.25.",
         "status": "Q",
         "proj": null,
         "pts": null
@@ -49,7 +49,7 @@
         "name": "George Pickens",
         "team": "DAL",
         "pos": "WR",
-        "game": "Sun night ET vs JAX (dome, AT&T Stadium) \u2014 JAX -3.5, total 54, DAL implied ~25.25",
+        "game": "Sun night ET vs JAX (dome, AT&T Stadium) — JAX -3.5, total 54, DAL implied ~25.25",
         "status": "",
         "proj": null,
         "pts": null
@@ -59,7 +59,7 @@
         "name": "Garrett Wilson",
         "team": "NYJ",
         "pos": "WR",
-        "game": "vs NE \u2014 couldn't independently confirm this game's exact kickoff slot this run; NYJ favored ~2, total ~40.5, NYJ implied ~21.25. Verify kickoff in the Yahoo app.",
+        "game": "vs NE — couldn't independently confirm this game's exact kickoff slot this run; NYJ favored ~2, total ~40.5, NYJ implied ~21.25. Verify kickoff in the Yahoo app.",
         "status": "",
         "proj": null,
         "pts": null
@@ -69,7 +69,7 @@
         "name": "Makai Lemon",
         "team": "PHI",
         "pos": "WR",
-        "game": "Thu 8:15p ET/5:15p PT vs HOU \u2014 opens the whole Week 16 slate TONIGHT. Houston is now a ~7-point favorite (total 37.5), Philly's implied total ~15.25.",
+        "game": "Already played Thu 8:15p ET/5:15p PT vs HOU — Sleeper's live feed (same game) shows he scored 7.4 PPR pts. Locked in, not a pending decision.",
         "status": "",
         "proj": null,
         "pts": null
@@ -79,7 +79,7 @@
         "name": "Isaiah Likely",
         "team": "NYG",
         "pos": "TE",
-        "game": "Mon 8:15p ET/5:15p PT @ DET (dome, Ford Field) \u2014 closes the week, DET favored ~6.5, total 49.5, NYG implied ~21.5",
+        "game": "Mon 8:15p ET/5:15p PT @ DET (dome, Ford Field) — closes the week, DET favored ~6.5, total 49.5, NYG implied ~21.5",
         "status": "",
         "proj": null,
         "pts": null
@@ -89,7 +89,7 @@
         "name": "Michael Wilson",
         "team": "ARI",
         "pos": "WR",
-        "game": "OUT FOR SEASON \u2014 fractured neck vertebra, IR since 11/10 \u2014 confirmed accurate for 2026, no new update this run",
+        "game": "OUT FOR SEASON — fractured neck vertebra, IR since 11/10 — confirmed accurate for 2026, no new update this run",
         "status": "IR",
         "proj": null,
         "pts": null
@@ -99,7 +99,7 @@
         "name": "Jason Myers",
         "team": "SEA",
         "pos": "K",
-        "game": "Fri 8:15p ET/5:15p PT vs LAR \u2014 same game as Stafford/Corum, SEA implied ~22.0",
+        "game": "Fri 8:15p ET/5:15p PT vs LAR TODAY — same game as Stafford/Corum, favored side, SEA implied ~22.25",
         "status": "",
         "proj": null,
         "pts": null
@@ -109,7 +109,7 @@
         "name": "49ers",
         "team": "SF",
         "pos": "DEF",
-        "game": "Sun ET @ KC \u2014 outdoor Arrowhead; SF favored ~3, total 47, SF implied ~25.0; exact kickoff time still unconfirmed",
+        "game": "Sun ET @ KC — outdoor Arrowhead; SF favored ~3, total 47, SF implied ~25.0; exact kickoff time still unconfirmed",
         "status": "",
         "proj": null,
         "pts": null
@@ -131,7 +131,7 @@
         "name": "Tank Bigsby",
         "team": "PHI",
         "pos": "RB",
-        "game": "Activated off IR ~Dec 12; played Week 14 (2 car, 5 yds) in a 27-0 loss to IND. Role behind Saquon Barkley/Will Shipley still unclear now that he's healthy.",
+        "game": "Activated off IR ~Dec 12; played Week 14 (2 car, 5 yds) in a 27-0 loss to IND. Role behind Saquon Barkley/Will Shipley still unclear.",
         "status": "",
         "proj": null,
         "pts": null
@@ -141,7 +141,7 @@
         "name": "Travis Etienne Jr.",
         "team": "NO",
         "pos": "RB",
-        "game": "Active since Wk10 \u2014 role growing",
+        "game": "Active since Wk10 — role growing",
         "status": "",
         "proj": null,
         "pts": null
@@ -315,7 +315,7 @@
         "team": "LV",
         "status": "",
         "call": "start",
-        "note": "LV vs TEN Sunday, 27.0 implied (LV -2.5, total 51.5) \u2014 best matchup on the roster at the position. No injury flags. Locked in.",
+        "note": "LV vs TEN Sunday, 27.0 implied (LV -2.5, total 51.5) — best matchup on the roster at the position. No injury flags. Locked in.",
         "ifOut": ""
       },
       {
@@ -324,17 +324,17 @@
         "team": "JAX",
         "status": "Q",
         "call": "watch",
-        "note": "Sleeper flipped him to Questionable since yesterday's run with no clean reason surfaced \u2014 search results were contaminated with his unrelated 2025 finger-surgery saga. JAX @ DAL Sunday night (28.8 implied) is the environment worth keeping him for if he clears. Check Friday's official Jaguars report before locking.",
-        "ifOut": "Chris Rodriguez Jr. is the depth-chart #2, but his own role is muddled by an unconfirmed foot-injury note \u2014 verify he's actually active before plugging him in."
+        "note": "New ankle/foot issue this week — unrelated to his old finger surgery. Practice reports conflict: most outlets have him limited Wed/Thu, one has him a full DNP. JAX @ DAL Sunday night (29.0 implied, JAX -3.5/54.5) is too good an environment to bench preemptively. Check Friday's official Jaguars report before locking.",
+        "ifOut": "Chris Rodriguez Jr. is trending toward playing himself — limited Wednesday with a neck issue, expected to clear with no designation if his practice participation holds. He's the correct direct replacement if Tuten sits."
       },
       {
         "slot": "RB",
-        "name": "Chase Brown",
-        "team": "CIN",
-        "status": "Q",
-        "call": "watch",
-        "note": "Real injury, not a stale tag this time: NFL Media's Ian Rapoport reported Dec 22 that a left ankle sprain puts Brown's Saturday availability vs the Colts in \"real doubt.\" Bengals HC Zac Taylor pushed back, saying he expects Brown to play. Conflicting enough that this is a genuine watch, not a lock \u2014 and it's the week's best matchup (30.5 implied, CIN @ IND) if he's active. Game locks Saturday 1:30pm PT, earlier than the rest of your lineup. Check Friday's final Bengals injury report.",
-        "ifOut": "No bench RB rostered. If Brown sits: Samaje Perine is confirmed as Cincinnati's next man up (Taylor named him), move Dylan Sampson from FLEX into this RB slot, and start Adonai Mitchell (or Jerry Jeudy) in the vacated FLEX spot."
+        "name": "Dylan Sampson",
+        "team": "CLE",
+        "status": "",
+        "call": "start",
+        "note": "CLE @ BAL, 19.25 implied (BAL -2.5, total 41) — weakest spot in the lineup, real committee with Raheim Sanders, tangled with Judkins' unresolved protocol status either way. Floor play, no better healthy bench option.",
+        "ifOut": ""
       },
       {
         "slot": "WR",
@@ -342,7 +342,7 @@
         "team": "BAL",
         "status": "",
         "call": "start",
-        "note": "BAL vs CLE, 21.75 implied on the favored side. No fresh injury news found this run \u2014 no red flags. Start.",
+        "note": "BAL vs CLE, 21.75 implied on the favored side. No fresh injury news found this run — no red flags. Start.",
         "ifOut": ""
       },
       {
@@ -351,7 +351,7 @@
         "team": "CIN",
         "status": "",
         "call": "start",
-        "note": "Same CIN @ IND smash spot as Brown \u2014 30.5 implied. No injury tag, no concerns. Locked in.",
+        "note": "CIN @ IND, 30.25 implied (CIN -7.25, total 53.25) — best matchup on the roster. No injury tag of his own — locked in regardless of what happens with Brown.",
         "ifOut": ""
       },
       {
@@ -360,17 +360,17 @@
         "team": "NE",
         "status": "",
         "call": "start",
-        "note": "NE @ NYJ, 19.25 implied (Jets only -2, total 40.5). No fresh news found this run, no red flags. Keep him in the lineup.",
+        "note": "NE @ NYJ, 19.25 implied (Jets -2, total 40.5). No fresh news found this run, no red flags. Keep him in the lineup.",
         "ifOut": ""
       },
       {
         "slot": "FLEX",
-        "name": "Dylan Sampson",
-        "team": "CLE",
-        "status": "",
-        "call": "start",
-        "note": "CLE @ BAL \u2014 the Vegas line corrected itself this run (Ravens now only -2.5, not -10), lifting Cleveland's implied total to 19.25 from last run's 19.0. Still a genuine committee with Raheim Sanders, and Judkins' concussion-protocol outcome (still unresolved) will reshape this backfield either way. Floor play, no better bench option.",
-        "ifOut": ""
+        "name": "Chase Brown",
+        "team": "CIN",
+        "status": "Q",
+        "call": "watch",
+        "note": "Real injury: Ian Rapoport reported an ankle sprain puts his Saturday availability vs the Colts in \"real doubt,\" but Zac Taylor flatly pushed back Tuesday (\"I didn't say that\"). Same CIN @ IND smash spot as Higgins (30.25 implied). Game locks Saturday 1:30pm PT, earlier than the rest of your lineup. Check Friday's final Bengals injury report.",
+        "ifOut": "Samaje Perine is confirmed as Cincinnati's next man up if Brown sits. Move Dylan Sampson from RB into this FLEX... actually: start Perine's workload implicitly by moving Sampson up isn't needed — simplest fix is start Brian Robinson Jr. (just added off waivers, replacing Brandon Aubrey) in this FLEX slot."
       },
       {
         "slot": "FLEX",
@@ -378,7 +378,7 @@
         "team": "DEN",
         "status": "",
         "call": "start",
-        "note": "DEN vs BUF Friday (Christmas Day), 23.0 implied \u2014 unchanged from last run and still the clear best bench alternative over Lemon/Jeudy/Mitchell. Locks Friday 1:30pm PT, more than 24 hours out.",
+        "note": "DEN vs BUF TODAY, Christmas Day — CORRECTION this run: Denver has flipped from the home favorite logged last run to a 3-point underdog (BUF -3), but the total jumped to 52.5, so his implied total (24.75) is essentially unchanged from last run's 23.0. LOCKS IN ABOUT 7 HOURS (1:30pm PT) — set your lineup before then.",
         "ifOut": ""
       },
       {
@@ -387,7 +387,7 @@
         "team": "NYJ",
         "status": "",
         "call": "start",
-        "note": "NYJ vs NE, 21.25 implied \u2014 still your best rostered kicker play.",
+        "note": "NYJ vs NE, 21.25 implied — still your best rostered kicker play.",
         "ifOut": ""
       },
       {
@@ -396,7 +396,7 @@
         "team": "JAX",
         "status": "",
         "call": "start",
-        "note": "Same JAX @ DAL dome game as Tuten; Dallas' own 25.25 implied total keeps this middling rather than a smash spot, but still the right start.",
+        "note": "Same JAX @ DAL dome game as Tuten; Dallas' own 25.5 implied keeps this middling rather than a smash spot, but still the right start.",
         "ifOut": ""
       }
     ],
@@ -407,7 +407,7 @@
         "team": "LAR",
         "status": "",
         "call": "start",
-        "note": "LAR @ SEA Friday Christmas game, ~18.5 implied (SEA favored ~3.5, total ~40.5). Can't confirm you still roster him without a fresh screenshot.",
+        "note": "LAR @ SEA TODAY, Friday 5:15pm PT — Seattle has moved to as much as -4.5 (was -3.5), total holds 40.5, LAR implied ticks down to ~18.25. LOCKS IN ABOUT 11 HOURS. Can't confirm you still roster him without a fresh screenshot.",
         "ifOut": ""
       },
       {
@@ -416,7 +416,7 @@
         "team": "LAR",
         "status": "",
         "call": "start",
-        "note": "Same Friday game. Role still unclear \u2014 couldn't confirm this run whether Corum or Kyren Williams leads the Rams backfield.",
+        "note": "Same Friday game, TODAY, locks in about 11 hours. Role still unclear — couldn't confirm this run whether Corum or Kyren Williams leads the Rams backfield.",
         "ifOut": ""
       },
       {
@@ -425,7 +425,7 @@
         "team": "CLE",
         "status": "Q",
         "call": "watch",
-        "note": "Concussion-protocol status for Week 16 still unresolved \u2014 Monken said Dec 21 he expects Judkins back at Wednesday practice as a step toward clearing, but there's no confirmation he actually practiced or cleared. CORRECTION this run: the Vegas line for CLE @ BAL is nowhere near as bad as previously logged \u2014 Baltimore is only -2.5 (total 41, CLE implied ~19.25), not the -10 blowout spread this file had been carrying. If he clears, this is a playable game, not a punt. Re-verify in the Yahoo app Thu/Fri before locking.",
+        "note": "Concussion-protocol status STILL unresolved — Monken said this week Judkins \"hasn't cleared yet.\" Line unchanged: BAL -2.5, total 41, CLE implied ~19.25. Re-verify in the Yahoo app before locking.",
         "ifOut": "Raheim Sanders is the real Cleveland backfield piece if Judkins sits. From your actual current Yahoo roster, start any healthy bench RB; can't name one without a fresh screenshot."
       },
       {
@@ -443,7 +443,7 @@
         "team": "NYJ",
         "status": "",
         "call": "start",
-        "note": "vs NE \u2014 couldn't independently confirm this game's exact kickoff slot this run. Treating it as part of the Sunday slate at roughly 21.25 implied (NYJ favored ~2, total ~40.5); verify kickoff in the Yahoo app.",
+        "note": "vs NE — couldn't independently confirm this game's exact kickoff slot this run. Treating it as part of the Sunday slate at roughly 21.25 implied (NYJ favored ~2, total ~40.5); verify kickoff in the Yahoo app.",
         "ifOut": ""
       },
       {
@@ -452,7 +452,7 @@
         "team": "PHI",
         "status": "",
         "call": "start",
-        "note": "Opens Week 16 TONIGHT, Thursday 5:15pm PT vs Houston \u2014 locks in about 11 hours. Houston is now a ~7-point favorite (total 37.5), dropping Philly's implied total to ~15.25. Still your best option at this slot if he's actually on your roster, just temper expectations.",
+        "note": "Already played Thursday 5:15pm PT vs Houston — Sleeper's live feed (same real-world game) shows he scored 7.4 PPR pts. That result is locked in now, not a pending decision, if he's still on your roster.",
         "ifOut": ""
       },
       {
@@ -470,7 +470,7 @@
         "team": "ARI",
         "status": "IR",
         "call": "sit",
-        "note": "Confirmed out for the season (fractured neck vertebra) \u2014 still applies, no new update found this run.",
+        "note": "Confirmed out for the season (fractured neck vertebra) — still applies, no new update found this run.",
         "ifOut": "Any healthy bench WR from your actual current Yahoo roster."
       },
       {
@@ -479,7 +479,7 @@
         "team": "SEA",
         "status": "",
         "call": "start",
-        "note": "Same Friday Christmas game as Stafford/Corum, ~22.0 implied \u2014 the better side of the line.",
+        "note": "Same Friday game TODAY as Stafford/Corum, the favored side — implied ticks up slightly to ~22.25. Locks in about 11 hours.",
         "ifOut": ""
       },
       {
@@ -488,7 +488,7 @@
         "team": "SF",
         "status": "",
         "call": "start",
-        "note": "Road trip to Arrowhead Sunday vs KC \u2014 found a line this run: SF favored ~3 (total 47), SF implied ~25.0. Reasonable start, not a smash spot.",
+        "note": "Road trip to Arrowhead Sunday vs KC — found a line this run: SF favored ~3 (total 47), SF implied ~25.0. Reasonable start, not a smash spot.",
         "ifOut": ""
       }
     ]
@@ -502,10 +502,10 @@
         "pos": "QB",
         "opp": "TEN",
         "defRank": null,
-        "defRankNote": "No clean, current TEN-vs-QB 2026 rank found this run \u2014 search results stayed mixed across seasons.",
+        "defRankNote": "No clean, current TEN-vs-QB 2026 rank found this run — search results stayed mixed across seasons.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 Allegiant Stadium"
+          "note": "Dome — Allegiant Stadium"
         },
         "vegas": {
           "total": 51.5,
@@ -524,33 +524,33 @@
         "defRankNote": "No clean, current DAL-vs-RB 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 AT&T Stadium"
+          "note": "Dome — AT&T Stadium"
         },
         "vegas": {
-          "total": 54.0,
+          "total": 54.5,
           "spread": -3.5,
-          "impliedTeam": 28.8
+          "impliedTeam": 29.0
         },
-        "takeaway": "Great environment (28.8 implied, high-total dome game) undercut by a fresh Questionable tag with no clear explanation found this run \u2014 verify Friday before locking."
+        "takeaway": "Elite environment (29.0 implied, JAX favored) undercut by a brand-new ankle/foot issue with conflicting practice reports this week — verify Friday's official designation before locking."
       },
       {
         "slot": "RB",
-        "name": "Chase Brown",
-        "team": "CIN",
+        "name": "Dylan Sampson",
+        "team": "CLE",
         "pos": "RB",
-        "opp": "IND",
+        "opp": "BAL",
         "defRank": null,
-        "defRankNote": "No clean, current IND-vs-RB 2026 rank found this run.",
+        "defRankNote": "No clean, current BAL-vs-RB 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 Lucas Oil Stadium (retractable roof, typically closed)"
+          "note": "Outdoor, M&T Bank Stadium; no confirmed severe forecast found for game day"
         },
         "vegas": {
-          "total": 53.5,
-          "spread": -7.5,
-          "impliedTeam": 30.5
+          "total": 41.0,
+          "spread": -2.5,
+          "impliedTeam": 19.25
         },
-        "takeaway": "Best matchup on the roster (30.5 implied) but now carrying a real injury report (Rapoport: ankle, \"real doubt\") against a coach's pushback \u2014 genuine coin-flip, not a confirmed Q-tag non-issue. Recheck Friday."
+        "takeaway": "Weakest implied total in the lineup (19.25), real committee with Raheim Sanders, tangled with Judkins' unresolved protocol status — floor play, no better option."
       },
       {
         "slot": "WR",
@@ -562,14 +562,14 @@
         "defRankNote": "No clean, current CLE-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, M&T Bank Stadium; no severe forecast confirmed for Dec 27"
+          "note": "Outdoor, M&T Bank Stadium; no severe forecast confirmed"
         },
         "vegas": {
           "total": 41.0,
           "spread": -2.5,
           "impliedTeam": 21.75
         },
-        "takeaway": "Favored side of a tightening line (21.75 implied, up slightly from 21.5 last run). No red flags \u2014 start with confidence."
+        "takeaway": "Favored side of the game, 21.75 implied. No red flags — start with confidence."
       },
       {
         "slot": "WR",
@@ -578,17 +578,17 @@
         "pos": "WR",
         "opp": "IND",
         "defRank": null,
-        "defRankNote": "Same Indianapolis matchup as Chase Brown above.",
+        "defRankNote": "Same Indianapolis matchup as Chase Brown below.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 Lucas Oil Stadium"
+          "note": "Dome — Lucas Oil Stadium"
         },
         "vegas": {
-          "total": 53.5,
-          "spread": -7.5,
-          "impliedTeam": 30.5
+          "total": 53.25,
+          "spread": -7.25,
+          "impliedTeam": 30.25
         },
-        "takeaway": "Same smash-spot game as Brown \u2014 30.5 implied, and Higgins carries no injury tag of his own. Locked in."
+        "takeaway": "Best matchup on the roster (30.25 implied), no injury tag of his own. Locked in regardless of Brown's status."
       },
       {
         "slot": "TE",
@@ -607,26 +607,26 @@
           "spread": -2.0,
           "impliedTeam": 19.25
         },
-        "takeaway": "Modest 19.25 implied (line tightened slightly from 18.75), no red flags found \u2014 keep him in the lineup."
+        "takeaway": "Modest 19.25 implied, no red flags found — keep him in the lineup."
       },
       {
         "slot": "RB",
-        "name": "Dylan Sampson",
-        "team": "CLE",
+        "name": "Chase Brown",
+        "team": "CIN",
         "pos": "RB",
-        "opp": "BAL",
+        "opp": "IND",
         "defRank": null,
-        "defRankNote": "No clean, current BAL-vs-RB 2026 rank found this run.",
+        "defRankNote": "Same Indianapolis matchup as Higgins above.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, M&T Bank Stadium; no confirmed forecast found for game day"
+          "note": "Dome — Lucas Oil Stadium (retractable roof, typically closed)"
         },
         "vegas": {
-          "total": 41.0,
-          "spread": -2.5,
-          "impliedTeam": 19.25
+          "total": 53.25,
+          "spread": -7.25,
+          "impliedTeam": 30.25
         },
-        "takeaway": "Line correction this run: Baltimore is only -2.5, not the -10 blowout spread previously logged, lifting Cleveland's implied total to 19.25. Still a real committee with Raheim Sanders and tangled up with Judkins' unresolved concussion-protocol status \u2014 floor play, no better bench option."
+        "takeaway": "Best matchup on the roster (30.25 implied) but the ankle sprain is a genuine coin-flip: Rapoport says real doubt, Taylor says otherwise. Game locks Saturday 1:30pm PT — recheck Friday's final report."
       },
       {
         "slot": "WR",
@@ -638,14 +638,14 @@
         "defRankNote": "No clean, current BUF-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, Empower Field; no confirmed severe forecast found for Christmas Day"
+          "note": "Outdoor, Empower Field; forecast calls for mild temps, no confirmed severe wind/precip for today"
         },
         "vegas": {
-          "total": 49.5,
-          "spread": -3.5,
-          "impliedTeam": 23.0
+          "total": 52.5,
+          "spread": -3.0,
+          "impliedTeam": 24.75
         },
-        "takeaway": "Solid 23.0 implied, unchanged from last run \u2014 still clearly the best bench option over Lemon/Jeudy/Mitchell."
+        "takeaway": "Correction this run: Denver flipped to a 3-pt home underdog, but the total jumped to 52.5, keeping his implied total essentially flat (24.75 vs last run's 23.0). Locks TODAY at 1:30pm PT — still the best bench alternative."
       },
       {
         "slot": "K",
@@ -664,7 +664,7 @@
           "spread": -2.0,
           "impliedTeam": 21.25
         },
-        "takeaway": "21.25 implied \u2014 still your best rostered kicker play."
+        "takeaway": "21.25 implied — still your best rostered kicker play."
       },
       {
         "slot": "DEF",
@@ -673,17 +673,17 @@
         "pos": "DEF",
         "opp": "DAL",
         "defRank": null,
-        "defRankNote": "N/A for DEF \u2014 relevant factor is Dallas' offense, not a position rank.",
+        "defRankNote": "N/A for DEF — relevant factor is Dallas' offense, not a position rank.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 AT&T Stadium"
+          "note": "Dome — AT&T Stadium"
         },
         "vegas": {
-          "total": 54.0,
+          "total": 54.5,
           "spread": -3.5,
-          "impliedTeam": 25.25
+          "impliedTeam": 25.5
         },
-        "takeaway": "Same high-total dome game as Tuten \u2014 Dallas' own 25.25 implied keeps this a middling DST matchup, not a smash spot."
+        "takeaway": "Same high-total dome game as Tuten — Dallas' own 25.5 implied keeps this a middling DST matchup, not a smash spot."
       }
     ],
     "yahoo": [
@@ -701,10 +701,10 @@
         },
         "vegas": {
           "total": 40.5,
-          "spread": -3.5,
-          "impliedTeam": 18.5
+          "spread": -4.0,
+          "impliedTeam": 18.25
         },
-        "takeaway": "Friday Christmas road game as a ~3.5-pt underdog, 18.5 implied. Can't confirm he's still your QB without a fresh screenshot."
+        "takeaway": "Friday Christmas road game TODAY, Seattle's line moved to -4 (was -3.5), 18.25 implied. Can't confirm he's still your QB without a fresh screenshot."
       },
       {
         "slot": "RB",
@@ -720,10 +720,10 @@
         },
         "vegas": {
           "total": 40.5,
-          "spread": -3.5,
-          "impliedTeam": 18.5
+          "spread": -4.0,
+          "impliedTeam": 18.25
         },
-        "takeaway": "Same Friday game as Stafford. Role unclear \u2014 couldn't confirm this run whether Corum or Kyren Williams leads this backfield."
+        "takeaway": "Same Friday game TODAY. Role unclear — couldn't confirm this run whether Corum or Kyren Williams leads this backfield."
       },
       {
         "slot": "RB",
@@ -742,7 +742,7 @@
           "spread": -2.5,
           "impliedTeam": 19.25
         },
-        "takeaway": "Line correction this run: this is only a -2.5 game (total 41), not the -10 blowout previously logged \u2014 genuinely playable if he clears protocol. Concussion-protocol status still unresolved as of Dec 21; re-check before locking."
+        "takeaway": "Line unchanged (BAL -2.5, total 41, CLE implied 19.25). Concussion-protocol status still unresolved — Monken said this week he \"hasn't cleared yet.\" Re-check before locking."
       },
       {
         "slot": "WR",
@@ -754,7 +754,7 @@
         "defRankNote": "No clean, current JAX-vs-WR 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 AT&T Stadium"
+          "note": "Dome — AT&T Stadium"
         },
         "vegas": {
           "total": 54.0,
@@ -780,7 +780,7 @@
           "spread": -2.0,
           "impliedTeam": 21.25
         },
-        "takeaway": "Clear WR1 role in New York if still on this roster, ~21.25 implied \u2014 but couldn't independently reconfirm this game's kickoff slot this run."
+        "takeaway": "Clear WR1 role in New York if still on this roster, ~21.25 implied — but couldn't independently reconfirm this game's kickoff slot this run."
       },
       {
         "slot": "WR",
@@ -799,7 +799,7 @@
           "spread": -7.0,
           "impliedTeam": 15.25
         },
-        "takeaway": "Opens the whole Week 16 slate tonight, locking in about 11 hours. Houston is now a bigger favorite than last run's snapshot (~7 points, total 37.5), implied total ~15.25 \u2014 temper expectations if he's actually in your Yahoo lineup."
+        "takeaway": "Already played Thursday night — Sleeper's live feed (same game) shows 7.4 PPR pts scored. Locked in, not a live decision anymore."
       },
       {
         "slot": "TE",
@@ -811,7 +811,7 @@
         "defRankNote": "No clean, current DET-vs-TE 2026 rank found this run.",
         "weather": {
           "impact": "none",
-          "note": "Dome \u2014 Ford Field"
+          "note": "Dome — Ford Field"
         },
         "vegas": {
           "total": 49.5,
@@ -827,7 +827,7 @@
         "pos": "WR",
         "opp": "",
         "defRank": null,
-        "defRankNote": "N/A \u2014 out for the season",
+        "defRankNote": "N/A — out for the season",
         "weather": {
           "impact": "none",
           "note": "N/A"
@@ -837,7 +837,7 @@
           "spread": null,
           "impliedTeam": null
         },
-        "takeaway": "Confirmed out for the season (fractured neck vertebra) \u2014 no action needed, still occupying a roster spot."
+        "takeaway": "Confirmed out for the season (fractured neck vertebra) — no action needed, still occupying a roster spot."
       },
       {
         "slot": "K",
@@ -853,10 +853,10 @@
         },
         "vegas": {
           "total": 40.5,
-          "spread": -3.5,
-          "impliedTeam": 22.0
+          "spread": -4.0,
+          "impliedTeam": 22.25
         },
-        "takeaway": "Same Friday Christmas game as Stafford/Corum, the favored side \u2014 22.0 implied."
+        "takeaway": "Same Friday Christmas game TODAY as Stafford/Corum, the favored side — 22.25 implied."
       },
       {
         "slot": "DEF",
@@ -865,17 +865,17 @@
         "pos": "DEF",
         "opp": "KC",
         "defRank": null,
-        "defRankNote": "N/A for DEF \u2014 relevant factor is Kansas City's offense, not a position rank.",
+        "defRankNote": "N/A for DEF — relevant factor is Kansas City's offense, not a position rank.",
         "weather": {
           "impact": "none",
-          "note": "Outdoor, Arrowhead Stadium \u2014 late-December road trip; no confirmed forecast found for game day"
+          "note": "Outdoor, Arrowhead Stadium — late-December road trip; no confirmed forecast found for game day"
         },
         "vegas": {
           "total": 47.0,
           "spread": -3.0,
           "impliedTeam": 25.0
         },
-        "takeaway": "Road trip to Arrowhead Sunday; found a line this run (SF favored ~3, total 47, SF implied 25.0) \u2014 reasonable start, not a smash spot."
+        "takeaway": "Road trip to Arrowhead Sunday; found a line this run (SF favored ~3, total 47, SF implied 25.0) — reasonable start, not a smash spot."
       }
     ]
   },
@@ -883,28 +883,46 @@
     {
       "player": "Chase Brown",
       "team": "CIN",
-      "headline": "Chase Brown could miss Saturday's game due to injury, per report",
-      "summary": "A left ankle sprain has put Chase Brown's availability for Saturday's Week 16 game against the Colts in real doubt according to NFL Media's Ian Rapoport, though Bengals HC Zac Taylor pushed back and said he expects Brown to play.",
-      "source": "FOX19 Cincinnati",
-      "url": "https://www.fox19.com/2026/12/22/chase-brown-could-miss-saturdays-game-due-injury-per-report/",
-      "at": "2026-12-22T00:00:00-08:00"
+      "headline": "'I didn't say that': Zac Taylor pushes back on report Chase Brown could miss Colts game",
+      "summary": "Ian Rapoport reported a left ankle sprain puts Chase Brown's Saturday availability vs the Colts in real doubt, but Bengals HC Zac Taylor directly disputed that characterization when asked about it this week.",
+      "source": "Local 12 (WKRC Cincinnati)",
+      "url": "https://local12.com/sports/bengals/i-didnt-say-that-zac-taylor-pushes-back-on-report-chase-brown-could-miss-colts-game",
+      "at": "2026-12-23T00:00:00-08:00"
     },
     {
       "player": "Quinshon Judkins",
       "team": "CLE",
       "headline": "Browns' Todd Monken gives positive Quinshon Judkins injury update after missing Giants game",
-      "summary": "Browns head coach Todd Monken said Dec. 21 he expects Judkins back at Wednesday practice, a step toward clearing the concussion protocol before Week 16 at Baltimore, though there's still no confirmation he has actually cleared.",
+      "summary": "Browns HC Todd Monken said he expects Judkins back at practice as a step toward clearing the concussion protocol, but as of this week said Judkins \"hasn't cleared yet\" and his Week 16 status at Baltimore remains unresolved.",
       "source": "ClutchPoints",
       "url": "https://clutchpoints.com/nfl/cleveland-browns/browns-todd-monken-gives-positive-quinshon-judkins-injury-update-after-missing-giants-game",
       "at": "2026-12-21T00:00:00-08:00"
+    },
+    {
+      "player": "Bhayshul Tuten",
+      "team": "JAX",
+      "headline": "Jaguars Week 16 injury report vs. Cowboys: Trevor Lawrence is back for SNF showdown",
+      "summary": "Tuten picked up a new ankle/foot issue this week (unrelated to his earlier finger surgery) and carries a Questionable tag into Sunday night, with practice-participation reports conflicting across outlets.",
+      "source": "ClutchPoints",
+      "url": "https://clutchpoints.com/nfl/jacksonville-jaguars/jaguars-week-16-injury-report-vs-cowboys-trevor-lawrence-back-snf-showdown",
+      "at": "2026-12-25T06:04:31-08:00"
+    },
+    {
+      "player": "Chris Rodriguez Jr.",
+      "team": "JAX",
+      "headline": "Chris Rodriguez Jr.: Still managing neck issue",
+      "summary": "Tuten's direct backup was a limited practice participant Wednesday with a neck issue, but is expected to be clear to play Sunday without his own injury designation if his practice activity holds or increases.",
+      "source": "The Fantasy Footballers",
+      "url": "https://www.thefantasyfootballers.com/news/654894/chris-rodriguez-jr-still-managing-neck-issue/",
+      "at": "2026-12-25T06:04:31-08:00"
     }
   ],
   "waivers": {
-    "text": "SLEEPER \u2014 $13 FAAB left, 6-9 and mathematically eliminated; 1-keeper league, so every add is a keeper audition, not a win-now push. 1) Samaje Perine (RB, CIN) \u2014 Chase Brown's direct real-life backup, confirmed as Cincinnati's primary goal-line back per recent waiver coverage. Zero bench RB depth on this roster beyond Sampson, and Brown's Q tag couldn't be freshly confirmed this run \u2014 exactly the insurance you need. Bid $5, your highest-value add available. Couldn't confirm via the API whether he's actually unrostered in your specific league \u2014 check before bidding. 2) Chris Rodriguez Jr. (RB, JAX) \u2014 the clearest #2 behind your own Bhayshul Tuten per depth-chart trackers (though the room is still called fluid by some sources). Pure insurance on a player you already start every week. Bid $2. 3) Drop Brandon Aubrey (bench K, DAL) to make room for either \u2014 Jason Sanders is your K1 and Aubrey does nothing sitting behind him. Only found one genuinely current, well-sourced Week 16 2026 target (Perine) plus one depth add (Rodriguez) \u2014 search results this run were heavily polluted with cross-season noise for everything else (WR names tied to other teams' needs, TE stashes with no fresh signal), so I'm not forcing three more weak names onto this list; revisit next run. YAHOO \u2014 still zero waiver-wire visibility (private league, no login, screenshots 101 days stale). Check the Yahoo app directly for your real roster and free-agent pool before any move. One hard correction either way: Tank Bigsby (if still on your Yahoo bench) is NOT done for the season \u2014 he's active and playing, so don't treat that roster spot as dead.",
+    "text": "SLEEPER — $13 FAAB left, 6-9 and mathematically eliminated; 1-keeper league, so every add is a keeper audition, not a win-now push. 1) Samaje Perine (RB, CIN) — Chase Brown's direct real-life backup, confirmed as Cincinnati's primary goal-line back per recent waiver coverage. Zero bench RB depth on this roster beyond Sampson, and Brown's Q tag couldn't be freshly confirmed this run — exactly the insurance you need. Bid $5, your highest-value add available. Couldn't confirm via the API whether he's actually unrostered in your specific league — check before bidding. 2) Chris Rodriguez Jr. (RB, JAX) — the clearest #2 behind your own Bhayshul Tuten per depth-chart trackers (though the room is still called fluid by some sources). Pure insurance on a player you already start every week. Bid $2. 3) Drop Brandon Aubrey (bench K, DAL) to make room for either — Jason Sanders is your K1 and Aubrey does nothing sitting behind him. Only found one genuinely current, well-sourced Week 16 2026 target (Perine) plus one depth add (Rodriguez) — search results this run were heavily polluted with cross-season noise for everything else (WR names tied to other teams' needs, TE stashes with no fresh signal), so I'm not forcing three more weak names onto this list; revisit next run. YAHOO — still zero waiver-wire visibility (private league, no login, screenshots 101 days stale). Check the Yahoo app directly for your real roster and free-agent pool before any move. One hard correction either way: Tank Bigsby (if still on your Yahoo bench) is NOT done for the season — he's active and playing, so don't treat that roster spot as dead.",
     "at": "2026-12-23T06:19:47-08:00"
   },
   "trades": {
-    "text": "SLEEPER \u2014 Trade deadline passed in Week 12 and the league is now in its post-season window; no new trade possible until next offseason. YAHOO \u2014 still no visibility into other Yahoo rosters (private league, no login) and no trade.txt in the War room Drive folder this run. No trade idea.",
+    "text": "SLEEPER — Trade deadline passed in Week 12 and the league is now in its post-season window; no new trade possible until next offseason. YAHOO — still no visibility into other Yahoo rosters (private league, no login) and no trade.txt in the War room Drive folder this run. No trade idea.",
     "at": "2026-12-22T06:12:38-08:00"
   },
   "season": [
@@ -916,7 +934,7 @@
       "result": "L",
       "record": "0-1",
       "bench": "56.3",
-      "lesson": "Started Josh Downs (5.7) over Stefon Diggs sitting on the bench (15.5) in the flex \u2014 9.8 points left on the table. Separately, Zay Flowers' 26-point day ended in a hamstring re-injury that's now clouding Week 2; watch practice reports closely on players who leave games early even when the box score looks great."
+      "lesson": "Started Josh Downs (5.7) over Stefon Diggs sitting on the bench (15.5) in the flex — 9.8 points left on the table. Separately, Zay Flowers' 26-point day ended in a hamstring re-injury that's now clouding Week 2; watch practice reports closely on players who leave games early even when the box score looks great."
     },
     {
       "week": 2,
@@ -926,7 +944,7 @@
       "result": "L",
       "record": "0-2",
       "bench": "56.48",
-      "lesson": "Tyler Shough (22.38, waiver QB stash) outscored started QB Justin Herbert (9.88) by 12.5 \u2014 not a real swap given Shough's a Saints starter you don't play, but the bigger miss was starting Michael Wilson (3.8) over bench WR Josh Downs (14.2), a 10.4-point gap; the Week 3 lineup already has that fixed. Also: Zay Flowers stayed rostered through a scoreless Week 2 (ruled Out, no IR move) \u2014 a wasted bench spot two weeks running."
+      "lesson": "Tyler Shough (22.38, waiver QB stash) outscored started QB Justin Herbert (9.88) by 12.5 — not a real swap given Shough's a Saints starter you don't play, but the bigger miss was starting Michael Wilson (3.8) over bench WR Josh Downs (14.2), a 10.4-point gap; the Week 3 lineup already has that fixed. Also: Zay Flowers stayed rostered through a scoreless Week 2 (ruled Out, no IR move) — a wasted bench spot two weeks running."
     },
     {
       "week": 3,
@@ -936,7 +954,7 @@
       "result": "W",
       "record": "1-2",
       "bench": "73.5",
-      "lesson": "Michael Wilson (25.9) outscored started Josh Downs (12.7) by 13.2 on the bench \u2014 the second straight week a bench WR beat a starter by double digits. Backup QB Tyler Shough (24.8) also beat Herbert (13.74) again. Tempting as that pattern looks, don't chase last week's points by benching your clearly better asset \u2014 that exact overcorrection sat live in your Week 4 lineup for five straight days (Shough over Herbert) until this run flagged it again."
+      "lesson": "Michael Wilson (25.9) outscored started Josh Downs (12.7) by 13.2 on the bench — the second straight week a bench WR beat a starter by double digits. Backup QB Tyler Shough (24.8) also beat Herbert (13.74) again. Tempting as that pattern looks, don't chase last week's points by benching your clearly better asset — that exact overcorrection sat live in your Week 4 lineup for five straight days (Shough over Herbert) until this run flagged it again."
     },
     {
       "week": 4,
@@ -946,7 +964,7 @@
       "result": "W",
       "record": "2-2",
       "bench": "86.6",
-      "lesson": "Left the QB slot completely empty all week (Shough would've scored 15.94 sitting there unused) and started Josh Downs (4.6) over Omarion Hampton (13.3) in the flex \u2014 an 8.7-point unforced error stacked on a totally wasted roster slot. A win over a weak opponent papered over the worst bench-management week of the season so far; double-check every single slot is filled before Thursday lock, every week, no exceptions."
+      "lesson": "Left the QB slot completely empty all week (Shough would've scored 15.94 sitting there unused) and started Josh Downs (4.6) over Omarion Hampton (13.3) in the flex — an 8.7-point unforced error stacked on a totally wasted roster slot. A win over a weak opponent papered over the worst bench-management week of the season so far; double-check every single slot is filled before Thursday lock, every week, no exceptions."
     },
     {
       "week": 5,
@@ -956,7 +974,7 @@
       "result": "L",
       "record": "2-3",
       "bench": "36.44",
-      "lesson": "Nothing was mismanaged this week (Herbert/Tuten/Brown/Higgins/Wilson/Strange/Downs/Flowers/Aubrey/Jaguars was the right call going in) \u2014 Weak Homie Quon just had a bigger week. First game with Mike Gesicki rostered: he scored 7.4 on the bench in his debut, real TE depth for the first time all season. Separately, Jaguars DEF cratered to 2.0 for the second time in three weeks despite a plus matchup grade \u2014 stop trusting the defRank alone for that unit, check the actual opposing offense's health too."
+      "lesson": "Nothing was mismanaged this week (Herbert/Tuten/Brown/Higgins/Wilson/Strange/Downs/Flowers/Aubrey/Jaguars was the right call going in) — Weak Homie Quon just had a bigger week. First game with Mike Gesicki rostered: he scored 7.4 on the bench in his debut, real TE depth for the first time all season. Separately, Jaguars DEF cratered to 2.0 for the second time in three weeks despite a plus matchup grade — stop trusting the defRank alone for that unit, check the actual opposing offense's health too."
     },
     {
       "week": 6,
@@ -966,7 +984,7 @@
       "result": "L",
       "record": "2-4",
       "bench": "39.66",
-      "lesson": "Correctly sat Tee Higgins and Chase Brown through Cincinnati's bye (both would've scored 0 either way), but still left 10.9 points on the bench elsewhere: Dameon Pierce (15.0) outscored started RB Woody Marks (10.1) by 4.9, and bench K Jason Myers (7.0) beat started K Brandon Aubrey (1.0) by 6.0. Bigger trap now unfolding into Week 7: Bhayshul Tuten's huge Week 6 output (24.7) and a quiet Herbert bench week apparently prompted a swap into both of them as Week 7 starters \u2014 except Jacksonville AND the Chargers are both on bye Week 7. Don't chase last week's box score without checking the bye schedule first."
+      "lesson": "Correctly sat Tee Higgins and Chase Brown through Cincinnati's bye (both would've scored 0 either way), but still left 10.9 points on the bench elsewhere: Dameon Pierce (15.0) outscored started RB Woody Marks (10.1) by 4.9, and bench K Jason Myers (7.0) beat started K Brandon Aubrey (1.0) by 6.0. Bigger trap now unfolding into Week 7: Bhayshul Tuten's huge Week 6 output (24.7) and a quiet Herbert bench week apparently prompted a swap into both of them as Week 7 starters — except Jacksonville AND the Chargers are both on bye Week 7. Don't chase last week's box score without checking the bye schedule first."
     },
     {
       "week": 7,
@@ -976,7 +994,7 @@
       "result": "W",
       "record": "3-4",
       "bench": "30.80",
-      "lesson": "Bench K Brandon Aubrey (14.0) outscored started Jason Myers (8.0) by 6.0 \u2014 the week's only avoidable miss; Tuten and Hampton both being on bye forced the rest of the lineup, no mistake there. The bigger story heading into Week 8: Tyler Shough is your ONLY rostered QB, and New Orleans' bye lands this week \u2014 a zero-QB-depth problem that's been sitting unnoticed on this roster all season and is now live. Fix it on waivers, and keep a real backup QB rostered going forward so a single bye week doesn't cost you a start."
+      "lesson": "Bench K Brandon Aubrey (14.0) outscored started Jason Myers (8.0) by 6.0 — the week's only avoidable miss; Tuten and Hampton both being on bye forced the rest of the lineup, no mistake there. The bigger story heading into Week 8: Tyler Shough is your ONLY rostered QB, and New Orleans' bye lands this week — a zero-QB-depth problem that's been sitting unnoticed on this roster all season and is now live. Fix it on waivers, and keep a real backup QB rostered going forward so a single bye week doesn't cost you a start."
     },
     {
       "week": 8,
@@ -986,7 +1004,7 @@
       "result": "W",
       "record": "4-4",
       "bench": "28.00",
-      "lesson": "Zay Flowers' 0.0 is now explained and wasn't a bad call \u2014 Lamar Jackson left the Bills game on the first series with a thumb injury (surgery, IR-bound) and Baltimore's backup QB play sank the whole passing game; nothing to have flagged going in. Real lesson: Antonio Williams (10.4) was sitting in that exact same WR slot on your bench the entire game \u2014 a same-slot swap beats a blank week, FLEX-only bench adds (Sampson, MHJ, added the same week) couldn't have helped there since they can't fill a straight WR spot."
+      "lesson": "Zay Flowers' 0.0 is now explained and wasn't a bad call — Lamar Jackson left the Bills game on the first series with a thumb injury (surgery, IR-bound) and Baltimore's backup QB play sank the whole passing game; nothing to have flagged going in. Real lesson: Antonio Williams (10.4) was sitting in that exact same WR slot on your bench the entire game — a same-slot swap beats a blank week, FLEX-only bench adds (Sampson, MHJ, added the same week) couldn't have helped there since they can't fill a straight WR spot."
     },
     {
       "week": 9,
@@ -996,7 +1014,7 @@
       "result": "L",
       "record": "4-5",
       "bench": "55.50",
-      "lesson": "Lost by 55.3, mostly because Im robin u son simply had a monster week (145.96) \u2014 but you still left 55.5 on your own bench. Michael Wilson's 12.0 sat behind Adonai Mitchell's 0.0 in the FLEX (12-point swing, the exact same trap flagged in Week 4), and Tyler Shough's 19.7 sat behind Joe Milton's 13.16 at QB in Milton's first career start. Three separate weeks now a bench piece has outscored the starter in its own slot by double digits \u2014 stop locking lineups Tuesday and run one more check Thursday/Friday once practice reports are out."
+      "lesson": "Lost by 55.3, mostly because Im robin u son simply had a monster week (145.96) — but you still left 55.5 on your own bench. Michael Wilson's 12.0 sat behind Adonai Mitchell's 0.0 in the FLEX (12-point swing, the exact same trap flagged in Week 4), and Tyler Shough's 19.7 sat behind Joe Milton's 13.16 at QB in Milton's first career start. Three separate weeks now a bench piece has outscored the starter in its own slot by double digits — stop locking lineups Tuesday and run one more check Thursday/Friday once practice reports are out."
     },
     {
       "week": 10,
@@ -1006,7 +1024,7 @@
       "result": "L",
       "record": "4-6",
       "bench": "33.0",
-      "lesson": "Brenton Strange (8.9, bench) outscored started TE Hunter Henry (4.2) by 4.7, and Dylan Sampson (7.7, bench) beat started RB-flex Audric Estime (2.1) by 5.6 \u2014 two slot-for-slot misses stacked in the same week. Both are moot now since Strange starts and Henry's benched, but it's the same pattern as weeks 4/8/9: check every marginal bench piece against its starter before Thursday lock, not just the obvious ones."
+      "lesson": "Brenton Strange (8.9, bench) outscored started TE Hunter Henry (4.2) by 4.7, and Dylan Sampson (7.7, bench) beat started RB-flex Audric Estime (2.1) by 5.6 — two slot-for-slot misses stacked in the same week. Both are moot now since Strange starts and Henry's benched, but it's the same pattern as weeks 4/8/9: check every marginal bench piece against its starter before Thursday lock, not just the obvious ones."
     },
     {
       "week": 11,
@@ -1016,7 +1034,7 @@
       "result": "L",
       "record": "4-7",
       "bench": "33.88",
-      "lesson": "Lost by 61.4 mostly because Emeka Eggbucock simply had a monster week (152.06) \u2014 nothing meaningfully mismanaged: bench WR Malik Washington's 7.1 barely beat started flex Adonai Mitchell's 5.0, and backup QB Fernando Mendoza's huge 23.88 was stranded behind Shough with no second QB slot to use it. The real lesson is structural, not tactical: you're now 4-7 in 8th place, and the 6th playoff seed sits at 6-5 with three weeks (12-14) left before the Week 15 cutoff \u2014 treat every remaining week as a must-win, and revisit the Gesicki/TE trade idea if it doesn't land this week."
+      "lesson": "Lost by 61.4 mostly because Emeka Eggbucock simply had a monster week (152.06) — nothing meaningfully mismanaged: bench WR Malik Washington's 7.1 barely beat started flex Adonai Mitchell's 5.0, and backup QB Fernando Mendoza's huge 23.88 was stranded behind Shough with no second QB slot to use it. The real lesson is structural, not tactical: you're now 4-7 in 8th place, and the 6th playoff seed sits at 6-5 with three weeks (12-14) left before the Week 15 cutoff — treat every remaining week as a must-win, and revisit the Gesicki/TE trade idea if it doesn't land this week."
     },
     {
       "week": 12,
@@ -1036,7 +1054,7 @@
       "result": "L",
       "record": "4-9",
       "bench": "0.0",
-      "lesson": "Nothing mismanaged this week \u2014 every single bench player scored exactly 0.0, so there were no points left on the table. Pat Bryant's 31.5 was the week's best score and the Broncos' blowout script carried it; the 59.3-point margin was purely efra115/\u2018Likely to win this week\u2019 (154.56) having a monster week. The season-long lesson stands: you're 4-9 with one game left before the Week 15 playoff cutoff and mathematically eliminated \u2014 the last 11 weeks of bench-management lessons (same-slot swaps, Thursday/Friday rechecks, bye-week awareness) matter again starting next August, not this week."
+      "lesson": "Nothing mismanaged this week — every single bench player scored exactly 0.0, so there were no points left on the table. Pat Bryant's 31.5 was the week's best score and the Broncos' blowout script carried it; the 59.3-point margin was purely efra115/‘Likely to win this week’ (154.56) having a monster week. The season-long lesson stands: you're 4-9 with one game left before the Week 15 playoff cutoff and mathematically eliminated — the last 11 weeks of bench-management lessons (same-slot swaps, Thursday/Friday rechecks, bye-week awareness) matter again starting next August, not this week."
     },
     {
       "week": 14,
@@ -1046,7 +1064,7 @@
       "result": "W",
       "record": "5-9",
       "bench": "45.64",
-      "lesson": "Backup QB Fernando Mendoza (10.34) outscored started QB Joe Milton (2.96) again \u2014 the same backup-beats-starter pattern flagged in Weeks 9 and 11 \u2014 and Pat Bryant (17.9, bench) beat started FLEX Adonai Mitchell (7.1) by 10.8, right after a big Week 13 (31.5) too. The win was comfortable regardless (Jacksonville's DEF closed it out Monday night), but Bryant's now outplaying Mitchell often enough to just make the swap outright rather than relitigating it every Tuesday \u2014 done in this run's lineup."
+      "lesson": "Backup QB Fernando Mendoza (10.34) outscored started QB Joe Milton (2.96) again — the same backup-beats-starter pattern flagged in Weeks 9 and 11 — and Pat Bryant (17.9, bench) beat started FLEX Adonai Mitchell (7.1) by 10.8, right after a big Week 13 (31.5) too. The win was comfortable regardless (Jacksonville's DEF closed it out Monday night), but Bryant's now outplaying Mitchell often enough to just make the swap outright rather than relitigating it every Tuesday — done in this run's lineup."
     },
     {
       "week": 15,
@@ -1056,12 +1074,12 @@
       "result": "W",
       "record": "6-9",
       "bench": "72.66",
-      "lesson": "Two separate blunders stacked in the same week, papered over by the win: the TE slot sat completely EMPTY all week \u2014 a flat 0 instead of starting Hunter Henry, whose 15.0 points went uncounted on the bench \u2014 and bench QB Fernando Mendoza's season-high 28.96 sat behind started QB Shedeur Sanders' 6.52, a 22.4-point gap. Mendoza is now confirmed as Las Vegas' full-time starter (not a fill-in) and swaps in for Sanders this run. An empty roster slot is the exact Week 4 mistake repeating itself 11 weeks later \u2014 check every single slot is filled before Thursday lock, every week, no exceptions."
+      "lesson": "Two separate blunders stacked in the same week, papered over by the win: the TE slot sat completely EMPTY all week — a flat 0 instead of starting Hunter Henry, whose 15.0 points went uncounted on the bench — and bench QB Fernando Mendoza's season-high 28.96 sat behind started QB Shedeur Sanders' 6.52, a 22.4-point gap. Mendoza is now confirmed as Las Vegas' full-time starter (not a fill-in) and swaps in for Sanders this run. An empty roster slot is the exact Week 4 mistake repeating itself 11 weeks later — check every single slot is filled before Thursday lock, every week, no exceptions."
     }
   ],
   "brief": {
-    "text": "GANGSTAS PARADISE (Sleeper) \u2014 Chase Brown's Q tag is real this time, and Tuten just caught one too\nDo now: Chase Brown (RB, CIN) has a genuine injury, not a stale tag \u2014 Ian Rapoport reported Dec 22 that a left ankle sprain puts his Saturday vs the Colts in \"real doubt,\" but HC Zac Taylor pushed back and expects him to play. Bhayshul Tuten (RB, JAX) also flipped to Questionable on Sleeper's live feed since yesterday with no clean reason found \u2014 search results were contaminated with his unrelated 2025 finger-surgery saga. Both games lock before the rest of your lineup (Brown Saturday 1:30pm PT, Tuten Sunday). Check Friday's official injury reports on both before setting your final lineup.\nLocks next 24h: none \u2014 earliest Sleeper kickoff is Pat Bryant Friday 1:30pm PT (Christmas Day), just outside the 24-hour window.\nLineup: no changes made preemptively \u2014 both Brown and Tuten stay in as starters pending Friday's reports. If Brown sits: Samaje Perine is confirmed as Cincinnati's next man up, so move Dylan Sampson from FLEX into the RB slot and start Adonai Mitchell or Jerry Jeudy in the vacated FLEX. If Tuten sits: Chris Rodriguez Jr. is the depth-chart backup but his own status is muddled \u2014 verify he's active first. The Vegas line on Sampson's CLE @ BAL game corrected itself this run (Ravens now only -2.5, not the -10 blowout previously logged), lifting his implied total to 19.25 \u2014 still the weakest spot on the roster but not as grim as before.\n\nGAME OF THROWS (Yahoo) \u2014 Makai Lemon kicks off Week 16 tonight, and the Browns-Ravens line just flipped\nDo now: Send fresh screenshots \u2014 102 days running now, and there's still no way to confirm your actual current Week 16 roster. Correction this run: the Ravens-Browns line this file had been carrying was wrong \u2014 Baltimore is only -2.5 (total 41), not a -10 blowout, so if Judkins clears his concussion protocol, Sunday's game is genuinely playable (~19.25 implied), not a game to write off.\nLocks next 24h: Makai Lemon (PHI) opens the whole Week 16 slate TONIGHT, Thursday 5:15pm PT vs Houston \u2014 locking in about 11 hours. Houston is now a bigger favorite than last run's line (~7 points, total 37.5), dropping Philly's implied total to ~15.25 \u2014 if he's still on your roster, temper expectations.\nLineup: working off the same Sept 13 snapshot. Stafford and Corum (LAR) play Friday 5:15pm PT at Seattle as ~3.5-point underdogs (18.5 implied); Corum's actual role behind Kyren Williams is still unconfirmed. Judkins (CLE) remains stuck in concussion-protocol limbo \u2014 Monken said Dec 21 he expects him back at Wednesday practice as a step toward clearing, but nothing's confirmed yet; re-verify before locking. Pickens (DAL) gets a good spot Sunday night (25.25 implied vs Jacksonville). Isaiah Likely (NYG) closes Monday night at Detroit (21.5 implied). Michael Wilson remains out for the season; 49ers DEF gets a road trip to Arrowhead (found a line this run: SF favored ~3, 25.0 implied).\n\nFYI: shared exposure across both rosters \u2014 Makai Lemon is rostered on both teams (Sleeper bench, Yahoo start), same Thursday-night Eagles-Texans game tonight. The Cleveland backfield ties your Yahoo RB (Judkins) to your Sleeper FLEX (Sampson); four total Browns sit across both rosters (Judkins, Sampson, Jeudy, Shedeur Sanders), plus four Jaguars (Tuten, JAX DEF, Strange on Sleeper; Parker Washington on Yahoo).\nData: Sleeper live \u00b7 Yahoo screenshots from 2026-09-13 (102 days stale \u2014 please send new ones)",
-    "at": "2026-12-24T06:08:43-08:00",
+    "text": "GANGSTAS PARADISE (Sleeper) — Pat Bryant locks in ~7 hours as Denver flips to a home dog, and Tuten's problem is a brand-new ankle issue\nDo now: Bhayshul Tuten (RB, JAX) picked up a new ankle/foot issue this week — unrelated to his old finger surgery — and practice reports conflict (limited per most outlets, a full DNP per one). Chase Brown (RB, CIN FLEX) is a genuine coin flip for Saturday: Ian Rapoport says the ankle sprain puts him in real doubt, but Zac Taylor flatly denied it this week (\"I didn't say that\"). Check Friday's official reports on both before final lock.\nLocks next 24h: Pat Bryant (WR, DEN FLEX) vs BUF TODAY, 1:30pm PT (~7 hrs out) — Denver flipped from the home favorite logged last run to a 3-point underdog, but the total jumped to 52.5, so his implied total (24.75) barely moved. No lineup change needed, just lock on time.\nLineup: No swaps made preemptively — Tuten and Brown stay in pending Friday's reports. If Brown sits: Samaje Perine is Cincinnati's confirmed next man up; start Brian Robinson Jr. (just added off waivers, replacing Brandon Aubrey) in the vacated FLEX. If Tuten sits: Chris Rodriguez Jr. is trending toward playing himself (limited Wednesday with a neck issue, expected to clear) and is the correct direct replacement.\n\nGAME OF THROWS (Yahoo) — Stafford, Corum and Myers all lock in ~11 hours as the Rams-Seahawks Christmas game kicks off TODAY\nDo now: Send fresh screenshots — 103 days running now, zero visibility into your actual current roster. Makai Lemon's Thursday night game at Houston has already been played; Sleeper's live feed (same real-world game) shows he scored 7.4 PPR points, so that's a locked result now, not a pending decision, if he's still on your roster. Quinshon Judkins remains stuck in concussion-protocol limbo — Todd Monken said this week Judkins \"hasn't cleared yet.\"\nLocks next 24h: Matthew Stafford, Blake Corum, Jason Myers — all play TODAY, Friday 5:15pm PT at Seattle (~11 hrs out). Seattle has moved to as much as -4.5 (was -3.5), total holds at 40.5, so the Rams' implied total ticks down slightly to ~18.25.\nLineup: Working off the same Sept 13 snapshot, still unconfirmed. Corum's role behind Kyren Williams remains unclear. Judkins (CLE) stays in protocol limbo for Sunday at Baltimore (line unchanged, 19.25 implied). Pickens (DAL) gets a plus Sunday-night spot (25.5 implied). Likely (NYG) closes the week Monday night at Detroit (21.5 implied). Michael Wilson remains out for the season. 49ers DEF travels to Arrowhead Sunday (25.0 implied).\n\nFYI: Four Browns sit across both rosters (Judkins, Sampson, Jeudy, Shedeur Sanders) and the Cleveland backfield (Judkins/Sampson/Raheim Sanders) is a three-way muddle tangled up with Judkins' protocol status. Chris Rodriguez Jr.'s own neck issue matters to you as Tuten's direct Sleeper backup. Tyler Shough remains Out on IR, no update.\nData: Sleeper live · Yahoo screenshots from 2026-09-13 (103 days stale — please send new ones)",
+    "at": "2026-12-25T06:04:31-08:00",
     "mode": "daily"
   }
 }
