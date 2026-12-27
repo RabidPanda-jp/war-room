@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T06:07:16-08:00",
+  "updatedAt": "2026-12-27T08:09:10-08:00",
   "week": 16,
   "yahoo": {
     "updatedAt": "2026-09-13",
@@ -308,9 +308,9 @@
     ]
   },
   "brief": {
-    "text": "GANGSTAS PARADISE (Sleeper) \u2014 Lineup's locked and lucky: Pat Bryant's 27.1 is already banked, only Tuten's final tag is in doubt.\nDo now: nothing \u2014 this week's lineup is already set correctly.\nLocks next 24h: Sampson, Flowers, Henry, Robinson and Sanders all lock 10:00a PT (early Sunday slate); Mendoza locks 1:05p PT; Tuten and your Jacksonville DEF lock 5:20p PT (SNF vs Dallas).\nLineup: no changes. Higgins (7.3, Sat) and Bryant (27.1, Fri) already played and are final. Quinshon Judkins is back for Cleveland with no injury tag, which trims Dylan Sampson's ceiling (reports have them splitting the backfield), but start Sampson regardless \u2014 there's no healthier RB on your bench. If Tuten gets downgraded before the 5:20p PT lock, there's no real answer on your own roster; Chris Rodriguez Jr. is Jacksonville's actual handcuff (full practice Thursday) but he's a free agent to you, not a bench swap.\n\nGAME OF THROWS (Yahoo) \u2014 105 days stale, but today resolves both open questions: Judkins is confirmed active, and Wilson's \"out for the year\" scare was last year's news.\nDo now: drop fresh screenshots in the War Room Drive folder \u2014 this is day 105 of asking.\nLocks next 24h: Judkins, Pickens and Wilson lock 10:00a PT; Likely locks Monday 5:15p PT. Stafford, Corum, Lemon and Myers already played and are final.\nLineup: no changes to suggest blind. Judkins cleared his concussion protocol with no injury designation for Sunday at Baltimore \u2014 confirmed playing, though he'll timeshare with Sampson rather than take the job back outright. The Garrett Wilson \"season-ending IR\" story flagged in recent runs is confirmed stale (a 2025 injury, not this season) \u2014 no current signal found, but verify he's active in the Yahoo app since this roster hasn't been reconfirmed live in over three months. Michael Wilson remains out for the season; Parker Washington is your bench flex alternative if Yahoo needs a fill-in there.\n\nFYI: Chase Brown (your Sleeper bench, CIN) was questionable with an ankle sprain all week and did not score in Saturday's game at Indianapolis \u2014 already final, no action needed. Makai Lemon is rostered in both leagues (Sleeper bench, Yahoo starter) and already banked 7.4 points Thursday \u2014 one shared result, not two separate ones.\nData: Sleeper live \u00b7 Yahoo screenshots from 2026-09-13 (105 days stale)",
-    "at": "2026-12-27T06:07:16-08:00",
-    "mode": "daily"
+    "text": "LOCKING WITHIN 3 HOURS (10:00 AM PT): SAMPSON, FLOWERS, HENRY, B. ROBINSON JR., SANDERS (SLEEPER) + JUDKINS, G. WILSON (YAHOO) \u2014 LOCK LINEUPS NOW.\n\nGANGSTAS PARADISE (Sleeper) \u2014 Tuten's officially cleared, Bryant's 27.1 is already banked, and Bijan Robinson's knee scratch just made Brian Robinson Jr. a workhorse.\nDo now: nothing \u2014 lineup is set and got better overnight.\nLocks next 24h: Sampson, Flowers, Henry, Robinson and Sanders all lock 10:00a PT (under 2 hours); Mendoza locks 1:05p PT; Tuten and your Jacksonville DEF lock 5:20p PT (SNF vs Dallas).\nLineup: no changes, and one upgrade. Higgins (7.3, Sat) and Bryant (27.1, Fri) already played and are final. Bhayshul Tuten is officially OFF the injury report \u2014 full practice Friday, no designation \u2014 so start him with zero hesitation at JAX @ DAL. Brian Robinson Jr. just got a lot better: Bijan Robinson (knee) was ruled out for today's Falcons-Bucs game, making Robinson Atlanta's clear lead back instead of a complementary piece \u2014 same start call, bigger workload. Quinshon Judkins remains back for Cleveland with no injury tag and still splits the backfield with your Dylan Sampson per reports, but start Sampson regardless \u2014 there's no healthier RB on your bench.\n\nGAME OF THROWS (Yahoo) \u2014 105 days stale, but today resolves both open questions: Judkins is confirmed active, and Wilson's \"out for the year\" scare was last year's news.\nDo now: drop fresh screenshots in the War Room Drive folder \u2014 this is day 105 of asking.\nLocks next 24h: Judkins and Wilson lock 10:00a PT (under 2 hours); your 49ers DEF locks 1:25p PT; Pickens locks 5:20p PT; Likely locks Monday 5:15p PT. Stafford, Corum, Lemon and Myers already played and are final.\nLineup: no changes to suggest blind. Judkins cleared his concussion protocol with no injury designation for Sunday at Baltimore \u2014 confirmed playing, though he'll timeshare with Sampson rather than take the job back outright. The Garrett Wilson \"season-ending IR\" story flagged in recent runs is confirmed stale (a 2025 injury, not this season) \u2014 no current signal found, but verify he's active in the Yahoo app since this roster hasn't been reconfirmed live in over three months. Michael Wilson remains out for the season; Parker Washington is your bench flex alternative if Yahoo needs a fill-in there.\n\nFYI: Chris Rodriguez Jr. (JAX, your Tuten's real-life handcuff) is still managing a neck issue with no Friday designation found \u2014 not a roster move for you, just context on Jacksonville's backfield. Makai Lemon is rostered in both leagues (Sleeper bench, Yahoo starter) and already banked 7.4 points Thursday \u2014 one shared result, not two separate ones.\nData: Sleeper live \u00b7 Yahoo screenshots from 2026-09-13 (105 days stale)",
+    "at": "2026-12-27T08:09:10-08:00",
+    "mode": "sunday"
   },
   "lineup": {
     "sleeper": [
@@ -327,10 +327,10 @@
         "slot": "RB",
         "name": "Bhayshul Tuten",
         "team": "JAX",
-        "status": "Q",
+        "status": "",
         "call": "start",
-        "note": "Limited practice Wed/Thu (ankle/foot); no official Fri/Sat designation confirmed this run, and the read is he's in no danger. JAX @ DAL, 5:20p PT (SNF) \u2014 check the final inactive list before that lock.",
-        "ifOut": "Chris Rodriguez Jr. \u2014 full practice Thursday despite a neck issue, the real Jacksonville handcuff if Tuten sits (not on your roster \u2014 set your own FLEX/bench accordingly if he's downgraded)."
+        "note": "Officially off the injury report \u2014 full practice Friday, no designation. JAX @ DAL, 5:20p PT (SNF). Clean start, no hedge needed.",
+        "ifOut": ""
       },
       {
         "slot": "RB",
@@ -374,7 +374,7 @@
         "team": "ATL",
         "status": "",
         "call": "start",
-        "note": "ATL vs TB, 10:00a PT. Confirmed backup role behind Bijan Robinson all season (signed as the complementary, goal-line back) \u2014 no change, locked in as a committee piece.",
+        "note": "ATL vs TB, 10:00a PT. Bijan Robinson (knee) ruled out \u2014 Robinson is now Atlanta's lead back, not just the complementary piece. Workload just spiked; lock him in.",
         "ifOut": ""
       },
       {
@@ -536,7 +536,7 @@
           "spread": -3.5,
           "impliedTeam": 28.5
         },
-        "takeaway": "28.5 implied is one of the best lines on your slate \u2014 start through the ankle/foot practice limitations, just confirm the final inactive list before the 5:20p PT lock."
+        "takeaway": "Off the injury report entirely as of Friday \u2014 28.5 implied is one of the best lines on your slate, with zero hedge needed now."
       },
       {
         "slot": "RB",
@@ -631,7 +631,7 @@
           "spread": 3.0,
           "impliedTeam": 19.75
         },
-        "takeaway": "A backup/complementary role in a low-total (42.5) underdog spot \u2014 touchdown-dependent floor, not a great matchup."
+        "takeaway": "Bijan Robinson (knee) is OUT \u2014 Robinson is Atlanta's lead back today, not a committee piece. Workload spike outweighs the modest 19.75 implied in a low-total underdog spot."
       },
       {
         "slot": "FLEX",
@@ -888,56 +888,20 @@
     {
       "player": "Bhayshul Tuten",
       "team": "JAX",
-      "headline": "Bhayshul Tuten remains limited at practice Thursday",
-      "summary": "Tuten was limited again Thursday with his ankle/foot issue, but beat reporters read his workload as maintenance rather than a sign he's in real danger of sitting Sunday night.",
-      "source": "The Fantasy Footballers",
-      "url": "https://www.thefantasyfootballers.com/news/655053/bhayshul-tuten-remains-limited-at-practice-thursday/",
-      "at": "2026-12-27T06:07:16-08:00"
-    },
-    {
-      "player": "Chris Rodriguez Jr.",
-      "team": "JAX",
-      "headline": "Chris Rodriguez Jr. logs full practice Thursday",
-      "summary": "Jacksonville's backup back cleared a full practice Thursday despite still managing a neck issue, keeping him available as the direct handcuff if Tuten were to sit.",
-      "source": "The Fantasy Footballers",
-      "url": "https://www.thefantasyfootballers.com/news/655044/chris-rodriguez-jr-logs-full-practice-thursday/",
-      "at": "2026-12-27T06:07:16-08:00"
-    },
-    {
-      "player": "Quinshon Judkins",
-      "team": "CLE",
-      "headline": "Browns' Quinshon Judkins clears concussion protocol",
-      "summary": "Judkins cleared the concussion protocol and carries no injury designation into Sunday's game at Baltimore after missing two full games.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/browns-quinshon-judkins-clears-concussion-protocol/",
-      "at": "2026-12-27T06:07:16-08:00"
-    },
-    {
-      "player": "Dylan Sampson",
-      "team": "CLE",
-      "headline": "Browns' Dylan Sampson: Less snaps available with Judkins back",
-      "summary": "With Judkins cleared to return, CBS Sports expects Cleveland to split backfield work between the two rather than hand the job fully back to either one.",
-      "source": "CBS Sports",
-      "url": "https://www.cbssports.com/fantasy/football/news/browns-dylan-sampson-less-snaps-available-with-judkins-back/",
-      "at": "2026-12-27T06:07:16-08:00"
-    },
-    {
-      "player": "Chase Brown",
-      "team": "CIN",
-      "headline": "Joe Burrow cleared to play as Bengals list Chase Brown, Jonathan Allen questionable",
-      "summary": "Brown carried a questionable tag into Saturday's game at Indianapolis with an ankle sprain that had been in real doubt most of the week.",
-      "source": "Local 12 (WKRC)",
-      "url": "https://local12.com/sports/bengals/bengals-colts-injury-report-joe-burrow-chase-brown-questionable",
-      "at": "2026-12-27T06:07:16-08:00"
+      "headline": "Bhayshul Tuten is off the injury report and fantasy managers need to take notice for Week 16",
+      "summary": "Tuten practiced fully Friday and carries no injury designation into tonight's game at Dallas, a clean upgrade from his limited Wednesday/Thursday practice status.",
+      "source": "NewsBreak",
+      "url": "https://www.newsbreak.com/seattle-on-tap-288860667/5091473632389-bhayshul-tuten-is-off-the-injury-report-and-fantasy-managers-need-to-take-notice-for-week-16",
+      "at": "2026-12-27T08:09:10-08:00"
     },
     {
       "player": "Brian Robinson Jr.",
       "team": "ATL",
-      "headline": "Brian Robinson Jr. found opportunity with the Atlanta Falcons",
-      "summary": "Robinson signed in Atlanta to be the complementary, goal-line-leaning back behind starter Bijan Robinson, the same role he played behind Christian McCaffrey in San Francisco.",
-      "source": "SI.com (Falcons on SI)",
-      "url": "https://www.si.com/nfl/falcons/onsi/brian-robinson-jr-found-opportunity-with-the-atlanta-falcons",
-      "at": "2026-12-27T06:07:16-08:00"
+      "headline": "Brian Robinson Jr.: Atlanta's RB1 for Week 16",
+      "summary": "With Bijan Robinson ruled out for Sunday's game against Tampa Bay with a knee injury, Brian Robinson Jr. takes over as Atlanta's lead back instead of a complementary role.",
+      "source": "The Fantasy Footballers",
+      "url": "https://www.thefantasyfootballers.com/news/655158/brian-robinson-jr-atlantas-rb1-for-week-16/",
+      "at": "2026-12-27T08:09:10-08:00"
     }
   ],
   "waivers": {
